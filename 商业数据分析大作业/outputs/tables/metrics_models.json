@@ -1,0 +1,505 @@
+{
+  "rfm": {
+    "r_median": 219.0,
+    "m_median": 107.78,
+    "r_p25": 114.0,
+    "m_p75": 182.5575,
+    "ari_threshold_sensitivity": 0.21520763182425415,
+    "segment_summary": [
+      {
+        "segment": "Champions",
+        "users": 142,
+        "gmv": 76525.69,
+        "avg_monetary": 538.913309859155,
+        "median_monetary": 420.285,
+        "avg_recency": 105.0,
+        "median_recency": 110.5,
+        "avg_frequency": 3.5492957746478875,
+        "avg_order_value": 152.03559512631344,
+        "user_share": 0.0015210265858308875,
+        "gmv_share": 0.004961917189654993,
+        "gmv_per_user": 538.913309859155
+      },
+      {
+        "segment": "Loyal",
+        "users": 1407,
+        "gmv": 411001.55,
+        "avg_monetary": 292.1119758351102,
+        "median_monetary": 223.10000000000002,
+        "avg_recency": 113.7633262260128,
+        "median_recency": 114.0,
+        "avg_frequency": 2.0,
+        "avg_order_value": 146.0559879175551,
+        "user_share": 0.01507101694552154,
+        "gmv_share": 0.026649294582248732,
+        "gmv_per_user": 292.1119758351102
+      },
+      {
+        "segment": "Potential Loyalist",
+        "users": 22542,
+        "gmv": 5889125.07,
+        "avg_monetary": 261.2512230503061,
+        "median_monetary": 178.335,
+        "avg_recency": 111.97249578564457,
+        "median_recency": 114.0,
+        "avg_frequency": 1.0,
+        "avg_order_value": 261.2512230503061,
+        "user_share": 0.2414576147732385,
+        "gmv_share": 0.38185021156766,
+        "gmv_per_user": 261.2512230503061
+      },
+      {
+        "segment": "New",
+        "users": 22756,
+        "gmv": 1433671.66,
+        "avg_monetary": 63.0019186148708,
+        "median_monetary": 62.32,
+        "avg_recency": 112.27377394972754,
+        "median_recency": 115.0,
+        "avg_frequency": 1.0,
+        "avg_order_value": 63.0019186148708,
+        "user_share": 0.24374986610681462,
+        "gmv_share": 0.09295911025533005,
+        "gmv_per_user": 63.0019186148708
+      },
+      {
+        "segment": "At Risk",
+        "users": 86,
+        "gmv": 39023.14,
+        "avg_monetary": 453.7574418604651,
+        "median_monetary": 338.815,
+        "avg_recency": 362.90697674418607,
+        "median_recency": 345.5,
+        "avg_frequency": 3.1511627906976742,
+        "avg_order_value": 146.3193527131783,
+        "user_share": 0.0009211851153623686,
+        "gmv_share": 0.002530256037682422,
+        "gmv_per_user": 453.7574418604651
+      },
+      {
+        "segment": "Need Attention",
+        "users": 1166,
+        "gmv": 337806.83,
+        "avg_monetary": 289.71426243567754,
+        "median_monetary": 210.59,
+        "avg_recency": 352.3670668953688,
+        "median_recency": 335.0,
+        "avg_frequency": 2.0,
+        "avg_order_value": 144.85713121783877,
+        "user_share": 0.01248955633154095,
+        "gmv_share": 0.021903357115236232,
+        "gmv_per_user": 289.71426243567754
+      },
+      {
+        "segment": "Hibernating",
+        "users": 21669,
+        "gmv": 5729014.6,
+        "avg_monetary": 264.38758595228205,
+        "median_monetary": 180.51,
+        "avg_recency": 364.8368637223684,
+        "median_recency": 345.0,
+        "avg_frequency": 1.0,
+        "avg_order_value": 264.38758595228205,
+        "user_share": 0.23210651470682747,
+        "gmv_share": 0.3714686665814372,
+        "gmv_per_user": 264.38758595228205
+      },
+      {
+        "segment": "Lost",
+        "users": 23590,
+        "gmv": 1506436.69,
+        "avg_monetary": 63.8591220856295,
+        "median_monetary": 63.37,
+        "avg_recency": 365.0736328952946,
+        "median_recency": 350.0,
+        "avg_frequency": 1.0,
+        "avg_order_value": 63.8591220856295,
+        "user_share": 0.25268321943486366,
+        "gmv_share": 0.0976771866707503,
+        "gmv_per_user": 63.8591220856295
+      }
+    ]
+  },
+  "kmeans": {
+    "k_selection": [
+      {
+        "k": 2,
+        "inertia": 190214.06710625786,
+        "silhouette": 0.7167681447538287
+      },
+      {
+        "k": 3,
+        "inertia": 129162.44347924234,
+        "silhouette": 0.4118158133167016
+      },
+      {
+        "k": 4,
+        "inertia": 82897.49927570965,
+        "silhouette": 0.39203157302069397
+      },
+      {
+        "k": 5,
+        "inertia": 68320.38217256956,
+        "silhouette": 0.3549617992802493
+      },
+      {
+        "k": 6,
+        "inertia": 58420.9087433097,
+        "silhouette": 0.35460426053279714
+      },
+      {
+        "k": 7,
+        "inertia": 51213.2841974772,
+        "silhouette": 0.355905761783658
+      },
+      {
+        "k": 8,
+        "inertia": 45830.66334352907,
+        "silhouette": 0.3480273431263033
+      }
+    ],
+    "k_choice": 2,
+    "silhouette_choice": 0.7167681447538287,
+    "cluster_profiles": [
+      {
+        "cluster": 2,
+        "users": 90557,
+        "avg_recency": 238.48761553496692,
+        "avg_frequency": 1.0,
+        "avg_monetary": 160.7633647316055,
+        "median_monetary": 105.39,
+        "gmv": 14558248.02,
+        "user_share": 0.9699972150217443,
+        "gmv_share": 0.9439551750751776
+      },
+      {
+        "cluster": 1,
+        "users": 2801,
+        "avg_recency": 220.2945376651196,
+        "avg_frequency": 2.1138878971795787,
+        "avg_monetary": 308.5887932881114,
+        "median_monetary": 225.54999999999998,
+        "gmv": 864357.21,
+        "user_share": 0.03000278497825575,
+        "gmv_share": 0.05604482492482238
+      }
+    ]
+  },
+  "cohort": {
+    "month1": 0.004698751565088322,
+    "month3": 0.0025262696477490396,
+    "month6": 0.0026134233510710756,
+    "cohort_count": 14
+  },
+  "sarima": {
+    "model_name": "ARIMA(1,1,0)",
+    "order": [
+      1,
+      1,
+      0
+    ],
+    "seasonal_order": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "candidates": [
+      {
+        "model": "ARIMA(1,1,0)",
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aic": 377.8558003021828,
+        "holdout_mape": 9.043338955750754,
+        "rolling_mape": 8.698701942772608,
+        "rolling_rmse": 106145.0604627964
+      },
+      {
+        "model": "ARIMA(0,1,1)",
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aic": 352.578010073792,
+        "holdout_mape": 8.38324803359356,
+        "rolling_mape": 9.670632253503285,
+        "rolling_rmse": 111910.17313516788
+      },
+      {
+        "model": "ARIMA(1,1,1)",
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aic": 351.5444182209664,
+        "holdout_mape": 10.526175969236652,
+        "rolling_mape": 9.720758531350262,
+        "rolling_rmse": 119355.29761816566
+      },
+      {
+        "model": "SARIMA(1,1,0)(1,0,0)12",
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          1,
+          0,
+          0,
+          12
+        ],
+        "aic": 57.46302625673452,
+        "holdout_mape": 25.06502541828175,
+        "rolling_mape": 15.766326852414355,
+        "rolling_rmse": 180518.1420180619
+      },
+      {
+        "model": "SARIMA(1,1,0)(0,1,1)12",
+        "order": [
+          1,
+          1,
+          0
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "aic": 6.0,
+        "holdout_mape": 26.338434045185345,
+        "rolling_mape": 20.407280920938028,
+        "rolling_rmse": 226179.739454207
+      },
+      {
+        "model": "SARIMA(1,1,1)(0,1,1)12",
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal_order": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "aic": 8.0,
+        "holdout_mape": 26.463137078333997,
+        "rolling_mape": 18.972173464265254,
+        "rolling_rmse": 211103.65150823948
+      }
+    ],
+    "rolling_candidates": [
+      {
+        "model": "ARIMA(1,1,0)",
+        "mean_mape": 8.698701942772608,
+        "mean_rmse": 106145.0604627964,
+        "fold_mapes": [
+          12.765227080333682,
+          8.08015745790736,
+          8.263429320905804,
+          5.341356898965439,
+          9.043338955750754
+        ]
+      },
+      {
+        "model": "ARIMA(0,1,1)",
+        "mean_mape": 9.670632253503285,
+        "mean_rmse": 111910.17313516788,
+        "fold_mapes": [
+          16.25188333739793,
+          8.280436060196996,
+          10.246488057557116,
+          5.191105778770827,
+          8.38324803359356
+        ]
+      },
+      {
+        "model": "ARIMA(1,1,1)",
+        "mean_mape": 9.720758531350262,
+        "mean_rmse": 119355.29761816566,
+        "fold_mapes": [
+          19.286256517775502,
+          7.4028230903368355,
+          6.272896068169373,
+          5.115641011232948,
+          10.526175969236652
+        ]
+      },
+      {
+        "model": "SARIMA(1,1,0)(1,0,0)12",
+        "mean_mape": 15.766326852414355,
+        "mean_rmse": 180518.1420180619,
+        "fold_mapes": [
+          12.765227080333682,
+          8.08015745790736,
+          25.704748435628765,
+          7.216475869920213,
+          25.06502541828175
+        ]
+      },
+      {
+        "model": "SARIMA(1,1,0)(0,1,1)12",
+        "mean_mape": 20.407280920938028,
+        "mean_rmse": 226179.739454207,
+        "fold_mapes": [
+          NaN,
+          NaN,
+          NaN,
+          14.476127796690713,
+          26.338434045185345
+        ]
+      },
+      {
+        "model": "SARIMA(1,1,1)(0,1,1)12",
+        "mean_mape": 18.972173464265254,
+        "mean_rmse": 211103.65150823948,
+        "fold_mapes": [
+          9.614282524027724,
+          25.31295736425684,
+          NaN,
+          14.498316890442458,
+          26.463137078333997
+        ]
+      }
+    ],
+    "rolling_naive_mape": 9.21695822508597,
+    "rolling_naive_rmse": 106766.82074375066,
+    "aic": 377.8558003021828,
+    "event_coef": 356358.32999999996,
+    "event_pvalue": 0.011678037335336493,
+    "adf_p_diff": 0.0006187368795434524,
+    "mape": 9.043338955750754,
+    "rmse": 105682.82215903733,
+    "mae": 90985.96661044029,
+    "naive_mape": 6.079546416558731,
+    "naive_rmse": 64490.84880547093,
+    "seasonal_naive_mape": 45.167351393185974,
+    "ljung_box_p": 0.3624392183246072,
+    "train_n": 16,
+    "test_n": 4
+  },
+  "business": {
+    "top20_category_share": 0.7634089916305257,
+    "top20_n": 15,
+    "abc": [
+      {
+        "abc": "A",
+        "categories": 18,
+        "revenue": 10747579.010000002,
+        "revenue_share": 0.8128866275653842
+      },
+      {
+        "abc": "B",
+        "categories": 16,
+        "revenue": 1843741.32,
+        "revenue_share": 0.1394502578044085
+      },
+      {
+        "abc": "C",
+        "categories": 40,
+        "revenue": 630177.78,
+        "revenue_share": 0.04766311463020736
+      }
+    ],
+    "funnel": [
+      {
+        "step": "下单",
+        "orders": 99441,
+        "conversion_from_prev": 1.0,
+        "conversion_from_start": 1.0
+      },
+      {
+        "step": "支付批准",
+        "orders": 99281,
+        "conversion_from_prev": 0.9983910057219859,
+        "conversion_from_start": 0.9983910057219859
+      },
+      {
+        "step": "承运交接",
+        "orders": 97658,
+        "conversion_from_prev": 0.9836524611959993,
+        "conversion_from_start": 0.9820697700143803
+      },
+      {
+        "step": "签收完成",
+        "orders": 96478,
+        "conversion_from_prev": 0.9879170165270639,
+        "conversion_from_start": 0.9702034372140264
+      },
+      {
+        "step": "收到评价",
+        "orders": 95832,
+        "conversion_from_prev": 0.9933041729720765,
+        "conversion_from_start": 0.9637071228165445
+      },
+      {
+        "step": "五星好评",
+        "orders": 56704,
+        "conversion_from_prev": 0.5917021454211537,
+        "conversion_from_start": 0.5702275721281966
+      }
+    ],
+    "high_value_dormant": {
+      "users": 22757,
+      "user_share": 0.24376057756164443,
+      "gmv": 6092246.15,
+      "gmv_share": 0.3950205597008593,
+      "avg_monetary": 267.7086676626972,
+      "median_monetary": 182.91,
+      "avg_order_value": 259.4270755957874,
+      "at_risk_users": 86,
+      "at_risk_gmv": 39023.13999999999
+    },
+    "recall_scenarios": [
+      {
+        "reactivation_rate": 0.05,
+        "users": 1137,
+        "estimated_gmv": 295189.09796666674
+      },
+      {
+        "reactivation_rate": 0.1,
+        "users": 2275,
+        "estimated_gmv": 590378.1959333335
+      },
+      {
+        "reactivation_rate": 0.2,
+        "users": 4551,
+        "estimated_gmv": 1180756.391866667
+      }
+    ],
+    "late_scenario": {
+      "current_late_rate": 0.08111693857667032,
+      "target_late_rate": 0.05,
+      "avoided_late_orders": 3002.099999999999,
+      "late_low_score_rate": 0.5284947610529006,
+      "ontime_low_score_rate": 0.09137977710598745,
+      "estimated_avoided_low_scores": 1312.2628933070275
+    }
+  }
+}

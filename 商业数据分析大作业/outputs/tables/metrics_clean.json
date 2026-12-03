@@ -1,0 +1,240 @@
+{
+  "random_state": 42,
+  "analysis_window": [
+    "2017-01",
+    "2018-08"
+  ],
+  "raw_orders": 99441,
+  "delivered_orders": 96478,
+  "delivered_share": 0.9702034372140264,
+  "unique_users": 93358,
+  "gmv_total": 15422605.23,
+  "aov": 159.8561872136653,
+  "aov_median": 105.28,
+  "late_rate": 0.08111693857667032,
+  "avg_review": 4.156186520855942,
+  "review_missing": 646,
+  "repeat_users": 2801,
+  "repeat_rate": 0.03000278497825575,
+  "f1_share": 0.9699972150217443,
+  "f2_share": 0.02756057327706249,
+  "f3plus_share": 0.002442211701193256,
+  "max_frequency": 15,
+  "recency_median": 219.0,
+  "monetary_median": 107.78,
+  "avg_order_value_median": 105.63,
+  "category_count": 74,
+  "abc_counts": {
+    "C": 40,
+    "A": 18,
+    "B": 16
+  },
+  "abc_revenue_share": {
+    "A": 0.8128866275653843,
+    "B": 0.13945025780440853,
+    "C": 0.047663114630207365
+  },
+  "cohort_month1_avg": 0.004698751565088322,
+  "cohort_month3_avg": 0.00252626964774904,
+  "cohort_month6_avg": 0.0026134233510710756,
+  "late_stats": [
+    {
+      "is_late": "准时",
+      "orders": 88652,
+      "avg_score": 4.294310676601906,
+      "low_score_rate": 0.09137977710598745,
+      "avg_delivery_days": 10.884260306415007
+    },
+    {
+      "is_late": "延迟",
+      "orders": 7826,
+      "avg_score": 2.566505678109907,
+      "low_score_rate": 0.5284947610529006,
+      "avg_delivery_days": 31.51888996258909
+    }
+  ],
+  "payment_value_share": {
+    "credit_card": 0.7842416420328746,
+    "boleto": 0.179602119012418,
+    "voucher": 0.022636176884104815,
+    "debit_card": 0.01351076014023086
+  },
+  "top_states": [
+    {
+      "customer_state": "SP",
+      "orders": 40501,
+      "users": 39156,
+      "gmv": 5770409.65,
+      "aov": 142.47573269795808,
+      "late_rate": 0.058936816374904326,
+      "avg_delivery_days": 8.761385996084925,
+      "avg_review": 4.246550625315555,
+      "gmv_share": 0.3741527169985146,
+      "orders_share": 0.4197951864673812
+    },
+    {
+      "customer_state": "RJ",
+      "orders": 12350,
+      "users": 11917,
+      "gmv": 2055690.45,
+      "aov": 166.45266801619434,
+      "late_rate": 0.13473684210526315,
+      "avg_delivery_days": 15.30943754217274,
+      "avg_review": 3.965140720115743,
+      "gmv_share": 0.13329073910296801,
+      "orders_share": 0.12800845788677212
+    },
+    {
+      "customer_state": "MG",
+      "orders": 11354,
+      "users": 11001,
+      "gmv": 1819277.61,
+      "aov": 160.2323066760613,
+      "late_rate": 0.056103575832305796,
+      "avg_delivery_days": 12.008665646060452,
+      "avg_review": 4.19246787771378,
+      "gmv_share": 0.11796175697093948,
+      "orders_share": 0.1176848607972802
+    },
+    {
+      "customer_state": "RS",
+      "orders": 5345,
+      "users": 5168,
+      "gmv": 861802.4,
+      "aov": 161.23524789522918,
+      "late_rate": 0.0714686623012161,
+      "avg_delivery_days": 15.300276192406853,
+      "avg_review": 4.1857518302984795,
+      "gmv_share": 0.05587917132986228,
+      "orders_share": 0.05540123136880947
+    },
+    {
+      "customer_state": "PR",
+      "orders": 4923,
+      "users": 4769,
+      "gmv": 781919.55,
+      "aov": 158.8298903107861,
+      "late_rate": 0.049969530773918344,
+      "avg_delivery_days": 11.991582227413277,
+      "avg_review": 4.239591836734694,
+      "gmv_share": 0.050699576260890916,
+      "orders_share": 0.051027177180289804
+    },
+    {
+      "customer_state": "SC",
+      "orders": 3546,
+      "users": 3449,
+      "gmv": 595208.4,
+      "aov": 167.85346869712353,
+      "late_rate": 0.09757473209249859,
+      "avg_delivery_days": 14.954782876767771,
+      "avg_review": 4.133276499005399,
+      "gmv_share": 0.03859324615546812,
+      "orders_share": 0.036754493252347684
+    },
+    {
+      "customer_state": "BA",
+      "orders": 3256,
+      "users": 3158,
+      "gmv": 591270.6,
+      "aov": 181.59416461916462,
+      "late_rate": 0.14035626535626536,
+      "avg_delivery_days": 19.335465824489262,
+      "avg_review": 3.930009290802106,
+      "gmv_share": 0.0383379196434246,
+      "orders_share": 0.033748626629905264
+    },
+    {
+      "customer_state": "DF",
+      "orders": 2080,
+      "users": 2019,
+      "gmv": 346146.17,
+      "aov": 166.4164278846154,
+      "late_rate": 0.07067307692307692,
+      "avg_delivery_days": 12.96756810897436,
+      "avg_review": 4.133816425120773,
+      "gmv_share": 0.022444078989111233,
+      "orders_share": 0.021559319223035302
+    },
+    {
+      "customer_state": "GO",
+      "orders": 1957,
+      "users": 1895,
+      "gmv": 334294.22,
+      "aov": 170.81973428717424,
+      "late_rate": 0.08175779253960143,
+      "avg_delivery_days": 15.606338535456764,
+      "avg_review": 4.10431654676259,
+      "gmv_share": 0.02167559987528774,
+      "orders_share": 0.020284417172826967
+    },
+    {
+      "customer_state": "ES",
+      "orders": 1995,
+      "users": 1928,
+      "gmv": 317682.65,
+      "aov": 159.23942355889724,
+      "late_rate": 0.12230576441102757,
+      "avg_delivery_days": 15.789307110368513,
+      "avg_review": 4.079735906551549,
+      "gmv_share": 0.020598507532439775,
+      "orders_share": 0.02067828935094011
+    }
+  ],
+  "validation": {
+    "delivered_orders": 96478,
+    "gmv_payment": 15422605.23,
+    "gmv_item_freight": 15419773.75,
+    "gmv_diff_pct": 0.018362655937154138,
+    "abs_diff_le_1pct_share": 0.9974087356703083,
+    "abs_diff_le_5pct_share": 0.9977922427911027,
+    "median_abs_diff_pct": 0.0,
+    "orders_missing_item": 0,
+    "orders_missing_payment": 1
+  },
+  "key_comparison": [
+    {
+      "key": "customer_id（订单级）",
+      "n_keys": 99441,
+      "f1_share": 1.0,
+      "f2_share": 0.0,
+      "f3plus_share": 0.0,
+      "max_f": 1
+    },
+    {
+      "key": "customer_unique_id（用户级）",
+      "n_keys": 96096,
+      "f1_share": 0.9688124375624375,
+      "f2_share": 0.028565184815184816,
+      "f3plus_share": 0.0026223776223776225,
+      "max_f": 17
+    }
+  ],
+  "review_dist": [
+    {
+      "score": 1,
+      "orders": 9321,
+      "share": 0.09726396193338342
+    },
+    {
+      "score": 2,
+      "orders": 2946,
+      "share": 0.03074129727022289
+    },
+    {
+      "score": 3,
+      "orders": 7939,
+      "share": 0.08284289172718924
+    },
+    {
+      "score": 4,
+      "orders": 18922,
+      "share": 0.19744970364805076
+    },
+    {
+      "score": 5,
+      "orders": 56704,
+      "share": 0.5917021454211537
+    }
+  ]
+}

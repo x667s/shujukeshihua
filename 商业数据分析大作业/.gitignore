@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mplconfig/
+
+# 原始数据与中间件（由 00_download.py / run_all.py 生成）
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.part
+data/clean/*.pkl
+data/clean/*.csv
+
+# 大体积输出（保留轻量 sample db 与结果表）
+outputs/tables/orders_fact.csv
+outputs/tables/user_rfm.csv
+outputs/tables/user_rfm_base.csv
+outputs/tables/olist_clean.db
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+~$*.docx
+~$*.xlsx
