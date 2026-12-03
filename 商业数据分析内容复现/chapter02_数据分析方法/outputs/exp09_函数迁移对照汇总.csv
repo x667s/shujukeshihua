@@ -1,0 +1,31 @@
+﻿类别,函数,Excel写法,Python实现,示例输入,结果
+数学,INT,=INT(3.345) / =INT(-3.4),np.floor(x),"3.345, -3.4","3, -4"
+数学,MOD,"=MOD(10,3)","np.mod(a, b)","10, 3",1
+数学,ROUND,"=ROUND(21.3456,3)","round(x, 3)","21.3456, 3",21.346
+数学,ABS,=ABS(-23.6),abs(x),-23.6,23.6
+数学,SQRT,=SQRT(4),np.sqrt(x),4,2.0
+统计,SUM/MAX/MIN/AVERAGE,=SUM/MAX/MIN/AVERAGE(范围),s.sum()/max()/min()/mean(),"[3.345,-3.4,10,21.3456]",31.2906/21.3456/-3.4/7.8227
+文本,MID,"=MID(s,3,4)",s[2:6],国庆六十周年,六十周年
+文本,LEFT,"=LEFT(s,2)",s[:2],CE,CE
+文本,LEN,=LEN(s),len(s),国庆六十周年,6
+文本,REPLACE(脱敏),"=REPLACE(phone,8,3,""***"")",s[:7]+'***'+s[10:],18996471864,1899647***864
+逻辑,IF+AND+OR,"=IF(AND(数学>=60,计算机>=60,英语>=60),""通过"",""不通过"")","np.where((a>=60)&(b>=60)&(c>=60),'通过','不通过')",9名学生三科成绩,三门均通过 7 人 / 三门之一通过 9 人
+计费,阶梯水电费,"=IF(用量<=档1,用量*价1,IF(...))",累进分段函数 tiered_bill(),101号：水15/电100/气34,水费31.05/电费48.83/气费111.18
+统计,COUNTIF,"=COUNTIF(范围,""b"")",(df== 'b').sum(axis=1),10名学生10天打卡,1日和2日都迟到 1 人
+统计,SUMIF,"=SUMIF(借贷列,""借"",金额列)","df.loc[df.借贷=='借','金额'].sum()",12条传票,借 166400 / 贷 186000
+统计,SUMIFS,"=SUMIFS(金额,银行,""工行"",借贷,""借"")","df.loc[(df.银行=='工行')&(df.借贷=='借'),'金额'].sum()",工行借方,160000
+日期,EOMONTH,"=EOMONTH(日期,0)",date + MonthEnd(0),2011-12-10,2011-12-31
+日期,DAY(EOMONTH),"=DAY(EOMONTH(日期,0))",(date+MonthEnd(0)).day,2011-12-10,31
+日期,WEEKDAY,"=IF(WEEKDAY(日期,2)>5,""是"",""否"")",date.dt.weekday >= 5,2017-11-18(周六),是
+日期,WORKDAY,"=WORKDAY(2017-09-30,10,节假日)","np.busday_offset(start, n或n-1, roll='forward', holidays=...)",2017-09-30+10工作日,2017-10-20
+日期,NETWORKDAYS,"=NETWORKDAYS(2017-09-30,2017-10-20,节假日)","np.busday_count(start, end+1d, holidays=...)",2017-09-30~2017-10-20,10
+日期,EDATE,"=EDATE(2017-11-18,3)",date + pd.DateOffset(months=n),2017-11-18+3月,2018-02-18
+逻辑,IF+MOD 闰年,"=IF(OR(MOD(y,400)=0,AND(MOD(y,4)=0,MOD(y,100)<>0)),""闰年"",""平年"")",(y%400==0)|((y%4==0)&(y%100!=0)),2000~2010,闰年 3 个
+文本,REPLACE 脱敏,"=REPLACE(phone,8,3,""***"")",s[:7]+'***'+s[10:],18996471864,1899647***864
+查找,VLOOKUP 精确,"=VLOOKUP(编码,查找表,2,0)","df.merge(lookup, on='编码', how='left')",3376 条销售记录,成功回填 100 条
+查找,VLOOKUP 近似,"=VLOOKUP(评分,评分表,2,1)","pd.merge_asof(..., direction='backward')",新垣结衣 8 分,约吃饭
+引用,OFFSET,"=OFFSET(基点,行偏移,列偏移,高度,宽度)","df.iloc[row_off:row_off+height, col_off:col_off+width]",偏移2行取4×2,"4 行：['王五', '赵六', '张大', '刘二']"
+引用,INDEX,"=INDEX(区域,行号,列号)","df.iloc[row-1, col-1]","INDEX(区域,5,4)",电子表格
+引用,MATCH,"=MATCH(查找值,区域,0)","next(i for i,v in enumerate(...))",300 / 中国,行位置 4 / 列位置 8
+查找,INDEX+MATCH,"=INDEX(品类名列,MATCH(品类编号,编号列,0))","df.merge(cat, on='品类编号', how='left')",3314 条商品,回填 3314 条
+引用,INDIRECT 二级下拉,=INDIRECT(省份单元格),字典映射 province -> [市...],32 个省,"示例：贵州省→['贵阳市', '六盘水市']"

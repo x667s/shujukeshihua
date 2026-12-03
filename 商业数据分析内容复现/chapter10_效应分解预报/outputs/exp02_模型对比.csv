@@ -1,0 +1,4 @@
+﻿方法,MAE,RMSE
+naive,7.2938,8.1353
+seasonal_naive(7),1.7152,1.8898
+SARIMA,4.9432,5.4533

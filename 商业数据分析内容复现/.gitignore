@@ -1,0 +1,24 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 数据说明：data/ 下的教材数据（含约 60MB 的 trans.csv）予以保留，
+# 以保证仓库克隆后实验可直接运行；60MB < GitHub 单文件 100MB 上限。
+
+# 可选的临时输出
+*.tmp

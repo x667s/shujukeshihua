@@ -1,0 +1,3927 @@
+﻿客户ID,性别,年龄,品类,数量,支付方式,订单月份,订单年份,客户年龄段
+C276887,Male,68,Food & Beverage,1,Alipay,1,2023,50岁以上
+C317818,Female,19,Cosmetics,3,Alipay,1,2023,18-25岁
+C237330,Female,53,Cosmetics,2,Alipay,1,2023,50岁以上
+C258404,Male,67,Toys,3,Card,1,2023,50岁以上
+C542025,Male,60,Cosmetics,4,Alipay,1,2023,50岁以上
+C992677,Male,65,Clothing,4,WeChat Pay,1,2023,50岁以上
+C324683,Male,55,Clothing,4,Alipay,1,2023,50岁以上
+C112750,Female,32,Clothing,1,Alipay,1,2023,26-35岁
+C162371,Female,53,Toys,1,WeChat Pay,1,2023,50岁以上
+C161285,Female,20,Clothing,1,Alipay,1,2023,18-25岁
+C281268,Female,29,Clothing,1,WeChat Pay,1,2023,26-35岁
+C826744,Female,44,Shoes,2,Alipay,1,2023,36-50岁
+C109489,Male,23,Food & Beverage,3,Alipay,1,2023,18-25岁
+C269751,Female,48,Souvenir,4,Card,1,2023,36-50岁
+C266462,Male,27,Clothing,1,Card,1,2023,26-35岁
+C986860,Male,39,Toys,3,Alipay,1,2023,36-50岁
+C278588,Female,35,Cosmetics,5,WeChat Pay,1,2023,26-35岁
+C134691,Female,50,Cosmetics,4,Card,1,2023,36-50岁
+C284031,Male,29,Food & Beverage,2,Card,1,2023,26-35岁
+C109593,Female,66,Clothing,1,Card,1,2023,50岁以上
+C299172,Male,56,Clothing,1,Card,1,2023,50岁以上
+C289802,Female,54,Shoes,4,Alipay,1,2023,50岁以上
+C210614,Female,42,Toys,1,WeChat Pay,1,2023,36-50岁
+C218295,Female,61,Shoes,5,WeChat Pay,1,2023,50岁以上
+C703073,Female,43,Food & Beverage,2,Alipay,1,2023,36-50岁
+C292758,Male,47,Clothing,1,Alipay,1,2023,36-50岁
+C162986,Male,21,Technology,4,Alipay,1,2023,18-25岁
+C113739,Male,38,Clothing,4,Card,1,2023,36-50岁
+C264687,Female,52,Food & Beverage,5,Alipay,1,2023,50岁以上
+C200317,Female,19,Clothing,3,Alipay,1,2023,18-25岁
+C267843,Male,58,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C690345,Female,42,Shoes,3,Card,1,2023,36-50岁
+C114606,Female,34,Shoes,1,WeChat Pay,1,2023,26-35岁
+C884264,Male,60,Books,5,Alipay,1,2023,50岁以上
+C766767,Male,67,Books,5,Card,1,2023,50岁以上
+C300832,Male,37,Clothing,3,Alipay,1,2023,36-50岁
+C812425,Female,53,Shoes,4,Card,1,2023,50岁以上
+C105474,Female,55,Cosmetics,1,Alipay,1,2023,50岁以上
+C108756,Female,45,Cosmetics,3,Alipay,1,2023,36-50岁
+C179915,Male,40,Clothing,3,WeChat Pay,1,2023,36-50岁
+C184322,Female,61,Cosmetics,1,Card,1,2023,50岁以上
+C158827,Female,50,Shoes,4,Alipay,1,2023,36-50岁
+C120118,Male,55,Cosmetics,5,Alipay,1,2023,50岁以上
+C310676,Female,59,Clothing,5,WeChat Pay,1,2023,50岁以上
+C845711,Female,34,Books,2,Alipay,1,2023,26-35岁
+C709824,Female,68,Technology,4,WeChat Pay,1,2023,50岁以上
+C162162,Male,30,Shoes,2,Card,1,2023,26-35岁
+C245681,Female,42,Clothing,5,Alipay,1,2023,36-50岁
+C187110,Female,27,Clothing,4,WeChat Pay,1,2023,26-35岁
+C197522,Male,39,Cosmetics,4,Alipay,1,2023,36-50岁
+C334601,Female,26,Clothing,5,Card,1,2023,26-35岁
+C382952,Male,18,Souvenir,2,Alipay,1,2023,18-25岁
+C313275,Female,34,Souvenir,5,Card,1,2023,26-35岁
+C119219,Female,68,Shoes,2,Alipay,1,2023,50岁以上
+C131842,Female,31,Food & Beverage,1,WeChat Pay,1,2023,26-35岁
+C136014,Male,49,Cosmetics,1,Card,1,2023,36-50岁
+C283350,Female,29,Cosmetics,5,Alipay,1,2023,26-35岁
+C125296,Female,41,Books,3,Card,1,2023,36-50岁
+C894269,Female,69,Shoes,4,WeChat Pay,1,2023,50岁以上
+C625736,Female,18,Books,4,Alipay,1,2023,18-25岁
+C144276,Female,66,Food & Beverage,5,Alipay,1,2023,50岁以上
+C125800,Female,41,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C187422,Female,69,Clothing,2,Card,1,2023,50岁以上
+C488263,Female,64,Clothing,1,Card,1,2023,50岁以上
+C134039,Female,69,Food & Beverage,5,Alipay,1,2023,50岁以上
+C243451,Female,36,Clothing,1,Card,1,2023,36-50岁
+C353540,Male,20,Food & Beverage,5,Card,1,2023,18-25岁
+C572091,Female,38,Food & Beverage,2,Card,1,2023,36-50岁
+C289260,Female,36,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C279559,Female,23,Clothing,2,Alipay,1,2023,18-25岁
+C661696,Female,53,Technology,5,Card,1,2023,50岁以上
+C203624,Male,24,Food & Beverage,1,Card,1,2023,18-25岁
+C325757,Female,61,Clothing,3,Card,1,2023,50岁以上
+C272792,Female,29,Clothing,4,Card,1,2023,26-35岁
+C198062,Male,36,Cosmetics,3,Card,1,2023,36-50岁
+C297260,Male,31,Shoes,5,Alipay,1,2023,26-35岁
+C952467,Female,37,Shoes,5,Card,1,2023,36-50岁
+C318000,Male,42,Clothing,4,Alipay,1,2023,36-50岁
+C311661,Female,54,Toys,4,Card,1,2023,50岁以上
+C205210,Female,60,Shoes,3,WeChat Pay,1,2023,50岁以上
+C876606,Female,59,Clothing,2,Card,1,2023,50岁以上
+C155210,Male,18,Technology,1,Card,1,2023,18-25岁
+C173996,Female,59,Cosmetics,1,Card,1,2023,50岁以上
+C295545,Female,64,Clothing,3,Alipay,1,2023,50岁以上
+C208335,Male,22,Cosmetics,3,Alipay,1,2023,18-25岁
+C496957,Male,48,Shoes,1,Alipay,1,2023,36-50岁
+C226901,Male,52,Toys,3,Card,1,2023,50岁以上
+C525444,Female,36,Clothing,5,Alipay,1,2023,36-50岁
+C644501,Female,45,Cosmetics,3,Card,1,2023,36-50岁
+C226800,Female,65,Technology,2,Alipay,1,2023,50岁以上
+C120670,Female,58,Clothing,3,Card,1,2023,50岁以上
+C472457,Male,39,Clothing,4,Alipay,1,2023,36-50岁
+C851697,Female,39,Books,5,Alipay,1,2023,36-50岁
+C214743,Male,67,Toys,2,Card,1,2023,50岁以上
+C335983,Male,20,Clothing,4,Card,1,2023,18-25岁
+C309927,Male,30,Shoes,1,Alipay,1,2023,26-35岁
+C241345,Female,40,Toys,4,Alipay,1,2023,36-50岁
+C151925,Female,18,Clothing,3,Alipay,1,2023,18-25岁
+C535096,Female,49,Clothing,1,Alipay,1,2023,36-50岁
+C219995,Female,30,Clothing,3,WeChat Pay,1,2023,26-35岁
+C623628,Female,35,Clothing,3,Card,1,2023,26-35岁
+C202744,Female,51,Food & Beverage,1,Card,1,2023,50岁以上
+C654762,Female,54,Clothing,5,WeChat Pay,1,2023,50岁以上
+C135162,Female,49,Clothing,4,WeChat Pay,1,2023,36-50岁
+C599749,Female,49,Cosmetics,1,Card,1,2023,36-50岁
+C194270,Male,33,Books,4,Card,1,2023,26-35岁
+C176551,Female,27,Food & Beverage,5,Alipay,1,2023,26-35岁
+C968038,Female,60,Clothing,3,WeChat Pay,1,2023,50岁以上
+C696396,Female,42,Souvenir,1,WeChat Pay,1,2023,36-50岁
+C208165,Male,48,Clothing,5,Alipay,1,2023,36-50岁
+C934207,Female,58,Food & Beverage,4,Card,1,2023,50岁以上
+C228581,Male,54,Clothing,2,Card,1,2023,50岁以上
+C227568,Female,68,Clothing,5,Alipay,1,2023,50岁以上
+C297518,Female,24,Shoes,3,WeChat Pay,1,2023,18-25岁
+C827434,Male,65,Clothing,1,Card,1,2023,50岁以上
+C129645,Female,59,Clothing,2,Alipay,1,2023,50岁以上
+C259341,Male,32,Cosmetics,1,Card,1,2023,26-35岁
+C163096,Male,27,Cosmetics,1,Alipay,1,2023,26-35岁
+C234828,Female,48,Clothing,2,Card,1,2023,36-50岁
+C265704,Male,67,Clothing,2,WeChat Pay,1,2023,50岁以上
+C630983,Male,27,Food & Beverage,4,WeChat Pay,1,2023,26-35岁
+C196894,Female,54,Clothing,4,WeChat Pay,1,2023,50岁以上
+C319815,Male,28,Food & Beverage,4,Card,1,2023,26-35岁
+C159217,Male,56,Clothing,3,Card,1,2023,50岁以上
+C751695,Female,43,Food & Beverage,3,WeChat Pay,1,2023,36-50岁
+C169195,Female,62,Cosmetics,3,Alipay,1,2023,50岁以上
+C149392,Female,52,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C314798,Female,51,Clothing,3,WeChat Pay,1,2023,50岁以上
+C197040,Female,60,Clothing,1,Card,1,2023,50岁以上
+C239069,Male,53,Clothing,5,Card,1,2023,50岁以上
+C908588,Male,37,Clothing,5,Card,1,2023,36-50岁
+C335089,Female,19,Cosmetics,4,WeChat Pay,1,2023,18-25岁
+C300779,Male,52,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C330674,Female,30,Clothing,5,Alipay,1,2023,26-35岁
+C293126,Female,25,Toys,3,Card,1,2023,18-25岁
+C312025,Female,50,Technology,2,Card,1,2023,36-50岁
+C330392,Female,61,Toys,2,Card,1,2023,50岁以上
+C279326,Female,45,Clothing,5,WeChat Pay,1,2023,36-50岁
+C283913,Female,26,Cosmetics,5,Alipay,1,2023,26-35岁
+C247307,Male,26,Food & Beverage,5,Alipay,1,2023,26-35岁
+C262603,Female,44,Books,5,Card,1,2023,36-50岁
+C115590,Female,65,Clothing,2,WeChat Pay,1,2023,50岁以上
+C153677,Male,22,Souvenir,4,WeChat Pay,1,2023,18-25岁
+C271390,Female,23,Books,3,Card,1,2023,18-25岁
+C660237,Male,47,Clothing,5,WeChat Pay,1,2023,36-50岁
+C801804,Female,26,Clothing,2,WeChat Pay,1,2023,26-35岁
+C284314,Female,36,Shoes,2,Card,1,2023,36-50岁
+C119279,Female,63,Toys,5,Card,1,2023,50岁以上
+C218951,Female,60,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C715295,Male,37,Food & Beverage,3,Card,1,2023,36-50岁
+C296713,Female,47,Clothing,5,Alipay,1,2023,36-50岁
+C281073,Female,55,Clothing,3,Alipay,1,2023,50岁以上
+C225218,Female,35,Technology,1,Card,1,2023,26-35岁
+C207786,Female,68,Cosmetics,5,Alipay,1,2023,50岁以上
+C219598,Male,67,Shoes,3,Alipay,1,2023,50岁以上
+C128475,Female,60,Clothing,1,Alipay,1,2023,50岁以上
+C946714,Female,26,Clothing,4,Alipay,1,2023,26-35岁
+C607903,Female,44,Clothing,2,Alipay,1,2023,36-50岁
+C285875,Female,55,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C256457,Female,68,Clothing,4,Alipay,1,2023,50岁以上
+C147703,Male,51,Clothing,1,Card,1,2023,50岁以上
+C273447,Female,49,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C419768,Male,20,Clothing,3,WeChat Pay,1,2023,18-25岁
+C265738,Female,47,Technology,5,Card,1,2023,36-50岁
+C338164,Female,24,Technology,5,Alipay,1,2023,18-25岁
+C327600,Female,60,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C332389,Female,46,Clothing,2,WeChat Pay,1,2023,36-50岁
+C137765,Female,25,Cosmetics,4,Card,1,2023,18-25岁
+C246331,Male,58,Clothing,1,Card,1,2023,50岁以上
+C283395,Male,25,Cosmetics,3,WeChat Pay,1,2023,18-25岁
+C205872,Male,42,Cosmetics,4,Alipay,1,2023,36-50岁
+C105467,Male,37,Food & Beverage,5,Card,1,2023,36-50岁
+C201303,Male,54,Food & Beverage,3,Card,1,2023,50岁以上
+C179409,Female,59,Books,3,WeChat Pay,1,2023,50岁以上
+C279812,Female,49,Clothing,3,Card,1,2023,36-50岁
+C805764,Male,63,Clothing,3,Alipay,1,2023,50岁以上
+C145731,Male,23,Technology,4,WeChat Pay,1,2023,18-25岁
+C198069,Male,40,Clothing,4,Alipay,1,2023,36-50岁
+C647607,Male,41,Clothing,1,Card,1,2023,36-50岁
+C213266,Female,65,Clothing,2,Card,1,2023,50岁以上
+C256176,Female,21,Clothing,1,Alipay,1,2023,18-25岁
+C540643,Female,64,Shoes,3,Alipay,1,2023,50岁以上
+C322273,Female,25,Clothing,5,Alipay,1,2023,18-25岁
+C312949,Female,63,Clothing,4,Card,1,2023,50岁以上
+C185599,Female,59,Cosmetics,4,Card,1,2023,50岁以上
+C156504,Female,59,Souvenir,1,Card,1,2023,50岁以上
+C220743,Female,53,Books,3,WeChat Pay,1,2023,50岁以上
+C140196,Female,57,Clothing,5,Card,1,2023,50岁以上
+C316439,Female,50,Cosmetics,3,Alipay,1,2023,36-50岁
+C169903,Male,20,Books,3,WeChat Pay,1,2023,18-25岁
+C392896,Female,43,Food & Beverage,3,Card,1,2023,36-50岁
+C301289,Male,58,Shoes,3,Alipay,1,2023,50岁以上
+C272483,Male,48,Clothing,5,WeChat Pay,1,2023,36-50岁
+C150679,Female,19,Souvenir,1,Alipay,1,2023,18-25岁
+C941937,Female,67,Shoes,2,Alipay,1,2023,50岁以上
+C268632,Male,27,Clothing,5,WeChat Pay,1,2023,26-35岁
+C202069,Male,19,Books,1,Alipay,1,2023,18-25岁
+C289439,Male,27,Clothing,5,Card,1,2023,26-35岁
+C290907,Female,21,Clothing,1,WeChat Pay,1,2023,18-25岁
+C259810,Male,18,Cosmetics,2,WeChat Pay,1,2023,18-25岁
+C314796,Female,26,Toys,2,WeChat Pay,1,2023,26-35岁
+C202707,Female,49,Food & Beverage,5,Card,1,2023,36-50岁
+C322478,Female,39,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C108441,Female,30,Cosmetics,4,Alipay,1,2023,26-35岁
+C301517,Female,31,Food & Beverage,1,Card,1,2023,26-35岁
+C352229,Male,51,Clothing,3,Alipay,1,2023,50岁以上
+C141291,Male,48,Food & Beverage,4,WeChat Pay,1,2023,36-50岁
+C255859,Female,47,Clothing,1,Alipay,1,2023,36-50岁
+C307765,Female,51,Food & Beverage,5,Card,1,2023,50岁以上
+C217292,Male,48,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C336474,Female,23,Cosmetics,4,Alipay,1,2023,18-25岁
+C168448,Female,43,Cosmetics,1,Alipay,1,2023,36-50岁
+C324518,Male,38,Toys,2,Card,1,2023,36-50岁
+C244394,Male,67,Souvenir,1,Card,1,2023,50岁以上
+C192180,Female,55,Clothing,3,Card,1,2023,50岁以上
+C110697,Female,65,Toys,1,Alipay,1,2023,50岁以上
+C137520,Female,18,Clothing,2,WeChat Pay,1,2023,18-25岁
+C299718,Male,64,Food & Beverage,2,WeChat Pay,1,2023,50岁以上
+C881464,Female,37,Clothing,4,Alipay,1,2023,36-50岁
+C218325,Female,39,Shoes,3,Card,1,2023,36-50岁
+C174280,Female,20,Clothing,5,WeChat Pay,1,2023,18-25岁
+C216475,Male,29,Cosmetics,1,Alipay,1,2023,26-35岁
+C188254,Female,28,Clothing,1,Card,1,2023,26-35岁
+C237735,Male,19,Toys,4,Card,1,2023,18-25岁
+C377947,Male,57,Food & Beverage,5,Card,1,2023,50岁以上
+C743987,Male,34,Food & Beverage,2,WeChat Pay,1,2023,26-35岁
+C583645,Female,52,Clothing,5,WeChat Pay,1,2023,50岁以上
+C175807,Female,35,Cosmetics,5,WeChat Pay,1,2023,26-35岁
+C203766,Female,37,Technology,1,WeChat Pay,1,2023,36-50岁
+C211457,Female,33,Clothing,4,WeChat Pay,1,2023,26-35岁
+C154493,Female,60,Clothing,3,Card,1,2023,50岁以上
+C313944,Male,34,Clothing,2,Card,1,2023,26-35岁
+C291505,Female,47,Toys,2,Card,1,2023,36-50岁
+C289338,Female,27,Clothing,2,Alipay,1,2023,26-35岁
+C121098,Female,38,Toys,4,Alipay,1,2023,36-50岁
+C304164,Female,48,Toys,5,Card,1,2023,36-50岁
+C251316,Male,33,Toys,3,Card,1,2023,26-35岁
+C331778,Male,60,Toys,4,Card,1,2023,50岁以上
+C264437,Female,63,Food & Beverage,1,Card,1,2023,50岁以上
+C105807,Male,26,Toys,3,WeChat Pay,1,2023,26-35岁
+C842175,Female,41,Shoes,4,WeChat Pay,1,2023,36-50岁
+C308775,Male,18,Toys,5,WeChat Pay,1,2023,18-25岁
+C133434,Female,57,Clothing,3,Alipay,1,2023,50岁以上
+C971436,Female,67,Clothing,3,Alipay,1,2023,50岁以上
+C169976,Female,63,Clothing,3,Card,1,2023,50岁以上
+C278148,Male,38,Books,5,Card,1,2023,36-50岁
+C336374,Female,43,Food & Beverage,4,Card,1,2023,36-50岁
+C302350,Male,18,Shoes,4,Card,1,2023,18-25岁
+C235090,Female,59,Food & Beverage,2,Alipay,1,2023,50岁以上
+C157782,Female,60,Books,3,Alipay,1,2023,50岁以上
+C527285,Female,30,Souvenir,1,WeChat Pay,1,2023,26-35岁
+C673066,Male,48,Cosmetics,5,Card,1,2023,36-50岁
+C249469,Male,32,Food & Beverage,2,Card,1,2023,26-35岁
+C122762,Female,27,Clothing,3,WeChat Pay,1,2023,26-35岁
+C114628,Female,22,Clothing,5,Alipay,1,2023,18-25岁
+C239514,Female,48,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C253605,Male,45,Shoes,5,Card,1,2023,36-50岁
+C782590,Male,37,Shoes,2,Alipay,1,2023,36-50岁
+C315653,Female,37,Cosmetics,1,Card,1,2023,36-50岁
+C244734,Female,64,Cosmetics,3,Card,1,2023,50岁以上
+C140512,Male,19,Toys,5,WeChat Pay,1,2023,18-25岁
+C262483,Female,66,Food & Beverage,1,Card,1,2023,50岁以上
+C295124,Male,54,Clothing,1,Card,1,2023,50岁以上
+C765889,Male,21,Clothing,1,Alipay,1,2023,18-25岁
+C385215,Male,22,Cosmetics,3,Alipay,1,2023,18-25岁
+C261060,Female,54,Shoes,1,Card,1,2023,50岁以上
+C983848,Female,26,Clothing,5,Card,1,2023,26-35岁
+C278511,Male,32,Cosmetics,4,Card,1,2023,26-35岁
+C114112,Male,45,Clothing,3,Card,1,2023,36-50岁
+C142176,Female,67,Clothing,2,Card,1,2023,50岁以上
+C316943,Female,61,Shoes,1,Alipay,1,2023,50岁以上
+C273115,Female,66,Clothing,4,Card,1,2023,50岁以上
+C869501,Male,43,Books,3,WeChat Pay,1,2023,36-50岁
+C237806,Male,50,Clothing,4,WeChat Pay,1,2023,36-50岁
+C299211,Female,58,Books,2,Card,1,2023,50岁以上
+C156711,Male,64,Technology,1,Alipay,1,2023,50岁以上
+C293696,Male,58,Clothing,1,Alipay,1,2023,50岁以上
+C269376,Female,30,Technology,3,Alipay,1,2023,26-35岁
+C225672,Female,24,Technology,2,Card,1,2023,18-25岁
+C220755,Male,64,Clothing,5,Card,1,2023,50岁以上
+C306595,Female,42,Technology,3,Card,1,2023,36-50岁
+C291689,Male,21,Clothing,1,Card,1,2023,18-25岁
+C289028,Male,40,Food & Beverage,2,Card,1,2023,36-50岁
+C299323,Male,47,Clothing,5,Card,1,2023,36-50岁
+C192050,Male,20,Cosmetics,3,WeChat Pay,1,2023,18-25岁
+C274619,Female,25,Toys,5,Alipay,1,2023,18-25岁
+C978942,Female,47,Cosmetics,1,Alipay,1,2023,36-50岁
+C170900,Male,65,Cosmetics,3,Card,1,2023,50岁以上
+C242120,Female,31,Clothing,3,Card,1,2023,26-35岁
+C165789,Female,31,Clothing,4,Alipay,1,2023,26-35岁
+C574716,Male,25,Clothing,4,WeChat Pay,1,2023,18-25岁
+C192765,Female,33,Food & Beverage,5,Alipay,1,2023,26-35岁
+C318807,Male,34,Toys,5,Alipay,1,2023,26-35岁
+C307353,Male,39,Cosmetics,3,Card,1,2023,36-50岁
+C111257,Female,68,Food & Beverage,4,Alipay,1,2023,50岁以上
+C573715,Male,42,Souvenir,1,Alipay,1,2023,36-50岁
+C254457,Female,40,Books,5,Card,1,2023,36-50岁
+C141987,Male,46,Food & Beverage,4,Alipay,1,2023,36-50岁
+C189683,Male,42,Books,4,Card,1,2023,36-50岁
+C130861,Male,21,Toys,3,Card,1,2023,18-25岁
+C266593,Female,46,Clothing,3,Card,1,2023,36-50岁
+C152300,Female,49,Technology,1,Alipay,1,2023,36-50岁
+C230139,Male,69,Toys,1,Card,1,2023,50岁以上
+C133849,Male,35,Food & Beverage,4,Alipay,1,2023,26-35岁
+C223099,Female,52,Clothing,1,WeChat Pay,1,2023,50岁以上
+C316886,Male,58,Cosmetics,4,Alipay,1,2023,50岁以上
+C691678,Female,40,Clothing,1,WeChat Pay,1,2023,36-50岁
+C279009,Female,59,Clothing,1,Alipay,1,2023,50岁以上
+C447390,Female,32,Food & Beverage,2,Card,1,2023,26-35岁
+C635660,Female,47,Cosmetics,2,Card,1,2023,36-50岁
+C253382,Male,39,Food & Beverage,3,Card,1,2023,36-50岁
+C153157,Male,25,Food & Beverage,3,Card,1,2023,18-25岁
+C910754,Female,33,Food & Beverage,3,WeChat Pay,1,2023,26-35岁
+C140756,Male,29,Shoes,1,Card,1,2023,26-35岁
+C256561,Female,21,Shoes,5,Card,1,2023,18-25岁
+C190179,Female,45,Clothing,1,Alipay,1,2023,36-50岁
+C801613,Male,19,Food & Beverage,3,Alipay,1,2023,18-25岁
+C965850,Female,42,Toys,3,Alipay,1,2023,36-50岁
+C160252,Male,53,Clothing,4,Alipay,1,2023,50岁以上
+C169370,Male,31,Clothing,5,Card,1,2023,26-35岁
+C199109,Female,41,Books,5,Alipay,1,2023,36-50岁
+C215722,Male,49,Clothing,2,WeChat Pay,1,2023,36-50岁
+C269696,Male,65,Cosmetics,5,Card,1,2023,50岁以上
+C582445,Female,35,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C191511,Male,48,Toys,4,Alipay,1,2023,36-50岁
+C155994,Female,31,Clothing,4,Card,1,2023,26-35岁
+C171691,Male,19,Cosmetics,4,Card,1,2023,18-25岁
+C163432,Female,20,Shoes,1,Card,1,2023,18-25岁
+C248634,Female,47,Clothing,1,Card,1,2023,36-50岁
+C284418,Female,28,Cosmetics,5,Alipay,1,2023,26-35岁
+C166265,Male,39,Technology,2,Alipay,1,2023,36-50岁
+C164285,Female,18,Cosmetics,5,Card,1,2023,18-25岁
+C276262,Male,21,Food & Beverage,2,Card,1,2023,18-25岁
+C227012,Male,56,Clothing,3,Alipay,1,2023,50岁以上
+C188136,Male,54,Toys,1,Card,1,2023,50岁以上
+C132816,Male,56,Food & Beverage,1,Alipay,1,2023,50岁以上
+C242763,Male,50,Food & Beverage,2,Alipay,1,2023,36-50岁
+C200462,Male,53,Cosmetics,3,Alipay,1,2023,50岁以上
+C256448,Female,51,Shoes,1,WeChat Pay,1,2023,50岁以上
+C265036,Male,18,Shoes,4,Alipay,1,2023,18-25岁
+C325050,Female,44,Shoes,2,Card,1,2023,36-50岁
+C140467,Male,20,Clothing,2,Card,1,2023,18-25岁
+C152838,Female,40,Books,4,WeChat Pay,1,2023,36-50岁
+C708499,Male,32,Toys,2,Alipay,1,2023,26-35岁
+C145826,Female,63,Food & Beverage,3,Alipay,1,2023,50岁以上
+C117452,Male,61,Books,4,Alipay,1,2023,50岁以上
+C235354,Male,62,Clothing,4,Alipay,1,2023,50岁以上
+C125402,Female,42,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C932356,Male,42,Clothing,1,WeChat Pay,1,2023,36-50岁
+C675111,Female,46,Books,5,Alipay,1,2023,36-50岁
+C223948,Male,21,Clothing,1,WeChat Pay,1,2023,18-25岁
+C215406,Male,32,Cosmetics,4,Alipay,1,2023,26-35岁
+C186486,Male,69,Clothing,5,Card,1,2023,50岁以上
+C203526,Female,63,Food & Beverage,2,Alipay,1,2023,50岁以上
+C703338,Female,38,Clothing,1,Alipay,1,2023,36-50岁
+C234120,Female,25,Cosmetics,5,Alipay,1,2023,18-25岁
+C289665,Female,58,Technology,2,WeChat Pay,1,2023,50岁以上
+C862694,Male,56,Souvenir,2,WeChat Pay,1,2023,50岁以上
+C908646,Female,52,Technology,5,Alipay,1,2023,50岁以上
+C807272,Female,56,Clothing,2,Card,1,2023,50岁以上
+C123272,Female,50,Food & Beverage,5,Card,1,2023,36-50岁
+C186797,Female,30,Shoes,1,Card,1,2023,26-35岁
+C101143,Male,46,Clothing,5,Card,1,2023,36-50岁
+C247197,Male,20,Clothing,5,WeChat Pay,1,2023,18-25岁
+C261987,Male,34,Toys,1,Card,1,2023,26-35岁
+C166202,Male,44,Clothing,1,Card,1,2023,36-50岁
+C100551,Female,32,Technology,1,WeChat Pay,1,2023,26-35岁
+C291392,Male,69,Food & Beverage,1,Alipay,1,2023,50岁以上
+C214950,Female,20,Clothing,3,Card,1,2023,18-25岁
+C306273,Female,33,Clothing,5,Alipay,1,2023,26-35岁
+C156621,Male,25,Shoes,2,Alipay,1,2023,18-25岁
+C322009,Male,61,Food & Beverage,4,Alipay,1,2023,50岁以上
+C116802,Male,66,Cosmetics,4,Alipay,1,2023,50岁以上
+C876168,Female,23,Toys,3,WeChat Pay,1,2023,18-25岁
+C540861,Male,63,Souvenir,5,WeChat Pay,1,2023,50岁以上
+C157362,Female,52,Clothing,4,Card,1,2023,50岁以上
+C184762,Female,21,Clothing,3,Card,1,2023,18-25岁
+C301719,Female,27,Clothing,3,Card,1,2023,26-35岁
+C216760,Female,50,Clothing,5,Card,1,2023,36-50岁
+C245194,Female,29,Technology,1,Alipay,1,2023,26-35岁
+C833710,Male,62,Toys,3,WeChat Pay,1,2023,50岁以上
+C241484,Female,29,Food & Beverage,5,WeChat Pay,1,2023,26-35岁
+C167454,Male,45,Cosmetics,3,Card,1,2023,36-50岁
+C141429,Male,35,Clothing,5,Alipay,1,2023,26-35岁
+C287582,Male,18,Food & Beverage,3,Card,1,2023,18-25岁
+C202265,Female,59,Toys,1,Alipay,1,2023,50岁以上
+C274092,Female,64,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C720872,Female,20,Cosmetics,2,Card,1,2023,18-25岁
+C648635,Male,55,Technology,3,Alipay,1,2023,50岁以上
+C335830,Male,38,Food & Beverage,5,Card,1,2023,36-50岁
+C333209,Female,20,Food & Beverage,3,Card,1,2023,18-25岁
+C254563,Female,50,Shoes,4,Alipay,1,2023,36-50岁
+C188350,Female,39,Technology,1,WeChat Pay,1,2023,36-50岁
+C471629,Female,63,Clothing,1,WeChat Pay,1,2023,50岁以上
+C325876,Female,66,Books,5,Alipay,1,2023,50岁以上
+C437917,Male,64,Books,3,Alipay,1,2023,50岁以上
+C338100,Female,67,Food & Beverage,5,Alipay,1,2023,50岁以上
+C105655,Male,27,Clothing,2,Card,1,2023,26-35岁
+C131510,Male,20,Technology,3,Alipay,1,2023,18-25岁
+C685322,Female,42,Shoes,2,Card,1,2023,36-50岁
+C300157,Female,46,Cosmetics,1,Card,1,2023,36-50岁
+C208600,Male,19,Cosmetics,3,Card,1,2023,18-25岁
+C222757,Female,27,Food & Beverage,1,Card,1,2023,26-35岁
+C528600,Male,20,Toys,1,Alipay,1,2023,18-25岁
+C302421,Female,65,Cosmetics,2,Card,1,2023,50岁以上
+C287263,Female,68,Souvenir,1,Card,1,2023,50岁以上
+C280246,Female,21,Clothing,4,Card,1,2023,18-25岁
+C144080,Female,22,Food & Beverage,1,Alipay,1,2023,18-25岁
+C104592,Female,33,Shoes,1,Card,1,2023,26-35岁
+C965330,Female,22,Food & Beverage,3,Card,1,2023,18-25岁
+C201651,Female,24,Clothing,2,Card,1,2023,18-25岁
+C212298,Female,33,Toys,2,Alipay,1,2023,26-35岁
+C111588,Female,19,Technology,1,Card,1,2023,18-25岁
+C237024,Female,30,Souvenir,5,Card,1,2023,26-35岁
+C420714,Male,32,Food & Beverage,4,Card,1,2023,26-35岁
+C317532,Female,24,Cosmetics,5,WeChat Pay,1,2023,18-25岁
+C138611,Female,67,Food & Beverage,4,Card,1,2023,50岁以上
+C194729,Female,63,Food & Beverage,2,Card,1,2023,50岁以上
+C117386,Male,47,Clothing,4,WeChat Pay,1,2023,36-50岁
+C279142,Female,25,Toys,4,Card,1,2023,18-25岁
+C261710,Male,48,Food & Beverage,5,Card,1,2023,36-50岁
+C194406,Male,34,Clothing,2,Card,1,2023,26-35岁
+C539296,Male,60,Clothing,1,Alipay,1,2023,50岁以上
+C409727,Female,29,Shoes,2,WeChat Pay,1,2023,26-35岁
+C259856,Female,57,Cosmetics,2,Alipay,1,2023,50岁以上
+C896554,Male,63,Clothing,3,Card,1,2023,50岁以上
+C701005,Female,51,Clothing,5,Alipay,1,2023,50岁以上
+C132104,Male,23,Food & Beverage,3,Alipay,1,2023,18-25岁
+C333158,Female,38,Technology,3,WeChat Pay,1,2023,36-50岁
+C978059,Male,65,Food & Beverage,5,Alipay,1,2023,50岁以上
+C185756,Female,41,Clothing,2,Card,1,2023,36-50岁
+C126243,Male,60,Clothing,2,Alipay,1,2023,50岁以上
+C265102,Female,49,Clothing,2,Alipay,1,2023,36-50岁
+C798262,Female,47,Cosmetics,3,Card,1,2023,36-50岁
+C125396,Male,59,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C160487,Male,54,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C203127,Male,62,Cosmetics,1,WeChat Pay,1,2023,50岁以上
+C112863,Female,40,Toys,1,Alipay,1,2023,36-50岁
+C218982,Male,36,Clothing,2,Card,1,2023,36-50岁
+C263222,Female,18,Food & Beverage,2,Alipay,1,2023,18-25岁
+C272069,Male,24,Cosmetics,3,WeChat Pay,1,2023,18-25岁
+C448238,Female,22,Toys,1,Card,1,2023,18-25岁
+C162533,Female,27,Toys,3,Card,1,2023,26-35岁
+C919593,Female,64,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C170200,Female,38,Books,2,Alipay,1,2023,36-50岁
+C238370,Female,37,Cosmetics,1,Card,1,2023,36-50岁
+C266373,Male,63,Cosmetics,5,Alipay,1,2023,50岁以上
+C101432,Male,30,Shoes,5,Card,1,2023,26-35岁
+C444281,Female,66,Clothing,2,Alipay,1,2023,50岁以上
+C346334,Female,62,Cosmetics,5,Card,1,2023,50岁以上
+C252266,Female,30,Clothing,5,Card,1,2023,26-35岁
+C783199,Male,44,Food & Beverage,2,Alipay,1,2023,36-50岁
+C223154,Male,40,Clothing,3,WeChat Pay,1,2023,36-50岁
+C222698,Female,58,Clothing,5,Alipay,1,2023,50岁以上
+C239929,Female,69,Clothing,5,WeChat Pay,1,2023,50岁以上
+C167923,Female,33,Food & Beverage,1,Card,1,2023,26-35岁
+C152497,Male,28,Toys,5,Alipay,1,2023,26-35岁
+C160056,Female,66,Clothing,5,Card,1,2023,50岁以上
+C176863,Male,22,Clothing,4,Card,1,2023,18-25岁
+C307641,Male,52,Toys,4,WeChat Pay,1,2023,50岁以上
+C289379,Female,64,Souvenir,4,Card,1,2023,50岁以上
+C239903,Male,30,Clothing,4,Card,1,2023,26-35岁
+C153525,Female,28,Technology,3,Card,1,2023,26-35岁
+C289923,Female,26,Souvenir,1,Alipay,1,2023,26-35岁
+C269145,Male,64,Clothing,4,Alipay,1,2023,50岁以上
+C331569,Female,31,Clothing,3,Alipay,1,2023,26-35岁
+C338868,Female,32,Food & Beverage,1,Card,1,2023,26-35岁
+C320774,Female,53,Clothing,3,Alipay,1,2023,50岁以上
+C208385,Male,40,Clothing,1,Card,1,2023,36-50岁
+C190451,Female,37,Cosmetics,4,Card,1,2023,36-50岁
+C117810,Female,35,Clothing,4,Card,1,2023,26-35岁
+C246668,Female,24,Food & Beverage,5,Alipay,1,2023,18-25岁
+C135467,Female,58,Clothing,5,Card,1,2023,50岁以上
+C272524,Male,23,Cosmetics,3,WeChat Pay,1,2023,18-25岁
+C700273,Female,56,Cosmetics,4,Alipay,1,2023,50岁以上
+C304963,Female,43,Food & Beverage,4,Card,1,2023,36-50岁
+C255097,Female,56,Clothing,3,Card,1,2023,50岁以上
+C238868,Female,32,Shoes,3,Alipay,1,2023,26-35岁
+C918025,Male,44,Cosmetics,1,Card,1,2023,36-50岁
+C288122,Female,66,Food & Beverage,1,Alipay,1,2023,50岁以上
+C313399,Female,56,Books,5,Card,1,2023,50岁以上
+C121782,Female,66,Shoes,4,WeChat Pay,1,2023,50岁以上
+C144515,Female,31,Clothing,5,Alipay,1,2023,26-35岁
+C331240,Female,40,Shoes,1,Card,1,2023,36-50岁
+C162064,Male,58,Souvenir,2,WeChat Pay,1,2023,50岁以上
+C289983,Female,24,Clothing,3,Card,1,2023,18-25岁
+C150518,Male,65,Clothing,2,Alipay,1,2023,50岁以上
+C186350,Female,41,Shoes,3,Card,1,2023,36-50岁
+C156642,Female,57,Books,3,Card,1,2023,50岁以上
+C213395,Male,55,Clothing,1,Alipay,1,2023,50岁以上
+C188125,Female,42,Food & Beverage,5,Alipay,1,2023,36-50岁
+C173602,Female,63,Clothing,5,Card,1,2023,50岁以上
+C130858,Male,22,Cosmetics,5,Card,1,2023,18-25岁
+C336707,Female,34,Shoes,3,Alipay,1,2023,26-35岁
+C417566,Female,42,Cosmetics,5,Card,1,2023,36-50岁
+C745381,Male,63,Clothing,2,WeChat Pay,1,2023,50岁以上
+C546823,Male,63,Food & Beverage,5,Alipay,1,2023,50岁以上
+C345228,Male,20,Cosmetics,2,Card,1,2023,18-25岁
+C322319,Female,23,Clothing,2,Card,1,2023,18-25岁
+C599716,Female,52,Clothing,2,Card,1,2023,50岁以上
+C184486,Female,63,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C114922,Female,35,Clothing,1,Card,1,2023,26-35岁
+C115389,Male,48,Clothing,3,Card,1,2023,36-50岁
+C311500,Female,47,Souvenir,2,Alipay,1,2023,36-50岁
+C187907,Female,52,Toys,2,Alipay,1,2023,50岁以上
+C282649,Female,66,Toys,3,Alipay,1,2023,50岁以上
+C266912,Male,29,Clothing,4,Alipay,1,2023,26-35岁
+C195930,Male,44,Cosmetics,3,Alipay,1,2023,36-50岁
+C574013,Female,59,Cosmetics,3,Card,1,2023,50岁以上
+C672706,Female,22,Shoes,5,Alipay,1,2023,18-25岁
+C188744,Female,61,Toys,5,Card,1,2023,50岁以上
+C214758,Male,47,Toys,4,Alipay,1,2023,36-50岁
+C249075,Male,30,Clothing,2,Card,1,2023,26-35岁
+C202211,Male,24,Clothing,2,WeChat Pay,1,2023,18-25岁
+C379724,Female,43,Clothing,1,WeChat Pay,1,2023,36-50岁
+C125219,Female,47,Toys,3,Alipay,1,2023,36-50岁
+C318346,Female,59,Technology,5,Card,1,2023,50岁以上
+C202413,Male,54,Clothing,1,Alipay,1,2023,50岁以上
+C106279,Female,57,Clothing,2,Card,1,2023,50岁以上
+C481284,Male,28,Shoes,5,Alipay,1,2023,26-35岁
+C221038,Male,55,Clothing,2,Card,1,2023,50岁以上
+C624968,Female,54,Toys,1,Alipay,1,2023,50岁以上
+C392957,Female,23,Food & Beverage,4,WeChat Pay,1,2023,18-25岁
+C267641,Female,59,Food & Beverage,5,Alipay,1,2023,50岁以上
+C100545,Male,68,Technology,4,Alipay,1,2023,50岁以上
+C555149,Male,43,Clothing,4,Alipay,1,2023,36-50岁
+C178674,Female,19,Technology,1,Card,1,2023,18-25岁
+C610108,Male,42,Food & Beverage,4,Card,1,2023,36-50岁
+C245187,Male,34,Clothing,1,Alipay,1,2023,26-35岁
+C431969,Female,36,Toys,2,Card,1,2023,36-50岁
+C152235,Female,27,Clothing,3,Alipay,1,2023,26-35岁
+C376347,Male,68,Clothing,2,Card,1,2023,50岁以上
+C122692,Female,23,Shoes,4,Card,1,2023,18-25岁
+C256807,Female,31,Clothing,3,WeChat Pay,1,2023,26-35岁
+C315699,Male,30,Toys,5,Alipay,1,2023,26-35岁
+C227819,Female,61,Books,2,Alipay,1,2023,50岁以上
+C109409,Female,24,Clothing,2,Card,1,2023,18-25岁
+C338406,Female,61,Shoes,3,Card,1,2023,50岁以上
+C100713,Male,23,Technology,3,Card,1,2023,18-25岁
+C179237,Male,38,Souvenir,5,Card,1,2023,36-50岁
+C320648,Male,18,Clothing,5,Alipay,1,2023,18-25岁
+C115986,Male,44,Cosmetics,4,Card,1,2023,36-50岁
+C110615,Female,56,Shoes,2,Card,1,2023,50岁以上
+C234263,Female,54,Food & Beverage,3,Alipay,1,2023,50岁以上
+C243582,Female,40,Food & Beverage,4,WeChat Pay,1,2023,36-50岁
+C241404,Female,59,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C274643,Female,28,Souvenir,2,Card,1,2023,26-35岁
+C242259,Male,41,Food & Beverage,1,Card,1,2023,36-50岁
+C240039,Male,63,Food & Beverage,1,Card,1,2023,50岁以上
+C302490,Female,36,Clothing,1,Card,1,2023,36-50岁
+C179443,Male,62,Food & Beverage,4,Card,1,2023,50岁以上
+C289763,Female,45,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C289653,Female,35,Clothing,4,WeChat Pay,1,2023,26-35岁
+C329615,Female,26,Clothing,4,Alipay,1,2023,26-35岁
+C160308,Female,34,Clothing,1,Alipay,1,2023,26-35岁
+C230873,Male,43,Toys,1,Alipay,1,2023,36-50岁
+C156192,Male,63,Cosmetics,3,Alipay,1,2023,50岁以上
+C225054,Male,59,Food & Beverage,5,Alipay,1,2023,50岁以上
+C321091,Female,54,Clothing,1,WeChat Pay,1,2023,50岁以上
+C238649,Female,45,Food & Beverage,5,Alipay,1,2023,36-50岁
+C889118,Female,33,Shoes,1,Card,1,2023,26-35岁
+C326667,Female,67,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C818948,Female,61,Clothing,3,Card,1,2023,50岁以上
+C922993,Female,58,Food & Beverage,5,Card,1,2023,50岁以上
+C166381,Female,45,Clothing,5,Alipay,1,2023,36-50岁
+C566022,Male,29,Food & Beverage,3,Alipay,1,2023,26-35岁
+C167350,Male,59,Shoes,2,Alipay,1,2023,50岁以上
+C161650,Male,40,Technology,1,WeChat Pay,1,2023,36-50岁
+C580162,Male,27,Clothing,5,Alipay,1,2023,26-35岁
+C294283,Male,69,Clothing,1,Card,1,2023,50岁以上
+C108808,Female,26,Toys,1,Alipay,1,2023,26-35岁
+C671128,Female,37,Shoes,1,Card,1,2023,36-50岁
+C226873,Male,42,Clothing,4,Alipay,1,2023,36-50岁
+C274978,Female,29,Food & Beverage,3,Card,1,2023,26-35岁
+C233240,Male,44,Cosmetics,4,Alipay,1,2023,36-50岁
+C332082,Male,25,Food & Beverage,1,Alipay,1,2023,18-25岁
+C230849,Female,31,Souvenir,4,WeChat Pay,1,2023,26-35岁
+C145023,Female,26,Clothing,3,Card,1,2023,26-35岁
+C321243,Male,37,Books,4,Alipay,1,2023,36-50岁
+C332512,Female,46,Cosmetics,1,Card,1,2023,36-50岁
+C240050,Female,65,Food & Beverage,4,Card,1,2023,50岁以上
+C264985,Male,25,Clothing,4,Alipay,1,2023,18-25岁
+C158609,Female,56,Toys,2,Card,1,2023,50岁以上
+C898240,Male,47,Clothing,5,Card,1,2023,36-50岁
+C329878,Male,61,Food & Beverage,5,Card,1,2023,50岁以上
+C209454,Female,50,Food & Beverage,4,Card,1,2023,36-50岁
+C111267,Male,23,Shoes,3,Alipay,1,2023,18-25岁
+C229154,Male,45,Cosmetics,4,Alipay,1,2023,36-50岁
+C309666,Male,30,Clothing,1,Alipay,1,2023,26-35岁
+C325800,Male,57,Food & Beverage,4,Card,1,2023,50岁以上
+C271181,Female,36,Clothing,5,Alipay,1,2023,36-50岁
+C265902,Female,56,Clothing,1,Card,1,2023,50岁以上
+C503270,Male,62,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C113294,Male,63,Souvenir,1,Alipay,1,2023,50岁以上
+C777060,Female,60,Clothing,2,Card,1,2023,50岁以上
+C206019,Female,31,Toys,2,Card,1,2023,26-35岁
+C153222,Female,55,Clothing,4,WeChat Pay,1,2023,50岁以上
+C184553,Male,27,Shoes,3,Card,1,2023,26-35岁
+C204402,Female,36,Food & Beverage,2,Alipay,1,2023,36-50岁
+C266950,Female,38,Shoes,4,WeChat Pay,1,2023,36-50岁
+C128505,Female,19,Shoes,2,Alipay,1,2023,18-25岁
+C227679,Female,29,Souvenir,4,Card,1,2023,26-35岁
+C311272,Female,46,Toys,2,WeChat Pay,1,2023,36-50岁
+C280122,Male,69,Clothing,5,Alipay,1,2023,50岁以上
+C124359,Female,63,Food & Beverage,4,Card,1,2023,50岁以上
+C298276,Female,32,Cosmetics,5,Alipay,1,2023,26-35岁
+C224955,Male,60,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C246303,Male,67,Clothing,2,WeChat Pay,1,2023,50岁以上
+C152557,Female,20,Technology,4,Alipay,1,2023,18-25岁
+C219753,Male,45,Food & Beverage,1,Alipay,1,2023,36-50岁
+C503929,Male,26,Toys,2,Card,1,2023,26-35岁
+C201221,Female,36,Clothing,5,Card,1,2023,36-50岁
+C595042,Female,44,Shoes,3,WeChat Pay,1,2023,36-50岁
+C137998,Female,60,Cosmetics,2,Alipay,1,2023,50岁以上
+C224744,Female,22,Clothing,5,Alipay,1,2023,18-25岁
+C228537,Female,39,Clothing,3,Card,1,2023,36-50岁
+C836378,Female,21,Shoes,2,Card,1,2023,18-25岁
+C295970,Male,48,Clothing,5,WeChat Pay,1,2023,36-50岁
+C147499,Male,63,Clothing,5,Card,1,2023,50岁以上
+C315821,Male,36,Souvenir,1,Card,1,2023,36-50岁
+C175229,Female,62,Cosmetics,5,Card,1,2023,50岁以上
+C110379,Female,29,Toys,1,Alipay,1,2023,26-35岁
+C242784,Female,19,Clothing,2,Card,1,2023,18-25岁
+C798334,Male,20,Clothing,4,Card,1,2023,18-25岁
+C138267,Male,69,Food & Beverage,2,Card,1,2023,50岁以上
+C207285,Female,64,Toys,5,Alipay,1,2023,50岁以上
+C185315,Male,19,Clothing,3,Card,1,2023,18-25岁
+C284113,Male,24,Clothing,2,WeChat Pay,1,2023,18-25岁
+C165060,Male,26,Cosmetics,1,WeChat Pay,1,2023,26-35岁
+C137592,Female,34,Shoes,1,Alipay,1,2023,26-35岁
+C155121,Female,52,Souvenir,2,WeChat Pay,1,2023,50岁以上
+C156966,Female,64,Cosmetics,5,Card,1,2023,50岁以上
+C997269,Female,66,Clothing,2,WeChat Pay,1,2023,50岁以上
+C232581,Male,67,Cosmetics,1,WeChat Pay,1,2023,50岁以上
+C258930,Female,22,Books,5,Alipay,1,2023,18-25岁
+C131861,Male,19,Shoes,1,WeChat Pay,1,2023,18-25岁
+C558449,Male,31,Toys,4,Alipay,1,2023,26-35岁
+C231538,Male,31,Souvenir,3,Alipay,1,2023,26-35岁
+C217077,Male,37,Food & Beverage,4,Alipay,1,2023,36-50岁
+C233655,Male,56,Souvenir,2,WeChat Pay,1,2023,50岁以上
+C207950,Male,39,Clothing,4,WeChat Pay,1,2023,36-50岁
+C184217,Female,24,Food & Beverage,3,Card,1,2023,18-25岁
+C307063,Female,68,Clothing,5,Card,1,2023,50岁以上
+C122492,Female,50,Clothing,3,WeChat Pay,1,2023,36-50岁
+C122643,Female,66,Toys,1,Card,1,2023,50岁以上
+C133508,Male,48,Clothing,1,Card,1,2023,36-50岁
+C190629,Female,57,Clothing,2,Alipay,1,2023,50岁以上
+C339883,Female,42,Clothing,3,Alipay,1,2023,36-50岁
+C182462,Male,68,Clothing,3,Alipay,1,2023,50岁以上
+C290804,Female,48,Shoes,3,Card,1,2023,36-50岁
+C178154,Male,30,Food & Beverage,2,Alipay,1,2023,26-35岁
+C158892,Female,29,Books,5,Card,1,2023,26-35岁
+C640045,Male,48,Clothing,2,Card,1,2023,36-50岁
+C256887,Male,53,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C123045,Male,36,Toys,5,Alipay,1,2023,36-50岁
+C349910,Male,43,Technology,4,Card,1,2023,36-50岁
+C179948,Female,46,Clothing,1,Card,1,2023,36-50岁
+C120585,Female,51,Food & Beverage,1,Card,1,2023,50岁以上
+C263636,Female,63,Shoes,1,Alipay,1,2023,50岁以上
+C100190,Female,37,Toys,1,Card,1,2023,36-50岁
+C309486,Male,57,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C339326,Female,25,Food & Beverage,2,Card,1,2023,18-25岁
+C276387,Female,44,Cosmetics,3,Card,1,2023,36-50岁
+C231583,Male,36,Clothing,5,Alipay,1,2023,36-50岁
+C599435,Male,25,Food & Beverage,3,WeChat Pay,1,2023,18-25岁
+C350540,Female,32,Clothing,1,Card,1,2023,26-35岁
+C413385,Female,63,Cosmetics,3,Card,1,2023,50岁以上
+C218414,Female,49,Clothing,4,Card,1,2023,36-50岁
+C761075,Female,28,Clothing,4,Card,1,2023,26-35岁
+C715864,Female,42,Books,1,Card,1,2023,36-50岁
+C251504,Female,37,Food & Beverage,2,Alipay,1,2023,36-50岁
+C120630,Female,58,Toys,1,Card,1,2023,50岁以上
+C299403,Male,29,Shoes,3,Alipay,1,2023,26-35岁
+C119309,Male,55,Food & Beverage,2,Card,1,2023,50岁以上
+C293675,Female,20,Souvenir,2,Card,1,2023,18-25岁
+C182791,Female,20,Toys,1,Card,1,2023,18-25岁
+C278798,Female,47,Toys,4,Alipay,1,2023,36-50岁
+C187430,Male,27,Cosmetics,2,Card,1,2023,26-35岁
+C155051,Male,36,Clothing,2,Card,1,2023,36-50岁
+C726171,Male,27,Cosmetics,3,Alipay,1,2023,26-35岁
+C221092,Male,63,Shoes,1,Card,1,2023,50岁以上
+C447516,Male,40,Toys,2,Card,1,2023,36-50岁
+C318821,Female,49,Clothing,4,Card,1,2023,36-50岁
+C176333,Male,45,Clothing,5,Alipay,1,2023,36-50岁
+C304277,Male,44,Toys,4,WeChat Pay,1,2023,36-50岁
+C266194,Male,60,Toys,1,WeChat Pay,1,2023,50岁以上
+C224245,Female,56,Clothing,3,Card,1,2023,50岁以上
+C232364,Female,51,Toys,2,Card,1,2023,50岁以上
+C275746,Female,18,Books,4,Card,1,2023,18-25岁
+C797422,Female,68,Toys,2,Card,1,2023,50岁以上
+C192022,Male,40,Toys,4,Card,1,2023,36-50岁
+C209414,Male,41,Clothing,1,Card,1,2023,36-50岁
+C152286,Female,25,Clothing,3,Card,1,2023,18-25岁
+C305923,Male,50,Clothing,3,Alipay,1,2023,36-50岁
+C320800,Female,32,Clothing,2,Alipay,1,2023,26-35岁
+C753593,Male,44,Clothing,1,Alipay,1,2023,36-50岁
+C271076,Female,21,Cosmetics,1,Alipay,1,2023,18-25岁
+C244191,Male,64,Cosmetics,2,Alipay,1,2023,50岁以上
+C322610,Male,35,Cosmetics,4,Card,1,2023,26-35岁
+C135244,Female,54,Toys,5,Alipay,1,2023,50岁以上
+C424910,Male,49,Souvenir,1,Card,1,2023,36-50岁
+C398073,Female,47,Clothing,1,Alipay,1,2023,36-50岁
+C146391,Male,47,Food & Beverage,5,Alipay,1,2023,36-50岁
+C148102,Male,50,Shoes,4,Alipay,1,2023,36-50岁
+C141167,Female,53,Clothing,2,Alipay,1,2023,50岁以上
+C139336,Female,40,Toys,5,Card,1,2023,36-50岁
+C635165,Female,32,Clothing,3,Alipay,1,2023,26-35岁
+C102873,Female,33,Cosmetics,4,Alipay,1,2023,26-35岁
+C133529,Male,30,Books,1,WeChat Pay,1,2023,26-35岁
+C169880,Male,23,Cosmetics,2,Card,1,2023,18-25岁
+C182708,Female,43,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C328840,Female,29,Shoes,1,Card,1,2023,26-35岁
+C511799,Male,67,Toys,5,Alipay,1,2023,50岁以上
+C662021,Male,40,Cosmetics,2,Card,1,2023,36-50岁
+C236672,Female,19,Clothing,1,Card,1,2023,18-25岁
+C280665,Male,51,Books,5,Alipay,1,2023,50岁以上
+C951516,Male,34,Shoes,2,WeChat Pay,1,2023,26-35岁
+C151512,Male,64,Clothing,5,Card,1,2023,50岁以上
+C107934,Female,27,Clothing,5,WeChat Pay,1,2023,26-35岁
+C104013,Female,68,Souvenir,4,Alipay,1,2023,50岁以上
+C858027,Male,56,Clothing,3,Alipay,1,2023,50岁以上
+C506700,Female,55,Food & Beverage,1,Card,1,2023,50岁以上
+C724499,Female,48,Food & Beverage,2,Card,1,2023,36-50岁
+C122765,Male,24,Toys,5,Card,1,2023,18-25岁
+C920846,Female,34,Toys,4,Card,1,2023,26-35岁
+C160705,Male,48,Clothing,1,Alipay,1,2023,36-50岁
+C212228,Female,43,Clothing,3,Alipay,1,2023,36-50岁
+C195794,Male,67,Clothing,5,Card,1,2023,50岁以上
+C127726,Male,20,Shoes,2,Card,1,2023,18-25岁
+C278501,Female,46,Shoes,2,Card,1,2023,36-50岁
+C227233,Male,51,Toys,1,Alipay,1,2023,50岁以上
+C469789,Female,27,Clothing,5,Card,1,2023,26-35岁
+C409959,Male,63,Food & Beverage,5,Card,1,2023,50岁以上
+C277810,Male,26,Shoes,1,Card,1,2023,26-35岁
+C271655,Male,48,Cosmetics,4,Card,1,2023,36-50岁
+C239923,Female,53,Clothing,2,WeChat Pay,1,2023,50岁以上
+C268825,Male,63,Clothing,1,Alipay,1,2023,50岁以上
+C155995,Female,59,Clothing,5,Card,1,2023,50岁以上
+C142638,Female,51,Toys,3,Alipay,1,2023,50岁以上
+C331002,Male,25,Books,4,Card,1,2023,18-25岁
+C308190,Female,37,Toys,4,Card,1,2023,36-50岁
+C167016,Female,55,Toys,2,Alipay,1,2023,50岁以上
+C105405,Female,64,Cosmetics,3,Alipay,1,2023,50岁以上
+C290475,Male,45,Shoes,5,Card,1,2023,36-50岁
+C103229,Female,51,Clothing,5,Alipay,1,2023,50岁以上
+C103598,Female,45,Shoes,2,Card,1,2023,36-50岁
+C286899,Female,62,Toys,3,Alipay,1,2023,50岁以上
+C310512,Male,31,Toys,1,Card,1,2023,26-35岁
+C268039,Male,51,Cosmetics,4,Alipay,1,2023,50岁以上
+C121464,Female,58,Toys,2,Card,1,2023,50岁以上
+C144198,Female,44,Toys,5,Alipay,1,2023,36-50岁
+C177671,Female,61,Clothing,4,Card,1,2023,50岁以上
+C310740,Female,43,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C895461,Male,44,Souvenir,1,Alipay,1,2023,36-50岁
+C275638,Female,19,Shoes,1,Alipay,1,2023,18-25岁
+C258752,Male,22,Clothing,2,Card,1,2023,18-25岁
+C173004,Male,55,Clothing,4,Card,1,2023,50岁以上
+C160520,Female,35,Shoes,2,Card,1,2023,26-35岁
+C140606,Male,22,Clothing,2,Card,1,2023,18-25岁
+C450089,Female,45,Shoes,1,Card,1,2023,36-50岁
+C315571,Female,63,Clothing,4,WeChat Pay,1,2023,50岁以上
+C103297,Female,58,Clothing,5,Card,1,2023,50岁以上
+C121748,Male,42,Clothing,1,Card,1,2023,36-50岁
+C225630,Female,39,Cosmetics,1,Card,1,2023,36-50岁
+C890001,Female,51,Food & Beverage,4,Card,1,2023,50岁以上
+C296094,Female,44,Cosmetics,5,Card,1,2023,36-50岁
+C277908,Male,46,Technology,3,Alipay,1,2023,36-50岁
+C137775,Female,34,Cosmetics,2,Alipay,1,2023,26-35岁
+C129177,Female,24,Food & Beverage,1,Alipay,1,2023,18-25岁
+C144869,Female,29,Books,2,Card,1,2023,26-35岁
+C821259,Male,44,Food & Beverage,5,Card,1,2023,36-50岁
+C141886,Male,22,Clothing,1,WeChat Pay,1,2023,18-25岁
+C268855,Female,65,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C307343,Male,55,Cosmetics,4,Alipay,1,2023,50岁以上
+C309412,Female,45,Technology,5,Card,1,2023,36-50岁
+C340004,Female,32,Toys,3,Card,1,2023,26-35岁
+C297312,Female,43,Cosmetics,5,Alipay,1,2023,36-50岁
+C176806,Female,33,Clothing,3,Alipay,1,2023,26-35岁
+C421033,Female,20,Clothing,2,Card,1,2023,18-25岁
+C154654,Male,69,Clothing,4,Alipay,1,2023,50岁以上
+C186987,Female,52,Toys,4,Alipay,1,2023,50岁以上
+C330531,Female,47,Food & Beverage,3,Alipay,1,2023,36-50岁
+C150036,Female,18,Shoes,4,WeChat Pay,1,2023,18-25岁
+C321663,Male,20,Clothing,5,Card,1,2023,18-25岁
+C780559,Female,69,Cosmetics,1,Alipay,1,2023,50岁以上
+C197047,Male,23,Toys,1,Card,1,2023,18-25岁
+C240876,Female,33,Food & Beverage,3,Alipay,1,2023,26-35岁
+C178893,Male,57,Books,5,WeChat Pay,1,2023,50岁以上
+C193926,Female,58,Food & Beverage,5,Card,1,2023,50岁以上
+C231503,Female,36,Food & Beverage,5,Card,1,2023,36-50岁
+C260547,Female,69,Toys,4,Card,1,2023,50岁以上
+C726240,Female,50,Shoes,1,WeChat Pay,1,2023,36-50岁
+C527472,Female,30,Toys,2,Card,1,2023,26-35岁
+C295200,Female,31,Clothing,2,Alipay,1,2023,26-35岁
+C752964,Male,45,Souvenir,1,WeChat Pay,1,2023,36-50岁
+C336812,Female,53,Technology,5,Card,1,2023,50岁以上
+C251484,Male,29,Shoes,4,Alipay,1,2023,26-35岁
+C759862,Male,46,Food & Beverage,2,Card,1,2023,36-50岁
+C147741,Female,44,Toys,4,Alipay,1,2023,36-50岁
+C269916,Male,31,Shoes,3,Alipay,1,2023,26-35岁
+C226468,Female,50,Toys,2,Card,1,2023,36-50岁
+C190913,Male,47,Souvenir,2,Card,1,2023,36-50岁
+C184051,Female,57,Shoes,2,Card,1,2023,50岁以上
+C116864,Female,28,Books,3,Card,1,2023,26-35岁
+C826311,Female,26,Toys,2,Card,1,2023,26-35岁
+C144795,Female,35,Toys,2,Alipay,1,2023,26-35岁
+C192044,Female,40,Food & Beverage,4,Alipay,1,2023,36-50岁
+C492754,Female,24,Clothing,3,Card,1,2023,18-25岁
+C159237,Female,66,Clothing,3,WeChat Pay,1,2023,50岁以上
+C339052,Male,58,Souvenir,5,Alipay,1,2023,50岁以上
+C625691,Female,33,Food & Beverage,1,Alipay,1,2023,26-35岁
+C304701,Female,35,Clothing,2,Alipay,1,2023,26-35岁
+C153044,Male,42,Clothing,4,Card,1,2023,36-50岁
+C274617,Female,47,Clothing,3,WeChat Pay,1,2023,36-50岁
+C793601,Male,64,Clothing,1,Alipay,1,2023,50岁以上
+C312095,Male,39,Technology,5,Card,1,2023,36-50岁
+C122281,Female,50,Clothing,2,WeChat Pay,1,2023,36-50岁
+C144262,Male,66,Clothing,1,Card,1,2023,50岁以上
+C315075,Female,64,Food & Beverage,2,Card,1,2023,50岁以上
+C733811,Female,44,Cosmetics,1,Card,1,2023,36-50岁
+C245906,Female,57,Shoes,2,Alipay,1,2023,50岁以上
+C145751,Female,31,Technology,4,Alipay,1,2023,26-35岁
+C242279,Male,46,Cosmetics,1,Card,1,2023,36-50岁
+C338638,Female,50,Toys,2,Alipay,1,2023,36-50岁
+C212735,Male,50,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C244266,Female,19,Clothing,3,WeChat Pay,1,2023,18-25岁
+C107267,Female,28,Clothing,1,WeChat Pay,1,2023,26-35岁
+C192824,Female,29,Toys,1,Card,1,2023,26-35岁
+C505692,Female,35,Food & Beverage,3,Card,1,2023,26-35岁
+C201441,Female,28,Clothing,4,Alipay,1,2023,26-35岁
+C152127,Male,68,Toys,2,Card,1,2023,50岁以上
+C319220,Male,24,Toys,4,WeChat Pay,1,2023,18-25岁
+C124780,Female,26,Toys,2,Card,1,2023,26-35岁
+C386236,Female,48,Clothing,5,WeChat Pay,1,2023,36-50岁
+C609386,Male,28,Clothing,1,Card,1,2023,26-35岁
+C270173,Female,38,Clothing,3,Alipay,1,2023,36-50岁
+C263829,Male,44,Clothing,3,Alipay,1,2023,36-50岁
+C325429,Female,45,Clothing,2,Alipay,1,2023,36-50岁
+C199708,Female,40,Cosmetics,4,Card,1,2023,36-50岁
+C936042,Female,56,Clothing,3,Card,1,2023,50岁以上
+C163853,Female,65,Souvenir,4,WeChat Pay,1,2023,50岁以上
+C255435,Female,62,Clothing,3,WeChat Pay,1,2023,50岁以上
+C123799,Male,26,Souvenir,5,Card,1,2023,26-35岁
+C842517,Female,18,Clothing,4,Card,1,2023,18-25岁
+C176516,Male,25,Cosmetics,4,WeChat Pay,1,2023,18-25岁
+C520629,Male,22,Clothing,5,Alipay,1,2023,18-25岁
+C207121,Female,39,Technology,2,Card,1,2023,36-50岁
+C826033,Female,63,Clothing,4,Alipay,1,2023,50岁以上
+C207371,Female,35,Toys,5,Alipay,1,2023,26-35岁
+C525711,Female,68,Cosmetics,5,Alipay,1,2023,50岁以上
+C247046,Male,31,Souvenir,4,Alipay,1,2023,26-35岁
+C141850,Female,42,Toys,5,Alipay,1,2023,36-50岁
+C639119,Female,35,Clothing,3,Card,1,2023,26-35岁
+C162937,Female,60,Clothing,3,WeChat Pay,1,2023,50岁以上
+C123172,Female,38,Technology,4,Card,1,2023,36-50岁
+C317814,Male,68,Clothing,4,Card,1,2023,50岁以上
+C325085,Female,52,Clothing,1,Card,1,2023,50岁以上
+C154351,Male,61,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C249917,Female,26,Food & Beverage,5,Card,1,2023,26-35岁
+C869307,Male,31,Books,2,Card,1,2023,26-35岁
+C727982,Female,42,Toys,2,Card,1,2023,36-50岁
+C251682,Female,21,Souvenir,1,Alipay,1,2023,18-25岁
+C173866,Female,49,Souvenir,4,Card,1,2023,36-50岁
+C950605,Male,19,Clothing,1,Alipay,1,2023,18-25岁
+C178687,Female,29,Food & Beverage,3,Card,1,2023,26-35岁
+C179986,Female,39,Toys,5,Card,1,2023,36-50岁
+C184512,Male,66,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C319256,Female,66,Food & Beverage,2,Alipay,1,2023,50岁以上
+C754535,Male,21,Clothing,4,Card,1,2023,18-25岁
+C193048,Male,31,Food & Beverage,2,Card,1,2023,26-35岁
+C331258,Female,54,Souvenir,5,Alipay,1,2023,50岁以上
+C148649,Female,51,Food & Beverage,2,Card,1,2023,50岁以上
+C655983,Female,46,Cosmetics,4,Card,1,2023,36-50岁
+C685587,Female,30,Food & Beverage,3,Alipay,1,2023,26-35岁
+C520743,Female,44,Clothing,2,Alipay,1,2023,36-50岁
+C873135,Male,30,Clothing,1,Card,1,2023,26-35岁
+C178907,Female,40,Shoes,5,Card,1,2023,36-50岁
+C339980,Female,44,Clothing,5,Card,1,2023,36-50岁
+C290119,Female,37,Shoes,5,Card,1,2023,36-50岁
+C145947,Male,47,Shoes,5,Card,1,2023,36-50岁
+C213417,Female,64,Cosmetics,4,Card,1,2023,50岁以上
+C159465,Female,51,Toys,3,Card,1,2023,50岁以上
+C428460,Male,32,Clothing,5,Card,1,2023,26-35岁
+C136285,Male,35,Clothing,4,Card,1,2023,26-35岁
+C141046,Female,40,Cosmetics,1,Alipay,1,2023,36-50岁
+C309211,Female,54,Food & Beverage,4,Alipay,1,2023,50岁以上
+C141766,Female,28,Cosmetics,2,Alipay,1,2023,26-35岁
+C101414,Male,59,Cosmetics,4,Card,1,2023,50岁以上
+C868498,Female,58,Shoes,3,Alipay,1,2023,50岁以上
+C317053,Female,44,Clothing,1,WeChat Pay,1,2023,36-50岁
+C151685,Female,41,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C509738,Female,47,Cosmetics,5,Alipay,1,2023,36-50岁
+C285457,Male,38,Clothing,3,Alipay,1,2023,36-50岁
+C288756,Male,30,Clothing,3,Card,1,2023,26-35岁
+C834598,Male,19,Clothing,5,WeChat Pay,1,2023,18-25岁
+C261382,Female,24,Clothing,3,WeChat Pay,1,2023,18-25岁
+C251532,Female,31,Cosmetics,3,Alipay,1,2023,26-35岁
+C161675,Female,65,Cosmetics,4,Card,1,2023,50岁以上
+C205635,Female,45,Toys,5,WeChat Pay,1,2023,36-50岁
+C693872,Female,48,Toys,2,Alipay,1,2023,36-50岁
+C183346,Female,67,Cosmetics,3,Card,1,2023,50岁以上
+C274972,Male,43,Cosmetics,5,Card,1,2023,36-50岁
+C199730,Female,47,Clothing,4,WeChat Pay,1,2023,36-50岁
+C316811,Male,45,Toys,4,Card,1,2023,36-50岁
+C321025,Female,55,Technology,5,Alipay,1,2023,50岁以上
+C204007,Female,18,Clothing,5,Card,1,2023,18-25岁
+C388069,Female,67,Shoes,2,Card,1,2023,50岁以上
+C312026,Male,41,Clothing,5,Card,1,2023,36-50岁
+C729106,Male,38,Clothing,1,Card,1,2023,36-50岁
+C997497,Female,35,Clothing,1,Alipay,1,2023,26-35岁
+C167705,Female,42,Food & Beverage,5,Card,1,2023,36-50岁
+C684304,Female,52,Toys,1,Card,1,2023,50岁以上
+C283121,Female,67,Clothing,4,Card,1,2023,50岁以上
+C891862,Female,26,Food & Beverage,3,Card,1,2023,26-35岁
+C334969,Female,38,Food & Beverage,1,Alipay,1,2023,36-50岁
+C111545,Female,21,Toys,5,Card,1,2023,18-25岁
+C310193,Male,27,Clothing,3,WeChat Pay,1,2023,26-35岁
+C216757,Female,29,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C207209,Male,41,Clothing,3,Alipay,1,2023,36-50岁
+C166556,Female,62,Souvenir,1,Alipay,1,2023,50岁以上
+C121727,Male,22,Clothing,4,Alipay,1,2023,18-25岁
+C301056,Male,41,Clothing,4,Card,1,2023,36-50岁
+C237536,Female,43,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C294093,Male,66,Cosmetics,3,Alipay,1,2023,50岁以上
+C328196,Male,22,Shoes,3,Alipay,1,2023,18-25岁
+C219708,Female,20,Clothing,1,WeChat Pay,1,2023,18-25岁
+C157932,Female,43,Books,2,Alipay,1,2023,36-50岁
+C293181,Female,47,Toys,5,WeChat Pay,1,2023,36-50岁
+C221962,Female,50,Clothing,3,Card,1,2023,36-50岁
+C322407,Female,39,Souvenir,2,WeChat Pay,1,2023,36-50岁
+C931299,Female,30,Food & Beverage,3,Alipay,1,2023,26-35岁
+C139105,Female,40,Clothing,4,WeChat Pay,1,2023,36-50岁
+C245461,Male,27,Clothing,2,Alipay,1,2023,26-35岁
+C118617,Female,43,Clothing,3,Card,1,2023,36-50岁
+C373990,Female,51,Toys,4,WeChat Pay,1,2023,50岁以上
+C727720,Female,23,Shoes,1,WeChat Pay,1,2023,18-25岁
+C308917,Female,43,Souvenir,1,Card,1,2023,36-50岁
+C102478,Male,67,Toys,1,Card,1,2023,50岁以上
+C288195,Female,27,Souvenir,2,Alipay,1,2023,26-35岁
+C167540,Female,65,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C214294,Female,42,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C260859,Female,20,Clothing,1,Alipay,1,2023,18-25岁
+C165521,Female,68,Cosmetics,1,Alipay,1,2023,50岁以上
+C823992,Male,46,Food & Beverage,2,Alipay,1,2023,36-50岁
+C123726,Female,28,Clothing,4,Card,1,2023,26-35岁
+C548613,Female,67,Books,4,Alipay,1,2023,50岁以上
+C604248,Female,54,Food & Beverage,2,Alipay,1,2023,50岁以上
+C119090,Male,39,Toys,4,Card,1,2023,36-50岁
+C187454,Male,66,Food & Beverage,2,Card,1,2023,50岁以上
+C285707,Female,55,Food & Beverage,4,Card,1,2023,50岁以上
+C113472,Female,28,Food & Beverage,3,Alipay,1,2023,26-35岁
+C137734,Female,66,Cosmetics,2,Card,1,2023,50岁以上
+C606378,Female,63,Clothing,2,Card,1,2023,50岁以上
+C249842,Female,33,Clothing,1,Alipay,1,2023,26-35岁
+C218746,Female,38,Clothing,5,Card,1,2023,36-50岁
+C108644,Female,38,Souvenir,1,WeChat Pay,1,2023,36-50岁
+C242765,Female,37,Souvenir,4,Alipay,1,2023,36-50岁
+C499352,Female,31,Shoes,2,Alipay,1,2023,26-35岁
+C195855,Female,25,Cosmetics,5,Card,1,2023,18-25岁
+C308416,Female,53,Books,1,Alipay,1,2023,50岁以上
+C726816,Female,54,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C139081,Male,54,Books,2,Alipay,1,2023,50岁以上
+C221631,Female,19,Clothing,3,Card,1,2023,18-25岁
+C161802,Male,58,Clothing,1,Card,1,2023,50岁以上
+C138892,Female,37,Books,4,Alipay,1,2023,36-50岁
+C153281,Male,57,Books,3,Card,1,2023,50岁以上
+C130161,Male,59,Clothing,5,WeChat Pay,1,2023,50岁以上
+C218057,Female,34,Cosmetics,2,Card,1,2023,26-35岁
+C156878,Female,46,Clothing,4,Alipay,1,2023,36-50岁
+C330585,Male,47,Technology,3,Alipay,1,2023,36-50岁
+C180629,Female,57,Cosmetics,1,WeChat Pay,1,2023,50岁以上
+C188132,Female,32,Clothing,1,Card,1,2023,26-35岁
+C175235,Female,22,Clothing,1,Alipay,1,2023,18-25岁
+C612491,Female,56,Clothing,1,WeChat Pay,1,2023,50岁以上
+C768881,Female,63,Food & Beverage,2,Alipay,1,2023,50岁以上
+C326841,Female,62,Clothing,3,Alipay,1,2023,50岁以上
+C245173,Male,52,Clothing,5,Card,1,2023,50岁以上
+C185785,Female,36,Cosmetics,5,WeChat Pay,1,2023,36-50岁
+C184508,Male,61,Clothing,1,Card,1,2023,50岁以上
+C238235,Female,49,Food & Beverage,4,Alipay,1,2023,36-50岁
+C206509,Female,33,Cosmetics,4,Alipay,1,2023,26-35岁
+C216428,Male,45,Books,3,Card,1,2023,36-50岁
+C296651,Female,20,Clothing,2,Card,1,2023,18-25岁
+C323904,Female,54,Technology,3,Alipay,1,2023,50岁以上
+C300881,Female,57,Toys,1,Card,1,2023,50岁以上
+C235775,Female,37,Food & Beverage,3,Alipay,1,2023,36-50岁
+C224350,Female,37,Clothing,5,Alipay,1,2023,36-50岁
+C270008,Female,26,Cosmetics,3,Card,1,2023,26-35岁
+C405572,Female,41,Food & Beverage,1,Alipay,1,2023,36-50岁
+C311735,Female,49,Toys,3,Alipay,1,2023,36-50岁
+C429808,Female,30,Souvenir,5,Card,1,2023,26-35岁
+C133449,Female,48,Cosmetics,5,Card,1,2023,36-50岁
+C671805,Male,18,Clothing,2,Card,1,2023,18-25岁
+C910053,Female,43,Cosmetics,5,Alipay,1,2023,36-50岁
+C166510,Male,41,Clothing,3,Alipay,1,2023,36-50岁
+C790786,Female,27,Clothing,5,Alipay,1,2023,26-35岁
+C126031,Female,62,Clothing,5,WeChat Pay,1,2023,50岁以上
+C224448,Female,47,Clothing,4,WeChat Pay,1,2023,36-50岁
+C227455,Male,60,Technology,4,Card,1,2023,50岁以上
+C153654,Female,38,Clothing,2,WeChat Pay,1,2023,36-50岁
+C267568,Female,39,Souvenir,4,Alipay,1,2023,36-50岁
+C142254,Female,33,Shoes,1,Card,1,2023,26-35岁
+C826422,Male,34,Clothing,2,WeChat Pay,1,2023,26-35岁
+C247478,Female,26,Clothing,3,Alipay,1,2023,26-35岁
+C402260,Female,56,Clothing,3,Card,1,2023,50岁以上
+C280675,Male,40,Technology,4,Alipay,1,2023,36-50岁
+C305770,Male,29,Clothing,3,Card,1,2023,26-35岁
+C265013,Female,34,Clothing,3,Alipay,1,2023,26-35岁
+C296171,Female,68,Clothing,5,Card,1,2023,50岁以上
+C237902,Female,51,Shoes,4,Card,1,2023,50岁以上
+C314192,Female,25,Food & Beverage,1,Alipay,1,2023,18-25岁
+C103072,Female,61,Toys,5,Card,1,2023,50岁以上
+C174271,Female,29,Books,4,Card,1,2023,26-35岁
+C224377,Male,33,Toys,2,Card,1,2023,26-35岁
+C260989,Male,20,Shoes,3,Alipay,1,2023,18-25岁
+C300169,Male,37,Cosmetics,2,Card,1,2023,36-50岁
+C207834,Female,31,Clothing,3,Alipay,1,2023,26-35岁
+C325816,Female,55,Cosmetics,5,Card,1,2023,50岁以上
+C227193,Female,60,Toys,1,Alipay,1,2023,50岁以上
+C260618,Male,67,Food & Beverage,2,Card,1,2023,50岁以上
+C255300,Female,21,Toys,1,Card,1,2023,18-25岁
+C252689,Male,60,Toys,1,Card,1,2023,50岁以上
+C200329,Female,59,Cosmetics,4,Card,1,2023,50岁以上
+C245210,Male,29,Clothing,2,Alipay,1,2023,26-35岁
+C132953,Male,38,Clothing,1,Card,1,2023,36-50岁
+C666083,Female,61,Shoes,1,Alipay,1,2023,50岁以上
+C369253,Female,69,Cosmetics,5,Card,1,2023,50岁以上
+C942484,Male,31,Souvenir,5,WeChat Pay,1,2023,26-35岁
+C223988,Female,62,Souvenir,4,Card,1,2023,50岁以上
+C194912,Female,41,Technology,2,Card,1,2023,36-50岁
+C276863,Female,37,Technology,1,Alipay,1,2023,36-50岁
+C168568,Female,42,Souvenir,1,Card,1,2023,36-50岁
+C117924,Male,28,Clothing,5,WeChat Pay,1,2023,26-35岁
+C122486,Female,24,Clothing,1,Card,1,2023,18-25岁
+C151246,Female,26,Shoes,4,Alipay,1,2023,26-35岁
+C587549,Male,21,Toys,5,Card,1,2023,18-25岁
+C816524,Male,45,Food & Beverage,5,Card,1,2023,36-50岁
+C823968,Male,36,Clothing,3,Card,1,2023,36-50岁
+C313024,Female,32,Technology,1,WeChat Pay,1,2023,26-35岁
+C128925,Female,57,Cosmetics,1,Alipay,1,2023,50岁以上
+C213959,Female,68,Shoes,3,Alipay,1,2023,50岁以上
+C399778,Female,40,Cosmetics,1,Card,1,2023,36-50岁
+C192247,Female,44,Food & Beverage,5,Card,1,2023,36-50岁
+C135452,Male,63,Cosmetics,3,Card,1,2023,50岁以上
+C212938,Male,28,Clothing,3,Alipay,1,2023,26-35岁
+C107312,Female,61,Clothing,3,Card,1,2023,50岁以上
+C277839,Female,26,Technology,4,Card,1,2023,26-35岁
+C220189,Male,36,Cosmetics,2,Alipay,1,2023,36-50岁
+C594385,Male,58,Food & Beverage,2,Card,1,2023,50岁以上
+C131597,Male,61,Toys,2,Card,1,2023,50岁以上
+C315170,Female,43,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C952583,Male,35,Clothing,3,Card,1,2023,26-35岁
+C270725,Female,31,Books,5,WeChat Pay,1,2023,26-35岁
+C654506,Female,21,Cosmetics,1,WeChat Pay,1,2023,18-25岁
+C300318,Female,49,Technology,3,WeChat Pay,1,2023,36-50岁
+C302017,Male,41,Cosmetics,2,Card,1,2023,36-50岁
+C801669,Male,62,Cosmetics,4,Alipay,1,2023,50岁以上
+C273020,Female,65,Clothing,1,Card,1,2023,50岁以上
+C240290,Male,47,Clothing,1,WeChat Pay,1,2023,36-50岁
+C109924,Female,31,Cosmetics,3,WeChat Pay,1,2023,26-35岁
+C336384,Male,51,Food & Beverage,2,Card,1,2023,50岁以上
+C359558,Male,51,Shoes,5,Alipay,1,2023,50岁以上
+C193436,Male,38,Technology,4,Alipay,1,2023,36-50岁
+C248435,Male,25,Shoes,2,Card,1,2023,18-25岁
+C139969,Female,50,Toys,2,WeChat Pay,1,2023,36-50岁
+C187846,Male,62,Clothing,1,Card,1,2023,50岁以上
+C226566,Female,40,Clothing,4,Alipay,1,2023,36-50岁
+C262986,Female,50,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C117779,Female,38,Clothing,4,Card,1,2023,36-50岁
+C225998,Female,28,Toys,5,WeChat Pay,1,2023,26-35岁
+C255359,Male,30,Cosmetics,2,Card,1,2023,26-35岁
+C147906,Female,42,Technology,3,Card,1,2023,36-50岁
+C143061,Male,44,Shoes,2,Card,1,2023,36-50岁
+C134130,Male,33,Shoes,2,Card,1,2023,26-35岁
+C220668,Male,50,Clothing,3,Card,1,2023,36-50岁
+C525179,Male,29,Shoes,5,WeChat Pay,1,2023,26-35岁
+C168422,Female,57,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C148773,Female,23,Clothing,2,Alipay,1,2023,18-25岁
+C800034,Male,64,Cosmetics,1,Card,1,2023,50岁以上
+C306106,Female,64,Clothing,4,Card,1,2023,50岁以上
+C236334,Male,38,Food & Beverage,5,Card,1,2023,36-50岁
+C123724,Female,49,Food & Beverage,5,Card,1,2023,36-50岁
+C303860,Male,18,Books,3,Alipay,1,2023,18-25岁
+C559418,Female,31,Clothing,1,WeChat Pay,1,2023,26-35岁
+C319128,Female,66,Shoes,1,WeChat Pay,1,2023,50岁以上
+C142497,Female,20,Food & Beverage,2,Alipay,1,2023,18-25岁
+C400051,Female,37,Clothing,5,Card,1,2023,36-50岁
+C123890,Female,68,Clothing,4,Card,1,2023,50岁以上
+C661268,Male,35,Shoes,5,WeChat Pay,1,2023,26-35岁
+C240459,Female,41,Clothing,3,Card,1,2023,36-50岁
+C117138,Female,32,Cosmetics,4,Alipay,1,2023,26-35岁
+C932117,Male,39,Cosmetics,4,Card,1,2023,36-50岁
+C212381,Male,32,Cosmetics,3,Card,1,2023,26-35岁
+C296960,Male,34,Souvenir,1,Alipay,1,2023,26-35岁
+C259777,Male,47,Cosmetics,5,Card,1,2023,36-50岁
+C805568,Female,18,Food & Beverage,2,Alipay,1,2023,18-25岁
+C150959,Male,22,Clothing,2,Alipay,1,2023,18-25岁
+C257477,Female,51,Technology,1,Card,1,2023,50岁以上
+C110955,Female,62,Clothing,5,Alipay,1,2023,50岁以上
+C962298,Female,43,Shoes,2,Card,1,2023,36-50岁
+C624134,Female,56,Clothing,3,Card,1,2023,50岁以上
+C911263,Female,29,Clothing,2,Alipay,1,2023,26-35岁
+C470613,Female,39,Cosmetics,4,Card,1,2023,36-50岁
+C169658,Female,39,Clothing,2,Alipay,1,2023,36-50岁
+C263312,Female,23,Clothing,2,Alipay,1,2023,18-25岁
+C109594,Male,40,Books,4,Card,1,2023,36-50岁
+C318144,Male,66,Cosmetics,2,Card,1,2023,50岁以上
+C276221,Male,28,Clothing,1,Card,1,2023,26-35岁
+C172370,Male,54,Cosmetics,5,Card,1,2023,50岁以上
+C110014,Female,69,Cosmetics,4,Card,1,2023,50岁以上
+C191253,Female,43,Souvenir,2,Alipay,1,2023,36-50岁
+C264541,Male,41,Cosmetics,5,Card,1,2023,36-50岁
+C138677,Male,18,Technology,1,Alipay,1,2023,18-25岁
+C328084,Female,26,Food & Beverage,4,Card,1,2023,26-35岁
+C839595,Female,24,Technology,3,Alipay,1,2023,18-25岁
+C125754,Female,36,Clothing,4,Card,1,2023,36-50岁
+C871118,Female,29,Clothing,4,Alipay,1,2023,26-35岁
+C225528,Male,50,Shoes,3,WeChat Pay,1,2023,36-50岁
+C236004,Female,35,Clothing,5,Alipay,1,2023,26-35岁
+C291544,Female,37,Shoes,2,Card,1,2023,36-50岁
+C168945,Female,19,Clothing,5,Alipay,1,2023,18-25岁
+C972657,Female,33,Clothing,2,Alipay,1,2023,26-35岁
+C763430,Male,44,Clothing,5,WeChat Pay,1,2023,36-50岁
+C145632,Female,35,Food & Beverage,1,Alipay,1,2023,26-35岁
+C336233,Male,28,Toys,3,Alipay,1,2023,26-35岁
+C149981,Female,60,Clothing,4,Alipay,1,2023,50岁以上
+C100828,Male,63,Clothing,1,Alipay,1,2023,50岁以上
+C272662,Male,55,Cosmetics,2,Alipay,1,2023,50岁以上
+C209081,Female,28,Clothing,5,Alipay,1,2023,26-35岁
+C912059,Male,20,Food & Beverage,5,Alipay,1,2023,18-25岁
+C237229,Male,55,Clothing,2,WeChat Pay,1,2023,50岁以上
+C307620,Female,50,Toys,1,Alipay,1,2023,36-50岁
+C190092,Male,23,Cosmetics,5,Card,1,2023,18-25岁
+C318216,Male,47,Clothing,1,Card,1,2023,36-50岁
+C758709,Female,38,Cosmetics,2,Card,1,2023,36-50岁
+C103651,Female,68,Technology,1,WeChat Pay,1,2023,50岁以上
+C210499,Male,30,Food & Beverage,2,Alipay,1,2023,26-35岁
+C309305,Male,40,Toys,4,WeChat Pay,1,2023,36-50岁
+C304297,Female,25,Technology,3,WeChat Pay,1,2023,18-25岁
+C332855,Female,42,Clothing,1,Card,1,2023,36-50岁
+C125478,Female,56,Books,1,Alipay,1,2023,50岁以上
+C284978,Female,37,Clothing,4,Alipay,1,2023,36-50岁
+C238587,Male,26,Clothing,3,Card,1,2023,26-35岁
+C217294,Female,21,Cosmetics,3,Alipay,1,2023,18-25岁
+C628409,Female,44,Food & Beverage,1,Alipay,1,2023,36-50岁
+C125568,Male,34,Cosmetics,2,Alipay,1,2023,26-35岁
+C458859,Male,22,Technology,5,Card,1,2023,18-25岁
+C202430,Male,24,Cosmetics,5,Alipay,1,2023,18-25岁
+C164698,Female,26,Books,1,Card,1,2023,26-35岁
+C194572,Female,43,Clothing,4,Card,1,2023,36-50岁
+C156989,Male,56,Shoes,1,Card,1,2023,50岁以上
+C300969,Female,42,Food & Beverage,3,WeChat Pay,1,2023,36-50岁
+C175176,Female,47,Toys,2,WeChat Pay,1,2023,36-50岁
+C790683,Male,68,Cosmetics,4,Card,1,2023,50岁以上
+C277078,Male,64,Clothing,3,Card,1,2023,50岁以上
+C184339,Female,60,Clothing,1,Card,1,2023,50岁以上
+C263335,Female,61,Clothing,2,Card,1,2023,50岁以上
+C323735,Male,35,Toys,3,Alipay,1,2023,26-35岁
+C285730,Female,27,Souvenir,4,Card,1,2023,26-35岁
+C141714,Male,52,Toys,2,Card,1,2023,50岁以上
+C241006,Female,36,Cosmetics,2,Card,1,2023,36-50岁
+C265860,Male,57,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C624123,Male,38,Books,2,WeChat Pay,1,2023,36-50岁
+C421088,Female,55,Cosmetics,5,Card,1,2023,50岁以上
+C955993,Female,60,Cosmetics,1,WeChat Pay,1,2023,50岁以上
+C305373,Male,39,Books,2,Card,1,2023,36-50岁
+C328280,Female,41,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C340561,Female,66,Cosmetics,4,Card,1,2023,50岁以上
+C313090,Female,53,Clothing,2,Alipay,1,2023,50岁以上
+C934167,Male,48,Clothing,3,Alipay,1,2023,36-50岁
+C404636,Female,65,Clothing,5,Card,1,2023,50岁以上
+C454990,Female,24,Shoes,4,Alipay,1,2023,18-25岁
+C668780,Male,57,Cosmetics,4,Card,1,2023,50岁以上
+C246232,Female,54,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C208792,Female,25,Food & Beverage,4,Card,1,2023,18-25岁
+C563998,Female,24,Clothing,3,Card,1,2023,18-25岁
+C296916,Female,52,Cosmetics,1,Card,1,2023,50岁以上
+C303326,Female,69,Food & Beverage,1,Card,1,2023,50岁以上
+C132532,Female,60,Clothing,4,Card,1,2023,50岁以上
+C272262,Female,68,Shoes,5,Alipay,1,2023,50岁以上
+C847560,Female,48,Souvenir,2,Card,1,2023,36-50岁
+C528726,Male,30,Shoes,2,Card,1,2023,26-35岁
+C241035,Male,35,Clothing,3,Alipay,1,2023,26-35岁
+C677322,Female,27,Clothing,1,WeChat Pay,1,2023,26-35岁
+C290638,Female,25,Toys,2,Card,1,2023,18-25岁
+C657430,Female,65,Technology,4,Alipay,1,2023,50岁以上
+C402199,Male,41,Shoes,4,Alipay,1,2023,36-50岁
+C121341,Female,54,Souvenir,1,Card,1,2023,50岁以上
+C621543,Female,32,Clothing,2,Card,1,2023,26-35岁
+C286111,Male,39,Clothing,5,Alipay,1,2023,36-50岁
+C449026,Female,55,Cosmetics,1,WeChat Pay,1,2023,50岁以上
+C199178,Female,37,Clothing,1,Alipay,1,2023,36-50岁
+C331370,Male,65,Souvenir,5,Card,1,2023,50岁以上
+C175215,Female,42,Cosmetics,4,Alipay,1,2023,36-50岁
+C671194,Male,37,Books,2,Alipay,1,2023,36-50岁
+C507966,Male,37,Cosmetics,1,Alipay,1,2023,36-50岁
+C174588,Male,41,Technology,3,Alipay,1,2023,36-50岁
+C109749,Female,20,Souvenir,2,WeChat Pay,1,2023,18-25岁
+C314414,Female,21,Clothing,5,Card,1,2023,18-25岁
+C132718,Male,35,Clothing,1,Alipay,1,2023,26-35岁
+C298502,Female,19,Clothing,2,WeChat Pay,1,2023,18-25岁
+C330534,Female,52,Clothing,5,Card,1,2023,50岁以上
+C213523,Female,22,Technology,4,WeChat Pay,1,2023,18-25岁
+C264432,Female,44,Technology,3,Card,1,2023,36-50岁
+C200441,Male,63,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C342697,Female,35,Clothing,3,WeChat Pay,1,2023,26-35岁
+C882061,Female,58,Clothing,4,Card,1,2023,50岁以上
+C838602,Male,63,Toys,5,WeChat Pay,1,2023,50岁以上
+C117113,Female,69,Clothing,5,Card,1,2023,50岁以上
+C528506,Female,69,Clothing,4,Card,1,2023,50岁以上
+C145537,Female,36,Clothing,2,Card,1,2023,36-50岁
+C291271,Male,42,Cosmetics,2,Alipay,1,2023,36-50岁
+C127928,Male,21,Clothing,2,Alipay,1,2023,18-25岁
+C762258,Female,46,Food & Beverage,3,WeChat Pay,1,2023,36-50岁
+C112790,Female,39,Books,4,Card,1,2023,36-50岁
+C273129,Male,50,Clothing,5,Card,1,2023,36-50岁
+C190195,Female,48,Souvenir,3,Card,1,2023,36-50岁
+C115331,Female,62,Souvenir,2,WeChat Pay,1,2023,50岁以上
+C427152,Female,35,Cosmetics,5,Card,1,2023,26-35岁
+C465998,Female,53,Clothing,5,WeChat Pay,1,2023,50岁以上
+C898242,Male,31,Books,5,Alipay,1,2023,26-35岁
+C232875,Female,33,Clothing,4,Alipay,1,2023,26-35岁
+C322836,Female,51,Shoes,2,WeChat Pay,1,2023,50岁以上
+C304712,Male,52,Clothing,4,Card,1,2023,50岁以上
+C822398,Female,41,Books,4,WeChat Pay,1,2023,36-50岁
+C322625,Female,62,Clothing,1,Alipay,1,2023,50岁以上
+C181326,Female,36,Clothing,1,Alipay,1,2023,36-50岁
+C279514,Male,37,Books,1,Card,1,2023,36-50岁
+C235618,Female,60,Clothing,1,Card,1,2023,50岁以上
+C240217,Female,23,Clothing,2,Alipay,1,2023,18-25岁
+C319640,Female,42,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C148027,Female,37,Clothing,3,WeChat Pay,1,2023,36-50岁
+C531359,Male,38,Clothing,4,Card,1,2023,36-50岁
+C265111,Female,51,Toys,3,Alipay,1,2023,50岁以上
+C766257,Male,26,Souvenir,4,WeChat Pay,1,2023,26-35岁
+C103108,Male,62,Clothing,3,Alipay,1,2023,50岁以上
+C131716,Male,51,Cosmetics,1,Card,1,2023,50岁以上
+C326649,Female,23,Food & Beverage,5,Alipay,1,2023,18-25岁
+C199976,Female,42,Toys,5,Card,1,2023,36-50岁
+C191083,Male,59,Clothing,5,WeChat Pay,1,2023,50岁以上
+C668471,Female,18,Books,1,Alipay,1,2023,18-25岁
+C121038,Male,28,Toys,3,Card,1,2023,26-35岁
+C284709,Male,23,Souvenir,2,Alipay,1,2023,18-25岁
+C229148,Female,51,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C272491,Female,30,Shoes,5,Card,1,2023,26-35岁
+C436261,Female,58,Toys,5,Alipay,1,2023,50岁以上
+C400930,Male,53,Books,4,WeChat Pay,1,2023,50岁以上
+C927766,Female,67,Food & Beverage,5,Card,1,2023,50岁以上
+C290957,Male,41,Clothing,2,Card,1,2023,36-50岁
+C132484,Female,65,Toys,5,WeChat Pay,1,2023,50岁以上
+C320144,Male,29,Toys,5,Card,1,2023,26-35岁
+C271707,Male,60,Toys,5,Alipay,1,2023,50岁以上
+C979479,Female,60,Shoes,3,WeChat Pay,1,2023,50岁以上
+C137454,Male,35,Clothing,2,WeChat Pay,1,2023,26-35岁
+C224313,Female,27,Clothing,1,Alipay,1,2023,26-35岁
+C158097,Female,18,Clothing,1,WeChat Pay,1,2023,18-25岁
+C106461,Female,43,Clothing,3,WeChat Pay,1,2023,36-50岁
+C334646,Male,60,Toys,1,Card,1,2023,50岁以上
+C328501,Female,67,Clothing,1,Alipay,1,2023,50岁以上
+C284928,Female,32,Clothing,4,Card,1,2023,26-35岁
+C259449,Female,37,Clothing,5,Alipay,1,2023,36-50岁
+C214184,Female,63,Clothing,2,Card,1,2023,50岁以上
+C805820,Male,31,Cosmetics,3,Card,1,2023,26-35岁
+C193352,Male,65,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C109970,Male,36,Food & Beverage,5,Card,1,2023,36-50岁
+C484477,Male,64,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C228698,Female,36,Clothing,1,Alipay,1,2023,36-50岁
+C744021,Male,49,Shoes,2,WeChat Pay,1,2023,36-50岁
+C810648,Male,52,Clothing,4,Card,1,2023,50岁以上
+C318370,Male,51,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C279238,Female,52,Clothing,3,WeChat Pay,1,2023,50岁以上
+C159542,Male,48,Toys,2,WeChat Pay,1,2023,36-50岁
+C149406,Female,45,Cosmetics,5,Card,1,2023,36-50岁
+C235195,Female,46,Food & Beverage,1,Alipay,1,2023,36-50岁
+C272361,Male,33,Clothing,5,Card,1,2023,26-35岁
+C218051,Male,45,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C213022,Female,29,Souvenir,3,Alipay,1,2023,26-35岁
+C195192,Male,67,Souvenir,2,WeChat Pay,1,2023,50岁以上
+C270488,Female,55,Food & Beverage,5,Card,1,2023,50岁以上
+C323047,Female,62,Clothing,1,WeChat Pay,1,2023,50岁以上
+C224682,Female,27,Souvenir,3,Card,1,2023,26-35岁
+C567142,Female,19,Food & Beverage,2,WeChat Pay,1,2023,18-25岁
+C248916,Female,34,Shoes,1,Alipay,1,2023,26-35岁
+C285091,Male,18,Clothing,3,Card,1,2023,18-25岁
+C246765,Male,40,Food & Beverage,3,Alipay,1,2023,36-50岁
+C213719,Female,54,Toys,4,WeChat Pay,1,2023,50岁以上
+C988072,Male,22,Clothing,5,Alipay,1,2023,18-25岁
+C171627,Male,65,Cosmetics,4,Alipay,1,2023,50岁以上
+C337740,Female,52,Books,1,Card,1,2023,50岁以上
+C315965,Male,26,Clothing,1,Card,1,2023,26-35岁
+C280873,Male,46,Food & Beverage,1,Alipay,1,2023,36-50岁
+C227376,Male,58,Technology,3,Card,1,2023,50岁以上
+C755514,Female,49,Toys,4,Alipay,1,2023,36-50岁
+C267701,Male,48,Cosmetics,1,Card,1,2023,36-50岁
+C124065,Female,69,Toys,4,Card,1,2023,50岁以上
+C366025,Female,37,Toys,2,Card,1,2023,36-50岁
+C322416,Male,25,Clothing,4,Card,1,2023,18-25岁
+C330812,Male,46,Clothing,1,Card,1,2023,36-50岁
+C139664,Female,26,Food & Beverage,2,WeChat Pay,1,2023,26-35岁
+C202683,Male,34,Clothing,1,Alipay,1,2023,26-35岁
+C968995,Female,35,Shoes,2,Card,1,2023,26-35岁
+C103647,Male,20,Clothing,5,Card,1,2023,18-25岁
+C311376,Female,25,Cosmetics,2,WeChat Pay,1,2023,18-25岁
+C146248,Male,21,Food & Beverage,2,Card,1,2023,18-25岁
+C275957,Female,56,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C295379,Female,47,Shoes,3,Alipay,1,2023,36-50岁
+C681718,Male,61,Clothing,5,Card,1,2023,50岁以上
+C313736,Male,57,Cosmetics,2,Alipay,1,2023,50岁以上
+C102226,Female,27,Books,1,WeChat Pay,1,2023,26-35岁
+C262122,Female,63,Books,2,Card,1,2023,50岁以上
+C151615,Female,28,Food & Beverage,1,Card,1,2023,26-35岁
+C125893,Female,52,Books,4,Alipay,1,2023,50岁以上
+C236988,Female,63,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C209525,Female,22,Shoes,3,WeChat Pay,1,2023,18-25岁
+C125397,Female,34,Cosmetics,3,Card,1,2023,26-35岁
+C189800,Female,64,Souvenir,3,Alipay,1,2023,50岁以上
+C132040,Female,64,Shoes,5,Card,1,2023,50岁以上
+C318118,Male,33,Books,2,Card,1,2023,26-35岁
+C145217,Female,29,Books,1,Alipay,1,2023,26-35岁
+C498183,Female,64,Clothing,5,Card,1,2023,50岁以上
+C226294,Female,41,Food & Beverage,3,Card,1,2023,36-50岁
+C610011,Male,26,Clothing,4,WeChat Pay,1,2023,26-35岁
+C104123,Male,32,Cosmetics,2,Alipay,1,2023,26-35岁
+C654654,Male,43,Clothing,2,Alipay,1,2023,36-50岁
+C183201,Female,36,Food & Beverage,4,Card,1,2023,36-50岁
+C149068,Female,47,Toys,2,Alipay,1,2023,36-50岁
+C676165,Male,27,Cosmetics,5,Card,1,2023,26-35岁
+C296652,Female,51,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C677721,Male,25,Souvenir,1,Card,1,2023,18-25岁
+C324191,Male,65,Souvenir,1,Card,1,2023,50岁以上
+C189002,Male,39,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C252591,Female,44,Shoes,1,Card,1,2023,36-50岁
+C186333,Female,60,Clothing,4,WeChat Pay,1,2023,50岁以上
+C125240,Female,54,Shoes,1,Card,1,2023,50岁以上
+C262979,Female,41,Clothing,5,Alipay,1,2023,36-50岁
+C112830,Female,66,Cosmetics,5,Alipay,1,2023,50岁以上
+C488098,Female,68,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C248218,Female,64,Clothing,5,Card,1,2023,50岁以上
+C255239,Female,60,Technology,4,Card,1,2023,50岁以上
+C339320,Male,51,Shoes,5,Card,1,2023,50岁以上
+C528484,Male,43,Clothing,3,WeChat Pay,1,2023,36-50岁
+C178295,Male,34,Clothing,5,WeChat Pay,1,2023,26-35岁
+C439725,Female,67,Toys,4,WeChat Pay,1,2023,50岁以上
+C202577,Male,36,Clothing,1,Alipay,1,2023,36-50岁
+C353430,Female,68,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C169040,Female,42,Shoes,2,WeChat Pay,1,2023,36-50岁
+C128865,Male,31,Clothing,5,Card,1,2023,26-35岁
+C313460,Female,68,Clothing,5,Card,1,2023,50岁以上
+C460358,Female,65,Clothing,2,Card,1,2023,50岁以上
+C659211,Female,37,Toys,1,Alipay,1,2023,36-50岁
+C172622,Male,22,Food & Beverage,3,Card,1,2023,18-25岁
+C119015,Female,32,Souvenir,5,Alipay,1,2023,26-35岁
+C131583,Female,49,Clothing,4,Alipay,1,2023,36-50岁
+C761191,Male,49,Cosmetics,2,Alipay,1,2023,36-50岁
+C129962,Female,40,Toys,5,Card,1,2023,36-50岁
+C771083,Female,32,Clothing,5,WeChat Pay,1,2023,26-35岁
+C136894,Male,62,Shoes,2,WeChat Pay,1,2023,50岁以上
+C337516,Female,60,Clothing,1,Alipay,1,2023,50岁以上
+C645893,Female,46,Souvenir,4,WeChat Pay,1,2023,36-50岁
+C212562,Female,28,Cosmetics,5,Card,1,2023,26-35岁
+C637037,Female,63,Clothing,5,Card,1,2023,50岁以上
+C254330,Male,23,Toys,2,Alipay,1,2023,18-25岁
+C251727,Male,48,Toys,4,Alipay,1,2023,36-50岁
+C166809,Male,37,Clothing,4,Card,1,2023,36-50岁
+C193644,Male,67,Cosmetics,3,Card,1,2023,50岁以上
+C391343,Male,44,Clothing,4,Card,1,2023,36-50岁
+C163761,Male,43,Souvenir,3,Card,1,2023,36-50岁
+C248740,Female,33,Clothing,2,Alipay,1,2023,26-35岁
+C302894,Male,33,Clothing,2,Alipay,1,2023,26-35岁
+C256840,Female,23,Shoes,3,Card,1,2023,18-25岁
+C110505,Female,58,Food & Beverage,2,Card,1,2023,50岁以上
+C736627,Female,42,Cosmetics,1,Alipay,1,2023,36-50岁
+C281606,Female,40,Clothing,2,Card,1,2023,36-50岁
+C335953,Female,59,Clothing,4,Alipay,1,2023,50岁以上
+C141222,Female,67,Clothing,2,Alipay,1,2023,50岁以上
+C294238,Female,61,Cosmetics,2,Card,1,2023,50岁以上
+C243228,Female,64,Books,1,Card,1,2023,50岁以上
+C190936,Female,18,Shoes,4,Card,1,2023,18-25岁
+C133070,Male,49,Technology,3,Alipay,1,2023,36-50岁
+C141976,Male,19,Cosmetics,4,Alipay,1,2023,18-25岁
+C170408,Male,22,Clothing,2,Alipay,1,2023,18-25岁
+C429037,Male,21,Clothing,4,Card,1,2023,18-25岁
+C219794,Female,61,Technology,3,Card,1,2023,50岁以上
+C200097,Female,24,Toys,3,Alipay,1,2023,18-25岁
+C291769,Female,55,Food & Beverage,3,Alipay,1,2023,50岁以上
+C192810,Female,61,Toys,4,Card,1,2023,50岁以上
+C776173,Male,61,Food & Beverage,4,Card,1,2023,50岁以上
+C803377,Male,43,Cosmetics,5,Card,1,2023,36-50岁
+C249563,Female,40,Clothing,2,Card,1,2023,36-50岁
+C221638,Male,67,Shoes,4,WeChat Pay,1,2023,50岁以上
+C212939,Female,60,Shoes,2,WeChat Pay,1,2023,50岁以上
+C111845,Female,64,Clothing,1,WeChat Pay,1,2023,50岁以上
+C187272,Female,34,Clothing,3,WeChat Pay,1,2023,26-35岁
+C313461,Male,19,Cosmetics,1,WeChat Pay,1,2023,18-25岁
+C181567,Female,58,Food & Beverage,2,Alipay,1,2023,50岁以上
+C812883,Female,23,Shoes,3,Alipay,1,2023,18-25岁
+C289798,Female,69,Food & Beverage,2,Card,1,2023,50岁以上
+C495350,Male,21,Clothing,5,Card,1,2023,18-25岁
+C297352,Male,57,Clothing,3,WeChat Pay,1,2023,50岁以上
+C818890,Female,19,Books,3,WeChat Pay,1,2023,18-25岁
+C293860,Female,63,Food & Beverage,1,Alipay,1,2023,50岁以上
+C238604,Female,39,Clothing,2,WeChat Pay,1,2023,36-50岁
+C112822,Female,18,Cosmetics,2,Alipay,1,2023,18-25岁
+C254971,Male,67,Cosmetics,4,Alipay,1,2023,50岁以上
+C167055,Male,39,Clothing,2,Card,1,2023,36-50岁
+C239588,Male,23,Toys,2,Card,1,2023,18-25岁
+C294858,Male,18,Shoes,1,Card,1,2023,18-25岁
+C247082,Female,57,Books,3,Alipay,1,2023,50岁以上
+C297858,Female,36,Toys,5,WeChat Pay,1,2023,36-50岁
+C434811,Male,31,Shoes,3,Alipay,1,2023,26-35岁
+C133046,Female,63,Food & Beverage,4,Alipay,1,2023,50岁以上
+C156334,Female,51,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C180447,Male,57,Cosmetics,2,Card,1,2023,50岁以上
+C102021,Female,36,Cosmetics,5,Alipay,1,2023,36-50岁
+C184377,Male,29,Technology,2,WeChat Pay,1,2023,26-35岁
+C180427,Male,31,Clothing,5,Card,1,2023,26-35岁
+C275179,Female,21,Shoes,4,Card,1,2023,18-25岁
+C221499,Female,61,Toys,1,Card,1,2023,50岁以上
+C111765,Male,53,Clothing,5,Card,1,2023,50岁以上
+C735755,Male,43,Clothing,3,Alipay,1,2023,36-50岁
+C128244,Female,64,Clothing,1,WeChat Pay,1,2023,50岁以上
+C256135,Male,32,Shoes,3,Alipay,1,2023,26-35岁
+C175069,Female,54,Food & Beverage,2,Card,1,2023,50岁以上
+C247597,Male,23,Cosmetics,2,Card,1,2023,18-25岁
+C159863,Male,41,Clothing,4,WeChat Pay,1,2023,36-50岁
+C319357,Female,45,Clothing,4,Card,1,2023,36-50岁
+C146577,Female,66,Food & Beverage,3,Card,1,2023,50岁以上
+C244172,Female,29,Clothing,3,Card,1,2023,26-35岁
+C452073,Female,64,Food & Beverage,5,Card,1,2023,50岁以上
+C240474,Female,33,Food & Beverage,1,WeChat Pay,1,2023,26-35岁
+C107540,Female,22,Food & Beverage,2,Card,1,2023,18-25岁
+C817709,Female,56,Toys,1,Alipay,1,2023,50岁以上
+C111198,Female,43,Technology,3,Alipay,1,2023,36-50岁
+C154920,Male,52,Clothing,1,Alipay,1,2023,50岁以上
+C180210,Female,57,Books,1,WeChat Pay,1,2023,50岁以上
+C182334,Female,62,Books,3,Card,1,2023,50岁以上
+C467949,Male,61,Souvenir,1,Card,1,2023,50岁以上
+C136172,Female,28,Shoes,5,WeChat Pay,1,2023,26-35岁
+C279247,Female,24,Toys,1,WeChat Pay,1,2023,18-25岁
+C807367,Female,44,Books,1,Alipay,1,2023,36-50岁
+C909993,Female,49,Clothing,4,Card,1,2023,36-50岁
+C355806,Female,65,Clothing,4,Card,1,2023,50岁以上
+C200038,Female,48,Shoes,1,WeChat Pay,1,2023,36-50岁
+C340436,Female,52,Shoes,3,Alipay,1,2023,50岁以上
+C116303,Male,38,Books,5,Card,1,2023,36-50岁
+C208915,Female,27,Cosmetics,1,Alipay,1,2023,26-35岁
+C869325,Male,33,Food & Beverage,3,Card,1,2023,26-35岁
+C247255,Male,44,Cosmetics,1,Card,1,2023,36-50岁
+C189277,Female,21,Clothing,2,WeChat Pay,1,2023,18-25岁
+C245063,Female,56,Shoes,4,Alipay,1,2023,50岁以上
+C103597,Female,36,Food & Beverage,5,Alipay,1,2023,36-50岁
+C336095,Female,57,Books,4,WeChat Pay,1,2023,50岁以上
+C121698,Female,31,Cosmetics,2,Alipay,1,2023,26-35岁
+C298142,Male,42,Books,5,Card,1,2023,36-50岁
+C246860,Female,40,Clothing,1,Alipay,1,2023,36-50岁
+C114531,Female,20,Cosmetics,4,Card,1,2023,18-25岁
+C186386,Male,23,Books,2,WeChat Pay,1,2023,18-25岁
+C267492,Male,64,Shoes,4,Card,1,2023,50岁以上
+C291435,Female,27,Books,1,Card,1,2023,26-35岁
+C170281,Female,57,Clothing,2,Card,1,2023,50岁以上
+C298001,Male,37,Clothing,1,Card,1,2023,36-50岁
+C803122,Female,66,Technology,5,Card,1,2023,50岁以上
+C230153,Female,31,Clothing,1,WeChat Pay,1,2023,26-35岁
+C219151,Female,61,Clothing,3,Alipay,1,2023,50岁以上
+C142037,Male,60,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C189448,Female,48,Clothing,4,WeChat Pay,1,2023,36-50岁
+C262491,Female,45,Souvenir,3,WeChat Pay,1,2023,36-50岁
+C189348,Female,52,Food & Beverage,4,Alipay,1,2023,50岁以上
+C293846,Male,36,Technology,1,Card,1,2023,36-50岁
+C116508,Female,54,Food & Beverage,3,Alipay,1,2023,50岁以上
+C231310,Female,42,Books,1,WeChat Pay,1,2023,36-50岁
+C303880,Female,33,Clothing,3,WeChat Pay,1,2023,26-35岁
+C172831,Female,62,Souvenir,1,Alipay,1,2023,50岁以上
+C201669,Female,57,Clothing,2,Card,1,2023,50岁以上
+C169061,Female,32,Shoes,5,Card,1,2023,26-35岁
+C691766,Male,67,Cosmetics,5,Card,1,2023,50岁以上
+C286295,Female,54,Technology,2,Card,1,2023,50岁以上
+C257036,Male,44,Technology,4,Card,1,2023,36-50岁
+C335454,Male,28,Shoes,3,Card,1,2023,26-35岁
+C338348,Male,20,Souvenir,2,Alipay,1,2023,18-25岁
+C912170,Female,68,Toys,1,WeChat Pay,1,2023,50岁以上
+C203266,Female,32,Clothing,1,Card,1,2023,26-35岁
+C256974,Female,18,Cosmetics,2,WeChat Pay,1,2023,18-25岁
+C136849,Male,28,Clothing,4,Alipay,1,2023,26-35岁
+C148291,Female,47,Clothing,5,Alipay,1,2023,36-50岁
+C645766,Female,22,Cosmetics,4,Card,1,2023,18-25岁
+C137785,Male,55,Clothing,3,Alipay,1,2023,50岁以上
+C268560,Male,62,Cosmetics,2,Card,1,2023,50岁以上
+C171026,Male,66,Food & Beverage,5,Alipay,1,2023,50岁以上
+C323806,Female,67,Souvenir,5,Alipay,1,2023,50岁以上
+C602206,Female,66,Shoes,5,Alipay,1,2023,50岁以上
+C338863,Female,60,Clothing,1,Card,1,2023,50岁以上
+C153967,Female,26,Food & Beverage,2,Alipay,1,2023,26-35岁
+C239244,Female,48,Clothing,5,Alipay,1,2023,36-50岁
+C281875,Female,63,Shoes,3,Card,1,2023,50岁以上
+C178572,Female,19,Clothing,1,Card,1,2023,18-25岁
+C287550,Female,56,Cosmetics,1,Card,1,2023,50岁以上
+C199466,Female,29,Shoes,1,Card,1,2023,26-35岁
+C414774,Male,50,Clothing,5,Alipay,1,2023,36-50岁
+C936152,Female,22,Clothing,5,Card,1,2023,18-25岁
+C308858,Female,23,Food & Beverage,4,Card,1,2023,18-25岁
+C669959,Male,60,Clothing,4,WeChat Pay,1,2023,50岁以上
+C335651,Male,56,Food & Beverage,3,Alipay,1,2023,50岁以上
+C170314,Female,37,Toys,1,Alipay,1,2023,36-50岁
+C307143,Male,43,Shoes,4,WeChat Pay,1,2023,36-50岁
+C538385,Female,23,Clothing,1,Card,1,2023,18-25岁
+C173212,Male,32,Cosmetics,2,Card,1,2023,26-35岁
+C452750,Female,47,Cosmetics,3,Card,1,2023,36-50岁
+C970796,Male,30,Technology,3,Card,1,2023,26-35岁
+C325338,Male,36,Shoes,4,WeChat Pay,1,2023,36-50岁
+C199611,Male,32,Clothing,2,Card,1,2023,26-35岁
+C247326,Male,41,Souvenir,1,Alipay,1,2023,36-50岁
+C687602,Male,61,Books,4,Alipay,1,2023,50岁以上
+C778377,Male,23,Food & Beverage,3,Card,1,2023,18-25岁
+C482604,Female,42,Cosmetics,2,Card,1,2023,36-50岁
+C450900,Female,49,Clothing,3,Alipay,1,2023,36-50岁
+C692799,Female,40,Technology,3,Card,1,2023,36-50岁
+C161860,Female,29,Toys,5,Card,1,2023,26-35岁
+C223852,Male,59,Cosmetics,4,Card,1,2023,50岁以上
+C587902,Female,23,Shoes,5,WeChat Pay,1,2023,18-25岁
+C165361,Female,28,Books,5,Card,1,2023,26-35岁
+C310917,Female,47,Shoes,2,WeChat Pay,1,2023,36-50岁
+C140305,Female,56,Toys,1,Alipay,1,2023,50岁以上
+C329708,Female,41,Shoes,2,Card,1,2023,36-50岁
+C224740,Female,25,Cosmetics,5,Card,1,2023,18-25岁
+C156409,Female,20,Clothing,4,Alipay,1,2023,18-25岁
+C396166,Male,23,Clothing,2,Card,1,2023,18-25岁
+C500125,Female,56,Toys,4,Card,1,2023,50岁以上
+C160316,Male,28,Shoes,4,Card,1,2023,26-35岁
+C177310,Male,30,Clothing,1,Card,1,2023,26-35岁
+C102798,Female,50,Shoes,2,Alipay,1,2023,36-50岁
+C244348,Male,65,Technology,1,Card,1,2023,50岁以上
+C166388,Female,58,Books,5,Card,1,2023,50岁以上
+C358778,Female,52,Shoes,3,WeChat Pay,1,2023,50岁以上
+C214732,Female,67,Clothing,2,Alipay,1,2023,50岁以上
+C227147,Male,36,Clothing,1,Card,1,2023,36-50岁
+C115229,Female,58,Souvenir,2,Card,1,2023,50岁以上
+C964698,Female,65,Clothing,3,Card,1,2023,50岁以上
+C275133,Male,43,Food & Beverage,3,Alipay,1,2023,36-50岁
+C236921,Female,66,Shoes,5,Card,1,2023,50岁以上
+C861181,Female,48,Clothing,5,Alipay,1,2023,36-50岁
+C290147,Female,65,Cosmetics,3,Card,1,2023,50岁以上
+C208475,Male,19,Clothing,3,Card,1,2023,18-25岁
+C601456,Male,49,Clothing,4,WeChat Pay,1,2023,36-50岁
+C318467,Female,60,Food & Beverage,2,Card,1,2023,50岁以上
+C185180,Female,37,Clothing,1,WeChat Pay,1,2023,36-50岁
+C251381,Female,55,Clothing,2,Alipay,1,2023,50岁以上
+C103076,Male,55,Food & Beverage,3,Alipay,1,2023,50岁以上
+C322512,Female,54,Clothing,5,Alipay,1,2023,50岁以上
+C239176,Male,67,Clothing,4,Card,1,2023,50岁以上
+C387272,Male,29,Clothing,5,WeChat Pay,1,2023,26-35岁
+C205530,Female,53,Toys,1,Card,1,2023,50岁以上
+C294527,Male,44,Shoes,2,Alipay,1,2023,36-50岁
+C474438,Male,48,Cosmetics,2,Card,1,2023,36-50岁
+C629051,Female,61,Clothing,4,Alipay,1,2023,50岁以上
+C326928,Female,24,Souvenir,4,Alipay,1,2023,18-25岁
+C117709,Female,69,Technology,2,WeChat Pay,1,2023,50岁以上
+C519514,Female,60,Clothing,4,Alipay,1,2023,50岁以上
+C300191,Female,37,Food & Beverage,5,Card,1,2023,36-50岁
+C253934,Male,47,Clothing,3,Alipay,1,2023,36-50岁
+C252750,Male,32,Food & Beverage,3,Alipay,1,2023,26-35岁
+C210368,Female,38,Clothing,1,Card,1,2023,36-50岁
+C224238,Male,59,Clothing,1,Card,1,2023,50岁以上
+C150620,Male,18,Food & Beverage,2,Card,1,2023,18-25岁
+C301810,Female,62,Clothing,4,Card,1,2023,50岁以上
+C241005,Female,30,Technology,4,Card,1,2023,26-35岁
+C239413,Male,47,Cosmetics,4,Alipay,1,2023,36-50岁
+C297163,Male,59,Toys,2,Card,1,2023,50岁以上
+C127479,Female,65,Clothing,2,WeChat Pay,1,2023,50岁以上
+C207195,Female,18,Clothing,1,Card,1,2023,18-25岁
+C200594,Female,58,Clothing,4,WeChat Pay,1,2023,50岁以上
+C271419,Female,34,Food & Beverage,5,Alipay,1,2023,26-35岁
+C113901,Male,53,Food & Beverage,1,Card,1,2023,50岁以上
+C218426,Male,29,Clothing,4,Alipay,1,2023,26-35岁
+C121902,Female,29,Cosmetics,2,Card,1,2023,26-35岁
+C757565,Female,62,Clothing,2,Alipay,1,2023,50岁以上
+C339421,Female,48,Shoes,3,Card,1,2023,36-50岁
+C123115,Male,24,Shoes,5,Alipay,1,2023,18-25岁
+C243202,Male,43,Souvenir,1,WeChat Pay,1,2023,36-50岁
+C544588,Female,63,Clothing,1,Alipay,1,2023,50岁以上
+C171944,Male,28,Clothing,5,Alipay,1,2023,26-35岁
+C956697,Male,41,Technology,1,Alipay,1,2023,36-50岁
+C213787,Female,32,Clothing,2,Alipay,1,2023,26-35岁
+C733306,Female,21,Cosmetics,1,Alipay,1,2023,18-25岁
+C607358,Male,46,Technology,5,Card,1,2023,36-50岁
+C212961,Female,36,Toys,3,Alipay,1,2023,36-50岁
+C411326,Female,58,Clothing,1,WeChat Pay,1,2023,50岁以上
+C337988,Male,49,Cosmetics,5,WeChat Pay,1,2023,36-50岁
+C179174,Female,46,Clothing,5,Card,1,2023,36-50岁
+C183187,Female,54,Food & Beverage,2,Card,1,2023,50岁以上
+C216497,Female,31,Food & Beverage,2,Card,1,2023,26-35岁
+C187009,Female,44,Toys,3,Card,1,2023,36-50岁
+C244800,Female,40,Books,5,Card,1,2023,36-50岁
+C198502,Female,38,Clothing,5,Alipay,1,2023,36-50岁
+C295171,Male,58,Cosmetics,2,Card,1,2023,50岁以上
+C335110,Male,23,Shoes,4,Card,1,2023,18-25岁
+C960701,Female,56,Clothing,2,Alipay,1,2023,50岁以上
+C104404,Male,37,Shoes,2,Card,1,2023,36-50岁
+C218359,Female,45,Clothing,1,WeChat Pay,1,2023,36-50岁
+C144297,Female,39,Technology,5,Card,1,2023,36-50岁
+C710581,Female,19,Cosmetics,2,Alipay,1,2023,18-25岁
+C302356,Male,44,Clothing,2,Alipay,1,2023,36-50岁
+C136382,Female,43,Food & Beverage,3,Card,1,2023,36-50岁
+C480295,Male,64,Shoes,3,WeChat Pay,1,2023,50岁以上
+C441816,Female,38,Cosmetics,1,Card,1,2023,36-50岁
+C327532,Male,48,Food & Beverage,1,Card,1,2023,36-50岁
+C878654,Female,58,Food & Beverage,5,Alipay,1,2023,50岁以上
+C836686,Male,37,Clothing,1,Card,1,2023,36-50岁
+C107171,Female,47,Shoes,2,Card,1,2023,36-50岁
+C301848,Female,55,Souvenir,1,Card,1,2023,50岁以上
+C807759,Female,36,Clothing,2,Alipay,1,2023,36-50岁
+C202147,Female,23,Toys,4,Card,1,2023,18-25岁
+C216247,Female,23,Clothing,2,Card,1,2023,18-25岁
+C117823,Female,48,Food & Beverage,1,Card,1,2023,36-50岁
+C301511,Female,57,Clothing,4,WeChat Pay,1,2023,50岁以上
+C330139,Female,36,Clothing,1,Alipay,1,2023,36-50岁
+C157996,Female,67,Technology,5,Alipay,1,2023,50岁以上
+C221106,Female,44,Souvenir,5,Alipay,1,2023,36-50岁
+C837399,Male,58,Clothing,2,Card,1,2023,50岁以上
+C206609,Female,40,Toys,3,WeChat Pay,1,2023,36-50岁
+C139103,Female,40,Clothing,4,WeChat Pay,1,2023,36-50岁
+C635749,Female,68,Shoes,3,Alipay,1,2023,50岁以上
+C211356,Female,34,Clothing,5,Card,1,2023,26-35岁
+C220238,Male,32,Clothing,4,Alipay,1,2023,26-35岁
+C227694,Female,65,Souvenir,5,Card,1,2023,50岁以上
+C206176,Female,61,Clothing,4,Alipay,1,2023,50岁以上
+C153133,Female,44,Toys,3,Card,1,2023,36-50岁
+C259112,Female,42,Toys,2,WeChat Pay,1,2023,36-50岁
+C285106,Female,48,Souvenir,5,Alipay,1,2023,36-50岁
+C231378,Female,35,Shoes,5,Card,1,2023,26-35岁
+C170645,Female,67,Food & Beverage,3,Alipay,1,2023,50岁以上
+C282058,Male,27,Clothing,3,Alipay,1,2023,26-35岁
+C158205,Male,53,Clothing,5,Card,1,2023,50岁以上
+C895103,Female,33,Clothing,5,Alipay,1,2023,26-35岁
+C179472,Male,53,Shoes,3,Card,1,2023,50岁以上
+C338493,Female,37,Cosmetics,1,Card,1,2023,36-50岁
+C297791,Male,41,Toys,1,Card,1,2023,36-50岁
+C252784,Female,58,Clothing,3,Card,1,2023,50岁以上
+C285145,Female,21,Food & Beverage,3,Card,1,2023,18-25岁
+C323844,Female,60,Clothing,4,Card,1,2023,50岁以上
+C670355,Male,66,Toys,2,Card,1,2023,50岁以上
+C120638,Female,46,Cosmetics,3,Card,1,2023,36-50岁
+C209710,Female,50,Clothing,3,WeChat Pay,1,2023,36-50岁
+C146578,Male,33,Clothing,2,Alipay,1,2023,26-35岁
+C302136,Male,22,Clothing,2,Card,1,2023,18-25岁
+C151015,Female,57,Cosmetics,4,Alipay,1,2023,50岁以上
+C243353,Male,33,Clothing,3,Alipay,1,2023,26-35岁
+C319870,Female,64,Cosmetics,3,Card,1,2023,50岁以上
+C132242,Male,38,Clothing,2,WeChat Pay,1,2023,36-50岁
+C270066,Male,22,Clothing,3,Alipay,1,2023,18-25岁
+C493814,Male,63,Clothing,5,Alipay,1,2023,50岁以上
+C295872,Male,53,Clothing,2,WeChat Pay,1,2023,50岁以上
+C141573,Male,53,Clothing,5,Alipay,1,2023,50岁以上
+C323302,Female,63,Shoes,4,Alipay,1,2023,50岁以上
+C197913,Male,31,Cosmetics,2,Alipay,1,2023,26-35岁
+C595319,Female,18,Clothing,3,Alipay,1,2023,18-25岁
+C169060,Female,27,Cosmetics,2,Card,1,2023,26-35岁
+C199131,Female,57,Souvenir,2,Alipay,1,2023,50岁以上
+C108064,Female,30,Cosmetics,5,Alipay,1,2023,26-35岁
+C321155,Female,66,Clothing,1,Alipay,1,2023,50岁以上
+C268739,Female,18,Technology,2,Card,1,2023,18-25岁
+C138360,Male,44,Clothing,5,Card,1,2023,36-50岁
+C116005,Female,65,Clothing,4,WeChat Pay,1,2023,50岁以上
+C339679,Female,61,Technology,5,WeChat Pay,1,2023,50岁以上
+C163660,Female,18,Food & Beverage,4,Card,1,2023,18-25岁
+C144942,Female,21,Cosmetics,1,Alipay,1,2023,18-25岁
+C134290,Female,67,Cosmetics,3,Alipay,1,2023,50岁以上
+C276016,Female,46,Cosmetics,4,WeChat Pay,1,2023,36-50岁
+C246633,Male,56,Toys,5,Alipay,1,2023,50岁以上
+C251918,Male,49,Shoes,2,Alipay,1,2023,36-50岁
+C151779,Female,68,Clothing,5,Card,1,2023,50岁以上
+C336148,Female,52,Shoes,5,WeChat Pay,1,2023,50岁以上
+C211723,Female,41,Souvenir,5,Alipay,1,2023,36-50岁
+C220931,Male,18,Clothing,5,Alipay,1,2023,18-25岁
+C266409,Male,53,Souvenir,3,WeChat Pay,1,2023,50岁以上
+C317554,Female,29,Clothing,5,Card,1,2023,26-35岁
+C212781,Male,28,Food & Beverage,2,Card,1,2023,26-35岁
+C966112,Female,47,Souvenir,1,Card,1,2023,36-50岁
+C176409,Female,24,Clothing,2,Alipay,1,2023,18-25岁
+C148867,Female,24,Cosmetics,5,Alipay,1,2023,18-25岁
+C124700,Female,34,Cosmetics,4,Alipay,1,2023,26-35岁
+C255931,Female,32,Food & Beverage,2,Card,1,2023,26-35岁
+C163211,Female,24,Food & Beverage,3,WeChat Pay,1,2023,18-25岁
+C228579,Female,46,Cosmetics,5,WeChat Pay,1,2023,36-50岁
+C339774,Female,39,Books,5,Alipay,1,2023,36-50岁
+C319683,Female,49,Cosmetics,1,Card,1,2023,36-50岁
+C706846,Female,66,Clothing,5,Alipay,1,2023,50岁以上
+C302530,Female,48,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C336436,Male,56,Food & Beverage,1,Alipay,1,2023,50岁以上
+C147116,Female,52,Food & Beverage,4,Alipay,1,2023,50岁以上
+C274812,Female,50,Clothing,5,Alipay,1,2023,36-50岁
+C293010,Female,41,Clothing,4,Alipay,1,2023,36-50岁
+C248700,Male,21,Cosmetics,1,Alipay,1,2023,18-25岁
+C115176,Female,69,Technology,5,Alipay,1,2023,50岁以上
+C182851,Female,67,Souvenir,1,WeChat Pay,1,2023,50岁以上
+C246363,Male,34,Shoes,3,Card,1,2023,26-35岁
+C331556,Female,27,Toys,1,WeChat Pay,1,2023,26-35岁
+C171741,Female,49,Clothing,2,WeChat Pay,1,2023,36-50岁
+C812030,Male,23,Souvenir,1,Card,1,2023,18-25岁
+C229827,Female,19,Cosmetics,4,Card,1,2023,18-25岁
+C613860,Female,33,Clothing,5,WeChat Pay,1,2023,26-35岁
+C232252,Male,31,Toys,2,Card,1,2023,26-35岁
+C207126,Male,31,Technology,3,Alipay,1,2023,26-35岁
+C969697,Male,40,Cosmetics,2,Card,1,2023,36-50岁
+C634529,Female,60,Food & Beverage,1,Card,1,2023,50岁以上
+C172997,Female,67,Books,3,Alipay,1,2023,50岁以上
+C244667,Male,54,Cosmetics,3,Alipay,1,2023,50岁以上
+C249380,Female,53,Souvenir,2,Card,1,2023,50岁以上
+C316545,Female,33,Clothing,4,Alipay,1,2023,26-35岁
+C657164,Male,18,Toys,3,Alipay,1,2023,18-25岁
+C333426,Male,69,Cosmetics,3,Card,1,2023,50岁以上
+C470860,Female,24,Toys,5,Alipay,1,2023,18-25岁
+C760069,Female,55,Clothing,3,Alipay,1,2023,50岁以上
+C876866,Female,39,Books,1,Alipay,1,2023,36-50岁
+C118574,Male,47,Cosmetics,3,Card,1,2023,36-50岁
+C247764,Male,60,Food & Beverage,5,Card,1,2023,50岁以上
+C170837,Male,46,Shoes,3,Card,1,2023,36-50岁
+C300368,Male,68,Cosmetics,4,Alipay,1,2023,50岁以上
+C136496,Male,49,Food & Beverage,1,Card,1,2023,36-50岁
+C337296,Female,19,Cosmetics,4,Card,1,2023,18-25岁
+C258525,Female,57,Clothing,3,WeChat Pay,1,2023,50岁以上
+C205709,Male,67,Clothing,1,WeChat Pay,1,2023,50岁以上
+C217405,Male,66,Clothing,4,Alipay,1,2023,50岁以上
+C125442,Male,50,Clothing,5,Alipay,1,2023,36-50岁
+C260498,Male,56,Cosmetics,1,Alipay,1,2023,50岁以上
+C765354,Male,39,Cosmetics,2,Alipay,1,2023,36-50岁
+C101643,Female,37,Cosmetics,5,Card,1,2023,36-50岁
+C118170,Female,19,Shoes,4,Card,1,2023,18-25岁
+C124279,Female,28,Clothing,1,Card,1,2023,26-35岁
+C121327,Female,61,Toys,1,Alipay,1,2023,50岁以上
+C254585,Male,59,Shoes,2,Card,1,2023,50岁以上
+C294800,Female,21,Technology,5,Alipay,1,2023,18-25岁
+C471530,Female,44,Food & Beverage,3,Card,1,2023,36-50岁
+C580702,Male,49,Food & Beverage,2,Alipay,1,2023,36-50岁
+C228499,Male,52,Souvenir,3,Alipay,1,2023,50岁以上
+C710067,Female,24,Food & Beverage,4,Card,1,2023,18-25岁
+C682533,Male,18,Technology,2,Alipay,1,2023,18-25岁
+C363965,Female,59,Cosmetics,1,Card,1,2023,50岁以上
+C268324,Female,18,Food & Beverage,3,Card,1,2023,18-25岁
+C653486,Male,26,Clothing,4,Card,1,2023,26-35岁
+C628316,Female,22,Clothing,1,Card,1,2023,18-25岁
+C235960,Female,26,Toys,3,Card,1,2023,26-35岁
+C714834,Male,29,Food & Beverage,2,Card,1,2023,26-35岁
+C889773,Male,44,Clothing,5,Alipay,1,2023,36-50岁
+C277082,Male,25,Shoes,5,Alipay,1,2023,18-25岁
+C625623,Male,50,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C653539,Female,33,Clothing,4,Card,1,2023,26-35岁
+C796499,Female,46,Cosmetics,1,Card,1,2023,36-50岁
+C643532,Male,25,Cosmetics,4,Card,1,2023,18-25岁
+C216817,Female,54,Souvenir,2,Card,1,2023,50岁以上
+C121492,Female,50,Shoes,1,Card,1,2023,36-50岁
+C116015,Female,54,Books,2,Card,1,2023,50岁以上
+C152968,Male,65,Souvenir,5,Card,1,2023,50岁以上
+C339412,Female,52,Food & Beverage,3,Alipay,1,2023,50岁以上
+C129778,Female,36,Shoes,4,WeChat Pay,1,2023,36-50岁
+C212064,Female,48,Cosmetics,5,Card,1,2023,36-50岁
+C383984,Male,49,Shoes,3,Alipay,1,2023,36-50岁
+C482049,Female,21,Shoes,2,Alipay,1,2023,18-25岁
+C160839,Female,27,Clothing,2,Card,1,2023,26-35岁
+C118465,Female,37,Shoes,3,Card,1,2023,36-50岁
+C179638,Male,28,Cosmetics,1,Card,1,2023,26-35岁
+C986922,Male,43,Books,2,Card,1,2023,36-50岁
+C316754,Male,38,Shoes,4,Card,1,2023,36-50岁
+C236355,Female,59,Food & Beverage,1,Card,1,2023,50岁以上
+C276658,Female,61,Souvenir,3,Card,1,2023,50岁以上
+C246922,Female,63,Shoes,1,Card,1,2023,50岁以上
+C742430,Male,68,Cosmetics,4,Card,1,2023,50岁以上
+C299286,Female,24,Toys,4,Card,1,2023,18-25岁
+C153200,Female,28,Clothing,4,Alipay,1,2023,26-35岁
+C168071,Female,38,Food & Beverage,1,Alipay,1,2023,36-50岁
+C288513,Female,47,Shoes,3,Alipay,1,2023,36-50岁
+C717975,Male,25,Souvenir,4,Card,1,2023,18-25岁
+C220768,Female,29,Cosmetics,2,Alipay,1,2023,26-35岁
+C480612,Female,35,Clothing,2,Card,1,2023,26-35岁
+C210194,Female,63,Technology,3,Card,1,2023,50岁以上
+C168406,Female,19,Clothing,3,WeChat Pay,1,2023,18-25岁
+C415885,Male,67,Clothing,2,Alipay,1,2023,50岁以上
+C499294,Female,33,Food & Beverage,4,Alipay,1,2023,26-35岁
+C648091,Female,30,Cosmetics,5,Card,1,2023,26-35岁
+C314827,Female,55,Shoes,2,Card,1,2023,50岁以上
+C295111,Male,26,Toys,3,Card,1,2023,26-35岁
+C164421,Female,56,Technology,3,Alipay,1,2023,50岁以上
+C119313,Male,62,Clothing,3,Card,1,2023,50岁以上
+C211251,Female,24,Clothing,3,WeChat Pay,1,2023,18-25岁
+C208575,Male,41,Cosmetics,5,WeChat Pay,1,2023,36-50岁
+C124886,Male,34,Clothing,1,Alipay,1,2023,26-35岁
+C314076,Female,61,Clothing,5,Card,1,2023,50岁以上
+C462035,Male,25,Souvenir,5,WeChat Pay,1,2023,18-25岁
+C616094,Male,38,Souvenir,3,Alipay,1,2023,36-50岁
+C335943,Female,60,Books,2,Card,1,2023,50岁以上
+C309802,Female,68,Toys,3,WeChat Pay,1,2023,50岁以上
+C838572,Female,58,Toys,4,Card,1,2023,50岁以上
+C953292,Female,57,Toys,3,Card,1,2023,50岁以上
+C240875,Female,51,Food & Beverage,4,Alipay,1,2023,50岁以上
+C780116,Male,50,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C886915,Female,56,Clothing,1,Card,1,2023,50岁以上
+C122727,Female,31,Books,4,Card,1,2023,26-35岁
+C698157,Male,64,Cosmetics,2,Alipay,1,2023,50岁以上
+C149870,Male,25,Toys,3,Alipay,1,2023,18-25岁
+C108801,Female,51,Clothing,4,Alipay,1,2023,50岁以上
+C248542,Male,28,Technology,1,Alipay,1,2023,26-35岁
+C275468,Male,58,Technology,1,Card,1,2023,50岁以上
+C226411,Female,45,Clothing,2,Card,1,2023,36-50岁
+C272055,Female,41,Cosmetics,2,Alipay,1,2023,36-50岁
+C732408,Female,65,Clothing,5,WeChat Pay,1,2023,50岁以上
+C699980,Male,34,Toys,4,Alipay,1,2023,26-35岁
+C287328,Female,30,Clothing,4,Alipay,1,2023,26-35岁
+C197383,Female,33,Technology,3,WeChat Pay,1,2023,26-35岁
+C692421,Male,44,Food & Beverage,1,Alipay,1,2023,36-50岁
+C232847,Female,20,Souvenir,4,Card,1,2023,18-25岁
+C271742,Female,57,Clothing,4,Card,1,2023,50岁以上
+C529830,Female,31,Clothing,5,Card,1,2023,26-35岁
+C224370,Male,37,Cosmetics,5,Card,1,2023,36-50岁
+C296538,Male,65,Cosmetics,1,Card,1,2023,50岁以上
+C347140,Female,61,Food & Beverage,4,Card,1,2023,50岁以上
+C250671,Male,26,Clothing,2,Card,1,2023,26-35岁
+C985486,Female,39,Clothing,5,Card,1,2023,36-50岁
+C318856,Female,29,Shoes,4,Alipay,1,2023,26-35岁
+C221224,Female,22,Shoes,3,Alipay,1,2023,18-25岁
+C511552,Female,38,Food & Beverage,5,Alipay,1,2023,36-50岁
+C137230,Male,63,Clothing,5,Alipay,1,2023,50岁以上
+C209905,Female,30,Cosmetics,5,Card,1,2023,26-35岁
+C244427,Female,18,Cosmetics,4,Card,1,2023,18-25岁
+C277698,Female,23,Cosmetics,1,Card,1,2023,18-25岁
+C217833,Female,35,Clothing,5,Alipay,1,2023,26-35岁
+C242292,Male,68,Toys,5,Alipay,1,2023,50岁以上
+C310606,Female,59,Clothing,2,Alipay,1,2023,50岁以上
+C193888,Female,32,Toys,3,Card,1,2023,26-35岁
+C241900,Female,18,Cosmetics,4,Alipay,1,2023,18-25岁
+C303266,Male,61,Cosmetics,4,Alipay,1,2023,50岁以上
+C210369,Female,38,Cosmetics,4,Alipay,1,2023,36-50岁
+C250354,Male,54,Shoes,4,Alipay,1,2023,50岁以上
+C948995,Female,61,Clothing,4,Card,1,2023,50岁以上
+C302400,Male,35,Food & Beverage,2,Card,1,2023,26-35岁
+C442267,Male,62,Clothing,2,Card,1,2023,50岁以上
+C177209,Female,54,Clothing,5,Alipay,1,2023,50岁以上
+C130360,Male,28,Food & Beverage,2,Alipay,1,2023,26-35岁
+C293198,Male,50,Clothing,4,Card,1,2023,36-50岁
+C370386,Male,64,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C229790,Female,37,Cosmetics,4,Alipay,1,2023,36-50岁
+C208377,Female,54,Clothing,2,Alipay,1,2023,50岁以上
+C636441,Male,47,Clothing,1,Alipay,1,2023,36-50岁
+C280776,Male,37,Shoes,3,Card,1,2023,36-50岁
+C561758,Female,51,Cosmetics,2,Card,1,2023,50岁以上
+C295498,Female,59,Cosmetics,5,Alipay,1,2023,50岁以上
+C240478,Female,23,Toys,3,Alipay,1,2023,18-25岁
+C312606,Female,33,Cosmetics,3,Card,1,2023,26-35岁
+C260703,Male,49,Toys,4,WeChat Pay,1,2023,36-50岁
+C218415,Female,38,Clothing,1,Alipay,1,2023,36-50岁
+C190715,Male,21,Shoes,4,Alipay,1,2023,18-25岁
+C148549,Female,27,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C339720,Female,46,Shoes,1,Alipay,1,2023,36-50岁
+C339324,Female,58,Books,5,Alipay,1,2023,50岁以上
+C195366,Female,47,Shoes,1,WeChat Pay,1,2023,36-50岁
+C986197,Male,40,Shoes,4,Alipay,1,2023,36-50岁
+C189741,Female,58,Food & Beverage,3,Alipay,1,2023,50岁以上
+C890735,Male,66,Clothing,1,WeChat Pay,1,2023,50岁以上
+C206562,Female,30,Shoes,5,WeChat Pay,1,2023,26-35岁
+C772684,Female,49,Shoes,5,Alipay,1,2023,36-50岁
+C248621,Male,41,Books,5,Card,1,2023,36-50岁
+C251784,Male,55,Food & Beverage,1,Card,1,2023,50岁以上
+C147643,Male,44,Souvenir,4,Alipay,1,2023,36-50岁
+C178011,Female,21,Food & Beverage,1,Card,1,2023,18-25岁
+C246368,Male,21,Souvenir,1,Alipay,1,2023,18-25岁
+C818048,Male,38,Toys,2,Card,1,2023,36-50岁
+C157713,Female,24,Clothing,4,WeChat Pay,1,2023,18-25岁
+C169391,Female,60,Technology,2,Alipay,1,2023,50岁以上
+C332104,Male,57,Food & Beverage,5,Alipay,1,2023,50岁以上
+C226123,Female,58,Shoes,1,Card,1,2023,50岁以上
+C181182,Female,53,Clothing,5,Card,1,2023,50岁以上
+C200531,Female,27,Food & Beverage,5,Alipay,1,2023,26-35岁
+C614701,Male,27,Clothing,4,Card,1,2023,26-35岁
+C233183,Female,50,Books,5,WeChat Pay,1,2023,36-50岁
+C214334,Male,44,Food & Beverage,1,Card,1,2023,36-50岁
+C504796,Male,58,Cosmetics,2,Card,1,2023,50岁以上
+C254966,Male,44,Clothing,5,Alipay,1,2023,36-50岁
+C196804,Male,21,Clothing,5,WeChat Pay,1,2023,18-25岁
+C268550,Female,45,Clothing,3,Alipay,1,2023,36-50岁
+C193699,Female,38,Clothing,5,Alipay,1,2023,36-50岁
+C464063,Female,44,Clothing,1,WeChat Pay,1,2023,36-50岁
+C112758,Male,57,Shoes,2,WeChat Pay,1,2023,50岁以上
+C188624,Female,43,Souvenir,3,Alipay,1,2023,36-50岁
+C263498,Female,53,Toys,2,WeChat Pay,1,2023,50岁以上
+C640219,Male,46,Clothing,3,WeChat Pay,1,2023,36-50岁
+C384044,Male,26,Clothing,3,Alipay,1,2023,26-35岁
+C140268,Female,18,Clothing,5,Card,1,2023,18-25岁
+C715415,Male,36,Cosmetics,4,Card,1,2023,36-50岁
+C241257,Male,56,Toys,1,Alipay,1,2023,50岁以上
+C174637,Male,22,Clothing,3,Card,1,2023,18-25岁
+C932326,Male,24,Cosmetics,5,Card,1,2023,18-25岁
+C269397,Male,35,Shoes,3,Card,1,2023,26-35岁
+C299410,Female,63,Cosmetics,4,Alipay,1,2023,50岁以上
+C119336,Female,58,Cosmetics,1,Card,1,2023,50岁以上
+C767429,Female,32,Books,3,Alipay,1,2023,26-35岁
+C162334,Female,57,Clothing,1,Alipay,1,2023,50岁以上
+C160191,Male,62,Clothing,3,WeChat Pay,1,2023,50岁以上
+C169064,Female,23,Clothing,4,Card,1,2023,18-25岁
+C158534,Female,53,Clothing,2,Card,1,2023,50岁以上
+C154436,Male,64,Clothing,3,Alipay,1,2023,50岁以上
+C498014,Female,50,Toys,3,Card,1,2023,36-50岁
+C250435,Female,55,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C232086,Male,56,Cosmetics,1,Card,1,2023,50岁以上
+C174049,Female,28,Shoes,5,Card,1,2023,26-35岁
+C239099,Male,32,Shoes,3,Card,1,2023,26-35岁
+C308061,Female,30,Food & Beverage,3,Alipay,1,2023,26-35岁
+C325453,Male,47,Shoes,1,Card,1,2023,36-50岁
+C179879,Male,46,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C216040,Female,27,Clothing,2,Alipay,1,2023,26-35岁
+C780781,Female,47,Cosmetics,4,Card,1,2023,36-50岁
+C171658,Female,34,Clothing,3,Card,1,2023,26-35岁
+C145754,Male,61,Clothing,2,Card,1,2023,50岁以上
+C287083,Female,36,Food & Beverage,5,Card,1,2023,36-50岁
+C294618,Male,27,Clothing,1,Card,1,2023,26-35岁
+C173206,Male,31,Toys,5,Card,1,2023,26-35岁
+C676443,Male,40,Clothing,2,Alipay,1,2023,36-50岁
+C418629,Male,33,Books,1,Alipay,1,2023,26-35岁
+C789618,Female,38,Books,5,Alipay,1,2023,36-50岁
+C110306,Male,46,Shoes,4,WeChat Pay,1,2023,36-50岁
+C110913,Female,56,Food & Beverage,5,Alipay,1,2023,50岁以上
+C204309,Female,53,Clothing,1,Alipay,1,2023,50岁以上
+C816982,Male,24,Clothing,4,Card,1,2023,18-25岁
+C249899,Male,57,Shoes,1,WeChat Pay,1,2023,50岁以上
+C149404,Male,41,Shoes,3,Card,1,2023,36-50岁
+C269597,Female,19,Books,5,Card,1,2023,18-25岁
+C168576,Male,28,Food & Beverage,1,Card,1,2023,26-35岁
+C147755,Female,22,Clothing,3,WeChat Pay,1,2023,18-25岁
+C303209,Male,59,Food & Beverage,3,Card,1,2023,50岁以上
+C918064,Male,27,Toys,4,WeChat Pay,1,2023,26-35岁
+C181634,Female,60,Clothing,2,Card,1,2023,50岁以上
+C109937,Female,38,Clothing,2,Card,1,2023,36-50岁
+C236310,Female,67,Clothing,3,Alipay,1,2023,50岁以上
+C109762,Female,47,Toys,4,Card,1,2023,36-50岁
+C160760,Male,59,Technology,3,Card,1,2023,50岁以上
+C401095,Male,29,Toys,1,Alipay,1,2023,26-35岁
+C298281,Female,35,Toys,1,Alipay,1,2023,26-35岁
+C124361,Female,33,Food & Beverage,1,Alipay,1,2023,26-35岁
+C287506,Female,35,Cosmetics,1,Alipay,1,2023,26-35岁
+C590568,Female,42,Clothing,2,Card,1,2023,36-50岁
+C461456,Female,51,Clothing,1,Alipay,1,2023,50岁以上
+C109187,Female,32,Clothing,3,Card,1,2023,26-35岁
+C307720,Male,48,Souvenir,3,Card,1,2023,36-50岁
+C187508,Female,60,Clothing,2,Card,1,2023,50岁以上
+C162006,Male,30,Clothing,3,Card,1,2023,26-35岁
+C155804,Male,63,Clothing,3,Alipay,1,2023,50岁以上
+C240485,Female,61,Shoes,4,Alipay,1,2023,50岁以上
+C514161,Female,18,Cosmetics,3,Card,1,2023,18-25岁
+C133203,Male,20,Food & Beverage,5,Alipay,1,2023,18-25岁
+C694459,Male,20,Toys,4,Card,1,2023,18-25岁
+C284593,Female,46,Clothing,2,Card,1,2023,36-50岁
+C310776,Female,36,Clothing,4,Alipay,1,2023,36-50岁
+C119949,Female,64,Cosmetics,3,Card,1,2023,50岁以上
+C253843,Male,69,Food & Beverage,5,Alipay,1,2023,50岁以上
+C265140,Female,50,Shoes,4,Alipay,1,2023,36-50岁
+C179612,Female,31,Toys,3,WeChat Pay,1,2023,26-35岁
+C686479,Female,45,Clothing,4,Alipay,1,2023,36-50岁
+C199856,Female,41,Clothing,3,Card,1,2023,36-50岁
+C133006,Female,22,Clothing,3,Card,1,2023,18-25岁
+C134191,Female,56,Clothing,3,WeChat Pay,1,2023,50岁以上
+C311055,Female,63,Clothing,4,Alipay,1,2023,50岁以上
+C141118,Female,21,Clothing,5,Alipay,1,2023,18-25岁
+C276150,Female,22,Cosmetics,3,Alipay,1,2023,18-25岁
+C126848,Female,20,Technology,3,Card,1,2023,18-25岁
+C275777,Male,19,Books,2,WeChat Pay,1,2023,18-25岁
+C132091,Female,24,Books,3,WeChat Pay,1,2023,18-25岁
+C240806,Female,19,Shoes,1,Alipay,1,2023,18-25岁
+C239673,Female,31,Shoes,5,WeChat Pay,1,2023,26-35岁
+C234196,Male,64,Clothing,4,Alipay,1,2023,50岁以上
+C174614,Male,35,Clothing,3,Card,1,2023,26-35岁
+C309941,Female,44,Clothing,4,WeChat Pay,1,2023,36-50岁
+C191394,Female,56,Cosmetics,1,Card,1,2023,50岁以上
+C271110,Female,61,Cosmetics,2,Alipay,1,2023,50岁以上
+C206772,Male,50,Shoes,5,Alipay,1,2023,36-50岁
+C240626,Female,57,Cosmetics,2,Alipay,1,2023,50岁以上
+C605262,Male,40,Toys,4,Alipay,1,2023,36-50岁
+C281019,Female,21,Food & Beverage,3,Card,1,2023,18-25岁
+C105215,Male,51,Cosmetics,1,Alipay,1,2023,50岁以上
+C277882,Female,53,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C282556,Female,41,Clothing,5,Alipay,1,2023,36-50岁
+C249525,Female,55,Toys,3,Card,1,2023,50岁以上
+C165968,Female,68,Clothing,3,Alipay,1,2023,50岁以上
+C560147,Male,39,Clothing,2,WeChat Pay,1,2023,36-50岁
+C922132,Male,55,Clothing,5,WeChat Pay,1,2023,50岁以上
+C305060,Male,23,Clothing,4,Card,1,2023,18-25岁
+C333940,Male,30,Clothing,3,Alipay,1,2023,26-35岁
+C133768,Female,18,Clothing,4,Card,1,2023,18-25岁
+C986061,Female,37,Toys,3,Card,1,2023,36-50岁
+C304655,Male,61,Cosmetics,2,Alipay,1,2023,50岁以上
+C558423,Female,68,Food & Beverage,3,Alipay,1,2023,50岁以上
+C677516,Female,22,Clothing,2,Card,1,2023,18-25岁
+C847900,Male,36,Souvenir,4,Alipay,1,2023,36-50岁
+C783421,Female,34,Souvenir,4,Alipay,1,2023,26-35岁
+C832084,Male,53,Clothing,3,Card,1,2023,50岁以上
+C354686,Male,18,Cosmetics,3,WeChat Pay,1,2023,18-25岁
+C282033,Female,54,Clothing,2,Alipay,1,2023,50岁以上
+C331106,Female,66,Souvenir,2,WeChat Pay,1,2023,50岁以上
+C317764,Female,53,Shoes,3,WeChat Pay,1,2023,50岁以上
+C195899,Female,45,Books,5,Alipay,1,2023,36-50岁
+C233215,Female,48,Clothing,5,Alipay,1,2023,36-50岁
+C164565,Female,55,Cosmetics,2,Card,1,2023,50岁以上
+C103933,Female,22,Technology,3,Card,1,2023,18-25岁
+C309103,Female,25,Clothing,3,WeChat Pay,1,2023,18-25岁
+C184740,Female,53,Food & Beverage,3,Card,1,2023,50岁以上
+C133004,Female,38,Cosmetics,5,Card,1,2023,36-50岁
+C108444,Female,65,Food & Beverage,1,Alipay,1,2023,50岁以上
+C234000,Male,44,Clothing,3,Card,1,2023,36-50岁
+C313923,Male,22,Clothing,1,Card,1,2023,18-25岁
+C253283,Female,62,Books,3,Alipay,1,2023,50岁以上
+C104877,Male,63,Technology,2,Card,1,2023,50岁以上
+C114955,Male,45,Shoes,2,Alipay,1,2023,36-50岁
+C199902,Female,45,Food & Beverage,2,Card,1,2023,36-50岁
+C311377,Female,49,Clothing,1,Card,1,2023,36-50岁
+C107289,Female,35,Toys,1,Alipay,1,2023,26-35岁
+C253949,Male,45,Toys,5,Card,1,2023,36-50岁
+C176465,Male,67,Clothing,3,Card,1,2023,50岁以上
+C734013,Female,47,Food & Beverage,4,WeChat Pay,1,2023,36-50岁
+C132317,Female,58,Clothing,3,Alipay,1,2023,50岁以上
+C280857,Male,39,Toys,2,Card,1,2023,36-50岁
+C117734,Female,25,Food & Beverage,5,Card,1,2023,18-25岁
+C145066,Male,52,Clothing,2,Alipay,1,2023,50岁以上
+C147185,Female,48,Shoes,2,Card,1,2023,36-50岁
+C999267,Female,29,Cosmetics,5,Alipay,1,2023,26-35岁
+C230816,Female,40,Technology,4,WeChat Pay,1,2023,36-50岁
+C162077,Female,38,Toys,1,WeChat Pay,1,2023,36-50岁
+C283586,Female,64,Clothing,1,Alipay,1,2023,50岁以上
+C165585,Male,25,Clothing,4,Card,1,2023,18-25岁
+C286188,Female,27,Food & Beverage,3,WeChat Pay,1,2023,26-35岁
+C193679,Female,63,Shoes,5,WeChat Pay,1,2023,50岁以上
+C262916,Female,65,Food & Beverage,2,Card,1,2023,50岁以上
+C561597,Male,49,Shoes,5,Card,1,2023,36-50岁
+C199888,Female,69,Clothing,5,WeChat Pay,1,2023,50岁以上
+C334377,Female,31,Toys,5,WeChat Pay,1,2023,26-35岁
+C110389,Female,27,Shoes,3,WeChat Pay,1,2023,26-35岁
+C260115,Female,56,Books,2,WeChat Pay,1,2023,50岁以上
+C745386,Male,51,Clothing,4,Alipay,1,2023,50岁以上
+C279603,Female,47,Clothing,3,Card,1,2023,36-50岁
+C521635,Female,24,Clothing,1,Alipay,1,2023,18-25岁
+C248586,Female,67,Food & Beverage,1,Alipay,1,2023,50岁以上
+C402607,Male,35,Clothing,2,Card,1,2023,26-35岁
+C235078,Male,24,Food & Beverage,1,Alipay,1,2023,18-25岁
+C133519,Female,24,Clothing,2,Alipay,1,2023,18-25岁
+C307073,Female,56,Food & Beverage,2,Card,1,2023,50岁以上
+C144071,Female,60,Food & Beverage,1,Card,1,2023,50岁以上
+C149163,Male,21,Souvenir,4,Alipay,1,2023,18-25岁
+C269205,Female,25,Souvenir,4,WeChat Pay,1,2023,18-25岁
+C193323,Female,24,Clothing,5,Alipay,1,2023,18-25岁
+C261594,Female,44,Toys,3,Alipay,1,2023,36-50岁
+C149728,Female,37,Shoes,4,Alipay,1,2023,36-50岁
+C187824,Male,37,Shoes,1,Alipay,1,2023,36-50岁
+C554643,Female,26,Souvenir,5,WeChat Pay,1,2023,26-35岁
+C101229,Female,61,Clothing,1,WeChat Pay,1,2023,50岁以上
+C324877,Female,61,Shoes,4,Alipay,1,2023,50岁以上
+C263346,Female,62,Technology,3,Alipay,1,2023,50岁以上
+C148413,Male,34,Food & Beverage,1,WeChat Pay,1,2023,26-35岁
+C158933,Male,38,Clothing,5,Alipay,1,2023,36-50岁
+C851635,Male,61,Clothing,3,Alipay,1,2023,50岁以上
+C250955,Male,18,Food & Beverage,2,Card,1,2023,18-25岁
+C517773,Male,33,Food & Beverage,5,Alipay,1,2023,26-35岁
+C339948,Male,69,Clothing,3,Alipay,1,2023,50岁以上
+C310088,Male,56,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C256961,Female,57,Clothing,2,Card,1,2023,50岁以上
+C163290,Female,54,Clothing,3,Alipay,1,2023,50岁以上
+C343492,Female,55,Cosmetics,5,Card,1,2023,50岁以上
+C330354,Male,42,Shoes,5,Alipay,1,2023,36-50岁
+C142367,Male,26,Food & Beverage,2,Card,1,2023,26-35岁
+C337035,Female,26,Food & Beverage,4,Card,1,2023,26-35岁
+C554661,Female,59,Books,4,Alipay,1,2023,50岁以上
+C238356,Female,48,Souvenir,4,Card,1,2023,36-50岁
+C890519,Female,34,Shoes,4,Alipay,1,2023,26-35岁
+C169229,Male,47,Clothing,4,Alipay,1,2023,36-50岁
+C221470,Male,25,Clothing,3,Alipay,1,2023,18-25岁
+C293665,Male,59,Toys,3,Alipay,1,2023,50岁以上
+C232895,Male,41,Souvenir,2,WeChat Pay,1,2023,36-50岁
+C207653,Male,58,Shoes,5,Alipay,1,2023,50岁以上
+C223892,Female,51,Books,2,WeChat Pay,1,2023,50岁以上
+C321565,Female,67,Clothing,3,Alipay,1,2023,50岁以上
+C255284,Male,44,Clothing,5,Alipay,1,2023,36-50岁
+C231739,Female,66,Clothing,1,Card,1,2023,50岁以上
+C195530,Female,67,Food & Beverage,3,Card,1,2023,50岁以上
+C228535,Male,26,Shoes,3,Alipay,1,2023,26-35岁
+C245678,Female,49,Cosmetics,1,Alipay,1,2023,36-50岁
+C135246,Male,62,Cosmetics,5,Card,1,2023,50岁以上
+C333131,Female,34,Books,5,Card,1,2023,26-35岁
+C211705,Female,57,Clothing,1,Card,1,2023,50岁以上
+C569815,Female,49,Books,4,Card,1,2023,36-50岁
+C219459,Male,55,Clothing,2,WeChat Pay,1,2023,50岁以上
+C732731,Female,53,Shoes,5,Card,1,2023,50岁以上
+C973192,Female,66,Clothing,1,Alipay,1,2023,50岁以上
+C310419,Female,69,Books,3,WeChat Pay,1,2023,50岁以上
+C111275,Female,29,Clothing,5,Alipay,1,2023,26-35岁
+C280961,Male,41,Clothing,2,WeChat Pay,1,2023,36-50岁
+C321434,Female,69,Clothing,2,Card,1,2023,50岁以上
+C305665,Female,26,Cosmetics,5,WeChat Pay,1,2023,26-35岁
+C164835,Female,64,Toys,3,Alipay,1,2023,50岁以上
+C224118,Male,56,Cosmetics,4,Alipay,1,2023,50岁以上
+C328605,Female,21,Food & Beverage,2,Card,1,2023,18-25岁
+C238804,Female,64,Toys,5,Card,1,2023,50岁以上
+C478761,Female,18,Cosmetics,2,Alipay,1,2023,18-25岁
+C163689,Female,34,Food & Beverage,2,WeChat Pay,1,2023,26-35岁
+C123617,Female,24,Food & Beverage,3,Alipay,1,2023,18-25岁
+C146447,Female,23,Clothing,4,Card,1,2023,18-25岁
+C128782,Male,21,Clothing,2,Alipay,1,2023,18-25岁
+C730245,Male,57,Clothing,3,WeChat Pay,1,2023,50岁以上
+C187958,Male,62,Clothing,3,Alipay,1,2023,50岁以上
+C409213,Female,59,Clothing,2,Alipay,1,2023,50岁以上
+C137166,Female,64,Clothing,4,Card,1,2023,50岁以上
+C244302,Male,47,Clothing,4,Alipay,1,2023,36-50岁
+C159448,Male,30,Clothing,4,Card,1,2023,26-35岁
+C121383,Female,39,Food & Beverage,4,Alipay,1,2023,36-50岁
+C728000,Male,38,Cosmetics,2,Card,1,2023,36-50岁
+C295078,Male,66,Books,1,WeChat Pay,1,2023,50岁以上
+C159003,Female,33,Toys,4,WeChat Pay,1,2023,26-35岁
+C311906,Male,63,Toys,4,Alipay,1,2023,50岁以上
+C189192,Male,58,Clothing,1,Card,1,2023,50岁以上
+C248342,Female,32,Shoes,1,Card,1,2023,26-35岁
+C328683,Male,31,Cosmetics,5,Card,1,2023,26-35岁
+C171798,Female,62,Clothing,4,Alipay,1,2023,50岁以上
+C732881,Female,39,Clothing,2,Card,1,2023,36-50岁
+C137918,Male,27,Clothing,1,Card,1,2023,26-35岁
+C223534,Male,31,Food & Beverage,4,WeChat Pay,1,2023,26-35岁
+C256582,Female,49,Clothing,2,WeChat Pay,1,2023,36-50岁
+C205574,Male,18,Cosmetics,1,WeChat Pay,1,2023,18-25岁
+C217164,Male,40,Technology,3,Alipay,1,2023,36-50岁
+C719783,Female,18,Shoes,2,Alipay,1,2023,18-25岁
+C182862,Male,59,Clothing,2,Card,1,2023,50岁以上
+C272950,Male,41,Food & Beverage,5,Alipay,1,2023,36-50岁
+C293639,Male,68,Cosmetics,4,Alipay,1,2023,50岁以上
+C768528,Female,33,Clothing,1,WeChat Pay,1,2023,26-35岁
+C352973,Male,31,Clothing,2,WeChat Pay,1,2023,26-35岁
+C198096,Female,63,Food & Beverage,3,Card,1,2023,50岁以上
+C215706,Female,52,Food & Beverage,2,Card,1,2023,50岁以上
+C103393,Male,32,Cosmetics,2,Card,1,2023,26-35岁
+C219064,Female,24,Clothing,3,Alipay,1,2023,18-25岁
+C635895,Male,63,Clothing,2,Alipay,1,2023,50岁以上
+C213633,Male,52,Clothing,2,WeChat Pay,1,2023,50岁以上
+C987672,Female,32,Clothing,2,Card,1,2023,26-35岁
+C132787,Female,41,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C253002,Female,46,Technology,5,Card,1,2023,36-50岁
+C235180,Female,61,Cosmetics,5,Alipay,1,2023,50岁以上
+C272738,Male,57,Clothing,5,Card,1,2023,50岁以上
+C304628,Male,23,Cosmetics,3,Card,1,2023,18-25岁
+C214245,Female,43,Clothing,5,Card,1,2023,36-50岁
+C169516,Female,19,Clothing,4,Card,1,2023,18-25岁
+C165952,Female,69,Toys,5,Alipay,1,2023,50岁以上
+C113518,Female,41,Food & Beverage,1,Alipay,1,2023,36-50岁
+C192014,Male,58,Souvenir,4,Card,1,2023,50岁以上
+C904439,Female,62,Clothing,4,Alipay,1,2023,50岁以上
+C184265,Female,29,Technology,5,Card,1,2023,26-35岁
+C287238,Female,68,Toys,5,Card,1,2023,50岁以上
+C244493,Female,49,Souvenir,4,Card,1,2023,36-50岁
+C113678,Male,23,Clothing,3,WeChat Pay,1,2023,18-25岁
+C126313,Female,27,Food & Beverage,4,Alipay,1,2023,26-35岁
+C232989,Male,22,Clothing,4,Alipay,1,2023,18-25岁
+C558536,Female,47,Toys,5,Alipay,1,2023,36-50岁
+C169024,Male,22,Food & Beverage,5,Card,1,2023,18-25岁
+C233431,Female,29,Cosmetics,4,Alipay,1,2023,26-35岁
+C218046,Female,25,Clothing,2,Alipay,1,2023,18-25岁
+C306561,Female,64,Food & Beverage,3,Card,1,2023,50岁以上
+C201050,Female,68,Clothing,4,Card,1,2023,50岁以上
+C139323,Female,50,Cosmetics,3,Card,1,2023,36-50岁
+C312050,Male,38,Cosmetics,4,Card,1,2023,36-50岁
+C191674,Male,52,Clothing,1,WeChat Pay,1,2023,50岁以上
+C171023,Female,43,Souvenir,4,Card,1,2023,36-50岁
+C537029,Female,32,Toys,2,Alipay,1,2023,26-35岁
+C508048,Male,43,Food & Beverage,5,Alipay,1,2023,36-50岁
+C150345,Female,46,Clothing,5,WeChat Pay,1,2023,36-50岁
+C628098,Male,28,Shoes,2,Card,1,2023,26-35岁
+C214909,Female,20,Clothing,1,Alipay,1,2023,18-25岁
+C885301,Male,44,Food & Beverage,3,Card,1,2023,36-50岁
+C172844,Female,38,Food & Beverage,4,Card,1,2023,36-50岁
+C198601,Female,52,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C230961,Female,24,Toys,4,Card,1,2023,18-25岁
+C932889,Female,52,Cosmetics,1,Card,1,2023,50岁以上
+C324531,Female,46,Clothing,5,WeChat Pay,1,2023,36-50岁
+C627236,Female,19,Cosmetics,3,Alipay,1,2023,18-25岁
+C125236,Female,64,Books,2,Alipay,1,2023,50岁以上
+C128835,Female,41,Clothing,2,WeChat Pay,1,2023,36-50岁
+C594312,Female,64,Technology,4,Alipay,1,2023,50岁以上
+C196414,Female,29,Shoes,4,Card,1,2023,26-35岁
+C477136,Female,29,Books,3,Card,1,2023,26-35岁
+C238517,Female,47,Shoes,3,WeChat Pay,1,2023,36-50岁
+C255250,Female,60,Clothing,4,Card,1,2023,50岁以上
+C230287,Female,43,Souvenir,2,Alipay,1,2023,36-50岁
+C926102,Female,66,Toys,3,Card,1,2023,50岁以上
+C245655,Female,43,Clothing,2,WeChat Pay,1,2023,36-50岁
+C293066,Male,42,Shoes,5,WeChat Pay,1,2023,36-50岁
+C255320,Female,21,Food & Beverage,3,Alipay,1,2023,18-25岁
+C187273,Female,42,Clothing,3,Card,1,2023,36-50岁
+C286702,Male,59,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C526569,Male,58,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C391377,Male,52,Books,1,Card,1,2023,50岁以上
+C961222,Male,65,Books,5,WeChat Pay,1,2023,50岁以上
+C308634,Female,44,Clothing,3,Card,1,2023,36-50岁
+C273751,Female,39,Clothing,5,Card,1,2023,36-50岁
+C277370,Male,31,Souvenir,2,Card,1,2023,26-35岁
+C220786,Male,66,Technology,4,Card,1,2023,50岁以上
+C176451,Male,44,Food & Beverage,2,Card,1,2023,36-50岁
+C169656,Female,22,Clothing,1,Alipay,1,2023,18-25岁
+C255034,Female,26,Food & Beverage,1,Card,1,2023,26-35岁
+C997721,Female,35,Clothing,4,Alipay,1,2023,26-35岁
+C129206,Male,52,Cosmetics,2,Alipay,1,2023,50岁以上
+C869921,Male,31,Books,4,WeChat Pay,1,2023,26-35岁
+C648744,Female,56,Technology,1,Card,1,2023,50岁以上
+C356723,Male,21,Toys,3,Alipay,1,2023,18-25岁
+C159447,Female,59,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C288873,Male,48,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C337824,Female,40,Toys,2,Card,1,2023,36-50岁
+C128424,Female,48,Toys,5,Card,1,2023,36-50岁
+C204657,Male,59,Clothing,5,Card,1,2023,50岁以上
+C187053,Female,54,Cosmetics,2,Alipay,1,2023,50岁以上
+C128089,Male,62,Clothing,2,Alipay,1,2023,50岁以上
+C159219,Female,49,Clothing,1,Alipay,1,2023,36-50岁
+C256907,Female,68,Toys,2,Card,1,2023,50岁以上
+C126099,Female,36,Cosmetics,4,Card,1,2023,36-50岁
+C203390,Male,67,Toys,1,WeChat Pay,1,2023,50岁以上
+C135747,Male,62,Souvenir,4,Alipay,1,2023,50岁以上
+C698386,Female,33,Food & Beverage,1,Card,1,2023,26-35岁
+C103263,Female,21,Books,1,WeChat Pay,1,2023,18-25岁
+C219825,Male,32,Food & Beverage,3,Card,1,2023,26-35岁
+C147938,Female,37,Cosmetics,1,Card,1,2023,36-50岁
+C269645,Female,48,Books,3,Card,1,2023,36-50岁
+C322518,Male,22,Cosmetics,2,WeChat Pay,1,2023,18-25岁
+C777699,Female,38,Cosmetics,4,WeChat Pay,1,2023,36-50岁
+C213119,Female,26,Clothing,2,Card,1,2023,26-35岁
+C215611,Female,53,Technology,3,WeChat Pay,1,2023,50岁以上
+C296729,Female,50,Clothing,3,Alipay,1,2023,36-50岁
+C167830,Female,52,Clothing,1,Card,1,2023,50岁以上
+C124511,Female,22,Shoes,5,WeChat Pay,1,2023,18-25岁
+C252124,Female,62,Cosmetics,4,Alipay,1,2023,50岁以上
+C955856,Male,66,Cosmetics,3,Alipay,1,2023,50岁以上
+C208823,Female,31,Food & Beverage,5,WeChat Pay,1,2023,26-35岁
+C150770,Male,35,Clothing,3,Card,1,2023,26-35岁
+C432230,Male,35,Clothing,2,Alipay,1,2023,26-35岁
+C177503,Female,61,Food & Beverage,2,Card,1,2023,50岁以上
+C304896,Female,46,Clothing,2,Alipay,1,2023,36-50岁
+C245174,Female,36,Clothing,2,WeChat Pay,1,2023,36-50岁
+C212130,Female,66,Clothing,4,WeChat Pay,1,2023,50岁以上
+C102255,Female,69,Clothing,2,WeChat Pay,1,2023,50岁以上
+C321325,Male,19,Toys,4,Card,1,2023,18-25岁
+C105733,Male,54,Cosmetics,5,Card,1,2023,50岁以上
+C844098,Female,22,Food & Beverage,5,Alipay,1,2023,18-25岁
+C199156,Male,52,Toys,2,Alipay,1,2023,50岁以上
+C143250,Female,62,Cosmetics,4,Alipay,1,2023,50岁以上
+C316685,Female,59,Shoes,1,Card,1,2023,50岁以上
+C117021,Female,66,Clothing,2,Alipay,1,2023,50岁以上
+C395454,Male,45,Clothing,4,Card,1,2023,36-50岁
+C179677,Female,46,Clothing,1,Alipay,1,2023,36-50岁
+C245520,Female,45,Cosmetics,3,Alipay,1,2023,36-50岁
+C138070,Male,23,Food & Beverage,2,Card,1,2023,18-25岁
+C118448,Male,25,Toys,2,Alipay,1,2023,18-25岁
+C237690,Male,32,Clothing,2,Alipay,1,2023,26-35岁
+C270159,Female,62,Food & Beverage,3,Alipay,1,2023,50岁以上
+C989883,Male,25,Clothing,1,Card,1,2023,18-25岁
+C258931,Female,29,Cosmetics,2,Alipay,1,2023,26-35岁
+C122533,Female,60,Clothing,3,WeChat Pay,1,2023,50岁以上
+C292074,Female,64,Clothing,3,Card,1,2023,50岁以上
+C473899,Male,48,Clothing,5,Alipay,1,2023,36-50岁
+C280502,Female,28,Cosmetics,4,Alipay,1,2023,26-35岁
+C170345,Female,25,Clothing,3,WeChat Pay,1,2023,18-25岁
+C106644,Female,37,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C104616,Male,31,Toys,2,Card,1,2023,26-35岁
+C197954,Female,29,Clothing,1,Alipay,1,2023,26-35岁
+C312500,Female,25,Shoes,1,Card,1,2023,18-25岁
+C882948,Female,32,Food & Beverage,5,Card,1,2023,26-35岁
+C153467,Female,53,Toys,2,Alipay,1,2023,50岁以上
+C270538,Male,69,Clothing,4,Alipay,1,2023,50岁以上
+C287943,Female,59,Books,1,Alipay,1,2023,50岁以上
+C227967,Male,20,Food & Beverage,1,WeChat Pay,1,2023,18-25岁
+C569399,Male,61,Clothing,5,Card,1,2023,50岁以上
+C156078,Female,61,Food & Beverage,3,Card,1,2023,50岁以上
+C126587,Male,57,Shoes,3,Alipay,1,2023,50岁以上
+C685752,Female,47,Food & Beverage,4,Card,1,2023,36-50岁
+C306817,Female,45,Clothing,3,Alipay,1,2023,36-50岁
+C114650,Female,65,Clothing,4,Card,1,2023,50岁以上
+C622210,Female,36,Toys,1,Alipay,1,2023,36-50岁
+C109714,Female,61,Food & Beverage,4,Card,1,2023,50岁以上
+C166928,Male,53,Clothing,2,Card,1,2023,50岁以上
+C714989,Female,22,Cosmetics,4,Card,1,2023,18-25岁
+C246570,Female,33,Clothing,4,Card,1,2023,26-35岁
+C164815,Female,46,Clothing,2,Alipay,1,2023,36-50岁
+C162711,Male,29,Toys,4,Card,1,2023,26-35岁
+C233722,Male,21,Cosmetics,2,Card,1,2023,18-25岁
+C291415,Male,61,Shoes,4,Card,1,2023,50岁以上
+C183547,Female,44,Cosmetics,5,WeChat Pay,1,2023,36-50岁
+C932073,Female,42,Clothing,3,WeChat Pay,1,2023,36-50岁
+C133990,Female,30,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C639723,Female,28,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C312710,Female,18,Toys,1,Card,1,2023,18-25岁
+C124551,Male,34,Shoes,4,Card,1,2023,26-35岁
+C289199,Female,19,Clothing,5,WeChat Pay,1,2023,18-25岁
+C111315,Male,26,Food & Beverage,1,Card,1,2023,26-35岁
+C797637,Female,52,Shoes,3,Alipay,1,2023,50岁以上
+C198202,Female,29,Clothing,3,Card,1,2023,26-35岁
+C206088,Female,57,Cosmetics,3,Alipay,1,2023,50岁以上
+C759321,Male,41,Toys,3,WeChat Pay,1,2023,36-50岁
+C133653,Female,60,Food & Beverage,2,WeChat Pay,1,2023,50岁以上
+C214462,Female,49,Books,5,Card,1,2023,36-50岁
+C177930,Female,41,Souvenir,3,Card,1,2023,36-50岁
+C876004,Male,58,Clothing,4,WeChat Pay,1,2023,50岁以上
+C194025,Female,47,Cosmetics,4,Alipay,1,2023,36-50岁
+C313031,Female,28,Toys,4,WeChat Pay,1,2023,26-35岁
+C174961,Male,58,Food & Beverage,5,Card,1,2023,50岁以上
+C248922,Female,57,Books,1,Card,1,2023,50岁以上
+C284897,Male,23,Food & Beverage,5,Alipay,1,2023,18-25岁
+C215360,Female,36,Technology,3,Alipay,1,2023,36-50岁
+C517456,Female,64,Clothing,1,Card,1,2023,50岁以上
+C973460,Female,41,Clothing,1,WeChat Pay,1,2023,36-50岁
+C187005,Male,33,Shoes,3,Card,1,2023,26-35岁
+C209604,Female,49,Clothing,3,Alipay,1,2023,36-50岁
+C706071,Male,34,Cosmetics,2,Alipay,1,2023,26-35岁
+C551161,Male,55,Shoes,5,Card,1,2023,50岁以上
+C163396,Female,52,Clothing,1,Alipay,1,2023,50岁以上
+C199876,Male,54,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C309085,Female,32,Shoes,2,Alipay,1,2023,26-35岁
+C714580,Male,41,Clothing,2,WeChat Pay,1,2023,36-50岁
+C719449,Female,47,Cosmetics,1,Alipay,1,2023,36-50岁
+C286211,Female,42,Clothing,2,Card,1,2023,36-50岁
+C298326,Female,57,Food & Beverage,2,Alipay,1,2023,50岁以上
+C254844,Female,62,Shoes,1,WeChat Pay,1,2023,50岁以上
+C103632,Female,50,Souvenir,5,Alipay,1,2023,36-50岁
+C432603,Female,67,Books,5,Card,1,2023,50岁以上
+C135649,Female,41,Clothing,2,Card,1,2023,36-50岁
+C306533,Male,36,Food & Beverage,5,Card,1,2023,36-50岁
+C165788,Female,33,Technology,4,WeChat Pay,1,2023,26-35岁
+C714082,Male,57,Clothing,2,Card,1,2023,50岁以上
+C292925,Female,26,Shoes,3,Card,1,2023,26-35岁
+C821653,Female,26,Technology,5,Alipay,1,2023,26-35岁
+C333443,Male,40,Clothing,1,Card,1,2023,36-50岁
+C529474,Male,42,Food & Beverage,1,Alipay,1,2023,36-50岁
+C128343,Female,52,Books,5,Alipay,1,2023,50岁以上
+C686225,Female,47,Cosmetics,4,Card,1,2023,36-50岁
+C221967,Male,38,Toys,1,Card,1,2023,36-50岁
+C537367,Male,22,Clothing,2,WeChat Pay,1,2023,18-25岁
+C827660,Female,43,Books,1,Card,1,2023,36-50岁
+C148471,Female,69,Clothing,5,WeChat Pay,1,2023,50岁以上
+C150363,Female,24,Clothing,3,Alipay,1,2023,18-25岁
+C133711,Female,29,Clothing,2,Card,1,2023,26-35岁
+C177868,Female,53,Clothing,3,Alipay,1,2023,50岁以上
+C235462,Female,31,Clothing,4,Alipay,1,2023,26-35岁
+C294197,Male,52,Food & Beverage,4,Alipay,1,2023,50岁以上
+C618442,Female,47,Clothing,2,Alipay,1,2023,36-50岁
+C690330,Male,28,Clothing,2,WeChat Pay,1,2023,26-35岁
+C271384,Male,21,Shoes,5,Card,1,2023,18-25岁
+C194806,Female,52,Clothing,3,Card,1,2023,50岁以上
+C239629,Female,47,Clothing,3,WeChat Pay,1,2023,36-50岁
+C921059,Male,35,Clothing,1,Card,1,2023,26-35岁
+C229644,Female,22,Cosmetics,5,Card,1,2023,18-25岁
+C193666,Male,43,Cosmetics,1,Card,1,2023,36-50岁
+C168013,Female,32,Clothing,4,Alipay,1,2023,26-35岁
+C880074,Female,61,Food & Beverage,1,Card,1,2023,50岁以上
+C480387,Female,44,Clothing,5,Card,1,2023,36-50岁
+C260813,Male,26,Clothing,1,Card,1,2023,26-35岁
+C114014,Male,35,Clothing,4,WeChat Pay,1,2023,26-35岁
+C100955,Male,48,Souvenir,3,Alipay,1,2023,36-50岁
+C263025,Female,19,Clothing,1,Alipay,1,2023,18-25岁
+C819369,Male,42,Toys,4,Card,1,2023,36-50岁
+C579495,Male,21,Shoes,1,Alipay,1,2023,18-25岁
+C286684,Female,61,Clothing,4,WeChat Pay,1,2023,50岁以上
+C330753,Female,41,Toys,1,Card,1,2023,36-50岁
+C173327,Female,63,Shoes,2,Alipay,1,2023,50岁以上
+C320438,Female,64,Clothing,3,Card,1,2023,50岁以上
+C561012,Female,31,Books,2,Alipay,1,2023,26-35岁
+C192973,Female,59,Clothing,5,WeChat Pay,1,2023,50岁以上
+C320494,Male,31,Clothing,3,Card,1,2023,26-35岁
+C317531,Female,51,Cosmetics,1,Card,1,2023,50岁以上
+C191720,Female,46,Shoes,4,Card,1,2023,36-50岁
+C194239,Male,43,Souvenir,2,WeChat Pay,1,2023,36-50岁
+C172263,Male,29,Toys,5,Card,1,2023,26-35岁
+C294484,Female,32,Cosmetics,3,Alipay,1,2023,26-35岁
+C486543,Female,51,Food & Beverage,2,WeChat Pay,1,2023,50岁以上
+C206883,Female,25,Clothing,2,Card,1,2023,18-25岁
+C247135,Male,32,Toys,3,Alipay,1,2023,26-35岁
+C199250,Female,48,Cosmetics,4,Card,1,2023,36-50岁
+C301122,Female,29,Clothing,4,Alipay,1,2023,26-35岁
+C124505,Male,61,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C329446,Female,43,Clothing,3,Alipay,1,2023,36-50岁
+C307413,Male,48,Clothing,2,Alipay,1,2023,36-50岁
+C281643,Male,38,Souvenir,2,Card,1,2023,36-50岁
+C285550,Female,68,Cosmetics,3,Alipay,1,2023,50岁以上
+C267073,Female,49,Clothing,4,Card,1,2023,36-50岁
+C761785,Male,63,Souvenir,1,Card,1,2023,50岁以上
+C181144,Female,62,Clothing,5,Alipay,1,2023,50岁以上
+C209865,Female,50,Books,3,WeChat Pay,1,2023,36-50岁
+C336701,Male,66,Cosmetics,2,Alipay,1,2023,50岁以上
+C117473,Male,25,Clothing,4,Card,1,2023,18-25岁
+C190591,Male,20,Toys,4,Alipay,1,2023,18-25岁
+C419853,Male,69,Cosmetics,3,Card,1,2023,50岁以上
+C275913,Female,67,Clothing,4,Card,1,2023,50岁以上
+C322862,Female,54,Toys,5,Alipay,1,2023,50岁以上
+C694359,Female,64,Books,2,Card,1,2023,50岁以上
+C118024,Female,45,Clothing,2,WeChat Pay,1,2023,36-50岁
+C791770,Male,69,Toys,3,Card,1,2023,50岁以上
+C612512,Female,32,Cosmetics,3,Alipay,1,2023,26-35岁
+C250615,Male,32,Toys,5,Card,1,2023,26-35岁
+C259935,Male,62,Food & Beverage,3,Card,1,2023,50岁以上
+C603835,Female,41,Cosmetics,2,Card,1,2023,36-50岁
+C296987,Male,34,Cosmetics,5,Card,1,2023,26-35岁
+C137854,Male,40,Toys,2,WeChat Pay,1,2023,36-50岁
+C894841,Female,44,Clothing,2,Card,1,2023,36-50岁
+C201789,Male,46,Clothing,2,Alipay,1,2023,36-50岁
+C262224,Female,44,Clothing,2,Alipay,1,2023,36-50岁
+C244282,Female,26,Clothing,2,Card,1,2023,26-35岁
+C619300,Female,35,Clothing,4,Alipay,1,2023,26-35岁
+C521933,Female,59,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C126656,Female,54,Food & Beverage,4,Alipay,1,2023,50岁以上
+C328400,Female,59,Clothing,3,Card,1,2023,50岁以上
+C129958,Male,22,Clothing,4,Card,1,2023,18-25岁
+C124730,Male,22,Food & Beverage,5,WeChat Pay,1,2023,18-25岁
+C134334,Female,57,Shoes,3,WeChat Pay,1,2023,50岁以上
+C286120,Male,61,Shoes,4,Alipay,1,2023,50岁以上
+C117065,Male,50,Clothing,3,Card,1,2023,36-50岁
+C131195,Female,28,Food & Beverage,3,Card,1,2023,26-35岁
+C453452,Male,30,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C333582,Female,34,Clothing,1,Card,1,2023,26-35岁
+C331786,Male,37,Food & Beverage,5,Card,1,2023,36-50岁
+C206700,Female,44,Clothing,3,Card,1,2023,36-50岁
+C253638,Male,67,Souvenir,1,WeChat Pay,1,2023,50岁以上
+C285132,Male,63,Cosmetics,4,Card,1,2023,50岁以上
+C229773,Female,51,Clothing,4,WeChat Pay,1,2023,50岁以上
+C162894,Male,30,Cosmetics,5,Alipay,1,2023,26-35岁
+C852401,Male,35,Souvenir,4,Alipay,1,2023,26-35岁
+C298843,Female,42,Clothing,2,WeChat Pay,1,2023,36-50岁
+C246487,Female,40,Clothing,3,Alipay,1,2023,36-50岁
+C380681,Male,26,Food & Beverage,2,WeChat Pay,1,2023,26-35岁
+C187076,Female,35,Technology,4,Card,1,2023,26-35岁
+C541826,Female,41,Shoes,5,Card,1,2023,36-50岁
+C117164,Male,54,Clothing,5,Alipay,1,2023,50岁以上
+C255676,Female,20,Clothing,4,Alipay,1,2023,18-25岁
+C162647,Female,59,Shoes,3,Card,1,2023,50岁以上
+C618317,Female,39,Food & Beverage,1,Alipay,1,2023,36-50岁
+C290155,Male,56,Books,1,Card,1,2023,50岁以上
+C407324,Female,47,Shoes,1,Alipay,1,2023,36-50岁
+C195959,Female,49,Food & Beverage,5,Card,1,2023,36-50岁
+C337642,Male,51,Souvenir,4,Card,1,2023,50岁以上
+C711396,Male,19,Technology,4,Card,1,2023,18-25岁
+C531566,Female,47,Toys,2,Alipay,1,2023,36-50岁
+C298796,Female,68,Toys,5,Card,1,2023,50岁以上
+C102843,Female,27,Souvenir,5,Card,1,2023,26-35岁
+C413483,Female,64,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C279975,Male,31,Cosmetics,3,Card,1,2023,26-35岁
+C215639,Female,46,Clothing,4,Alipay,1,2023,36-50岁
+C264384,Male,36,Clothing,4,Alipay,1,2023,36-50岁
+C962101,Female,67,Food & Beverage,3,Card,1,2023,50岁以上
+C265822,Female,51,Clothing,4,Card,1,2023,50岁以上
+C259572,Female,34,Cosmetics,3,Alipay,1,2023,26-35岁
+C514410,Male,44,Clothing,1,Alipay,1,2023,36-50岁
+C129451,Male,21,Clothing,1,Alipay,1,2023,18-25岁
+C136052,Female,65,Food & Beverage,2,Alipay,1,2023,50岁以上
+C174489,Female,68,Clothing,1,Card,1,2023,50岁以上
+C274100,Female,30,Souvenir,1,Alipay,1,2023,26-35岁
+C188553,Female,69,Shoes,5,Card,1,2023,50岁以上
+C272504,Male,55,Food & Beverage,1,WeChat Pay,1,2023,50岁以上
+C232637,Female,69,Clothing,2,Card,1,2023,50岁以上
+C691632,Female,23,Cosmetics,2,Alipay,1,2023,18-25岁
+C444933,Male,24,Toys,4,Alipay,1,2023,18-25岁
+C319508,Female,47,Food & Beverage,1,Card,1,2023,36-50岁
+C258137,Male,62,Clothing,4,Card,1,2023,50岁以上
+C171790,Female,26,Food & Beverage,3,WeChat Pay,1,2023,26-35岁
+C261649,Male,18,Books,3,Card,1,2023,18-25岁
+C115912,Female,44,Clothing,2,Card,1,2023,36-50岁
+C219436,Male,36,Toys,5,Card,1,2023,36-50岁
+C210784,Male,64,Cosmetics,2,Card,1,2023,50岁以上
+C320793,Male,28,Toys,4,Alipay,1,2023,26-35岁
+C266229,Male,54,Clothing,5,Card,1,2023,50岁以上
+C107458,Male,61,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C302546,Male,33,Clothing,3,Alipay,1,2023,26-35岁
+C315985,Female,56,Clothing,5,Alipay,1,2023,50岁以上
+C295684,Female,51,Clothing,1,Alipay,1,2023,50岁以上
+C162526,Female,26,Books,4,Alipay,1,2023,26-35岁
+C209017,Female,67,Toys,5,Card,1,2023,50岁以上
+C644361,Male,40,Toys,2,Alipay,1,2023,36-50岁
+C664619,Female,44,Cosmetics,1,Alipay,1,2023,36-50岁
+C223433,Male,63,Clothing,4,Card,1,2023,50岁以上
+C338259,Male,52,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C237585,Male,68,Souvenir,4,Alipay,1,2023,50岁以上
+C904217,Female,68,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C289322,Male,37,Cosmetics,5,Alipay,1,2023,36-50岁
+C173809,Female,25,Clothing,1,Card,1,2023,18-25岁
+C441480,Female,36,Cosmetics,4,WeChat Pay,1,2023,36-50岁
+C288851,Female,26,Cosmetics,1,WeChat Pay,1,2023,26-35岁
+C279241,Male,46,Technology,4,Card,1,2023,36-50岁
+C592073,Female,44,Food & Beverage,3,Alipay,1,2023,36-50岁
+C236091,Male,18,Food & Beverage,1,Card,1,2023,18-25岁
+C101253,Female,53,Clothing,5,WeChat Pay,1,2023,50岁以上
+C276382,Male,32,Clothing,3,WeChat Pay,1,2023,26-35岁
+C288905,Female,40,Cosmetics,3,Alipay,1,2023,36-50岁
+C154911,Female,27,Clothing,2,WeChat Pay,1,2023,26-35岁
+C301638,Male,28,Clothing,2,Card,1,2023,26-35岁
+C541055,Female,25,Toys,5,Card,1,2023,18-25岁
+C116368,Female,33,Clothing,2,Alipay,1,2023,26-35岁
+C637483,Female,43,Clothing,2,Alipay,1,2023,36-50岁
+C223666,Male,36,Cosmetics,5,Alipay,1,2023,36-50岁
+C164557,Male,46,Technology,4,Card,1,2023,36-50岁
+C307879,Male,55,Souvenir,4,Card,1,2023,50岁以上
+C106784,Male,41,Toys,2,WeChat Pay,1,2023,36-50岁
+C265734,Female,58,Food & Beverage,2,WeChat Pay,1,2023,50岁以上
+C258049,Male,19,Clothing,2,Alipay,1,2023,18-25岁
+C135233,Male,32,Cosmetics,4,Alipay,1,2023,26-35岁
+C204123,Female,27,Clothing,4,Card,1,2023,26-35岁
+C272643,Male,55,Food & Beverage,5,Alipay,1,2023,50岁以上
+C853707,Male,56,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C226418,Male,49,Clothing,4,WeChat Pay,1,2023,36-50岁
+C160758,Male,50,Food & Beverage,5,Card,1,2023,36-50岁
+C159005,Male,45,Toys,5,Alipay,1,2023,36-50岁
+C103730,Female,26,Food & Beverage,4,WeChat Pay,1,2023,26-35岁
+C286483,Female,51,Shoes,3,WeChat Pay,1,2023,50岁以上
+C794759,Male,23,Clothing,2,WeChat Pay,1,2023,18-25岁
+C574330,Female,60,Clothing,1,Card,1,2023,50岁以上
+C100232,Female,24,Shoes,1,WeChat Pay,1,2023,18-25岁
+C256398,Male,54,Technology,4,Alipay,1,2023,50岁以上
+C143097,Male,62,Clothing,3,Card,1,2023,50岁以上
+C105220,Female,39,Clothing,5,Card,1,2023,36-50岁
+C265797,Female,51,Shoes,2,Alipay,1,2023,50岁以上
+C164833,Female,65,Toys,3,Card,1,2023,50岁以上
+C179065,Male,37,Clothing,5,Card,1,2023,36-50岁
+C300412,Female,38,Clothing,2,Alipay,1,2023,36-50岁
+C285753,Male,30,Clothing,1,WeChat Pay,1,2023,26-35岁
+C234017,Female,35,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C309718,Female,60,Shoes,2,Card,1,2023,50岁以上
+C256441,Female,41,Souvenir,2,Alipay,1,2023,36-50岁
+C274558,Female,21,Food & Beverage,5,Card,1,2023,18-25岁
+C153478,Female,45,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C131226,Female,62,Cosmetics,2,Alipay,1,2023,50岁以上
+C247966,Female,48,Clothing,3,WeChat Pay,1,2023,36-50岁
+C254653,Male,69,Toys,5,Card,1,2023,50岁以上
+C213662,Female,69,Shoes,2,Alipay,1,2023,50岁以上
+C696263,Male,22,Shoes,4,Card,1,2023,18-25岁
+C200349,Female,46,Cosmetics,4,Card,1,2023,36-50岁
+C116228,Male,21,Clothing,3,Alipay,1,2023,18-25岁
+C639493,Female,52,Toys,1,Card,1,2023,50岁以上
+C247573,Female,42,Cosmetics,4,Alipay,1,2023,36-50岁
+C580623,Female,19,Clothing,3,Card,1,2023,18-25岁
+C880900,Female,46,Technology,4,Alipay,1,2023,36-50岁
+C762914,Female,22,Cosmetics,1,Alipay,1,2023,18-25岁
+C387312,Female,45,Food & Beverage,2,Card,1,2023,36-50岁
+C251959,Male,32,Cosmetics,1,Card,1,2023,26-35岁
+C584454,Male,68,Shoes,1,Alipay,1,2023,50岁以上
+C112032,Female,18,Food & Beverage,4,Card,1,2023,18-25岁
+C324827,Female,56,Food & Beverage,3,Alipay,1,2023,50岁以上
+C319980,Female,61,Shoes,4,Card,1,2023,50岁以上
+C817948,Male,20,Food & Beverage,2,Alipay,1,2023,18-25岁
+C189541,Male,65,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C242381,Male,66,Clothing,1,WeChat Pay,1,2023,50岁以上
+C648956,Female,35,Toys,5,WeChat Pay,1,2023,26-35岁
+C259568,Female,29,Shoes,3,Alipay,1,2023,26-35岁
+C202771,Female,68,Clothing,3,Card,1,2023,50岁以上
+C526902,Male,69,Clothing,5,WeChat Pay,1,2023,50岁以上
+C305980,Female,31,Shoes,1,Card,1,2023,26-35岁
+C207539,Female,66,Shoes,1,Alipay,1,2023,50岁以上
+C169955,Male,52,Cosmetics,1,Alipay,1,2023,50岁以上
+C118073,Female,45,Food & Beverage,1,Alipay,1,2023,36-50岁
+C186942,Female,26,Clothing,2,Card,1,2023,26-35岁
+C217575,Female,39,Clothing,3,Card,1,2023,36-50岁
+C161037,Male,28,Toys,1,Card,1,2023,26-35岁
+C176159,Female,24,Clothing,1,Alipay,1,2023,18-25岁
+C224578,Female,64,Clothing,3,Alipay,1,2023,50岁以上
+C158021,Female,58,Books,4,Card,1,2023,50岁以上
+C274653,Female,69,Shoes,2,Card,1,2023,50岁以上
+C904624,Female,48,Food & Beverage,1,Alipay,1,2023,36-50岁
+C192088,Male,24,Shoes,5,Card,1,2023,18-25岁
+C289633,Female,55,Technology,3,Card,1,2023,50岁以上
+C450741,Male,25,Technology,5,WeChat Pay,1,2023,18-25岁
+C227774,Female,48,Toys,2,WeChat Pay,1,2023,36-50岁
+C199118,Female,36,Books,5,Alipay,1,2023,36-50岁
+C791224,Female,37,Clothing,2,Card,1,2023,36-50岁
+C348574,Male,21,Shoes,2,Card,1,2023,18-25岁
+C937840,Male,63,Clothing,1,Alipay,1,2023,50岁以上
+C329265,Female,26,Clothing,2,Alipay,1,2023,26-35岁
+C294471,Female,52,Food & Beverage,4,Card,1,2023,50岁以上
+C290038,Female,60,Clothing,1,Card,1,2023,50岁以上
+C656939,Male,43,Clothing,1,Alipay,1,2023,36-50岁
+C465578,Male,63,Clothing,1,Card,1,2023,50岁以上
+C353741,Female,33,Clothing,2,Alipay,1,2023,26-35岁
+C228173,Male,57,Cosmetics,3,Card,1,2023,50岁以上
+C773814,Female,40,Food & Beverage,3,Card,1,2023,36-50岁
+C120844,Female,61,Food & Beverage,1,Alipay,1,2023,50岁以上
+C277604,Female,64,Clothing,4,Card,1,2023,50岁以上
+C213254,Female,62,Books,4,Card,1,2023,50岁以上
+C242821,Female,32,Shoes,4,Card,1,2023,26-35岁
+C261735,Female,64,Clothing,5,WeChat Pay,1,2023,50岁以上
+C194544,Male,30,Toys,1,Alipay,1,2023,26-35岁
+C957500,Male,24,Clothing,3,WeChat Pay,1,2023,18-25岁
+C294953,Female,48,Clothing,1,Alipay,1,2023,36-50岁
+C126206,Male,59,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C269784,Female,32,Technology,2,WeChat Pay,1,2023,26-35岁
+C155222,Female,57,Food & Beverage,1,Card,1,2023,50岁以上
+C194958,Male,38,Books,3,Alipay,1,2023,36-50岁
+C655751,Male,25,Clothing,1,Card,1,2023,18-25岁
+C240466,Female,56,Souvenir,1,WeChat Pay,1,2023,50岁以上
+C234503,Female,33,Food & Beverage,4,Alipay,1,2023,26-35岁
+C114440,Male,19,Food & Beverage,5,WeChat Pay,1,2023,18-25岁
+C360513,Female,40,Clothing,1,Card,1,2023,36-50岁
+C180890,Female,24,Clothing,2,Card,1,2023,18-25岁
+C258030,Female,52,Shoes,4,Card,1,2023,50岁以上
+C585024,Male,23,Clothing,1,Card,1,2023,18-25岁
+C488452,Female,40,Food & Beverage,5,Alipay,1,2023,36-50岁
+C234512,Male,28,Shoes,3,WeChat Pay,1,2023,26-35岁
+C192992,Female,37,Clothing,4,Alipay,1,2023,36-50岁
+C238371,Male,63,Books,5,Card,1,2023,50岁以上
+C136147,Female,25,Clothing,5,WeChat Pay,1,2023,18-25岁
+C127573,Male,47,Shoes,5,Card,1,2023,36-50岁
+C956382,Female,43,Clothing,2,Alipay,1,2023,36-50岁
+C550837,Female,34,Clothing,4,WeChat Pay,1,2023,26-35岁
+C380581,Female,41,Shoes,3,WeChat Pay,1,2023,36-50岁
+C168585,Female,62,Technology,5,WeChat Pay,1,2023,50岁以上
+C227253,Male,39,Souvenir,1,Card,1,2023,36-50岁
+C175251,Male,41,Clothing,5,Alipay,1,2023,36-50岁
+C250378,Male,35,Food & Beverage,5,Card,1,2023,26-35岁
+C304567,Male,36,Food & Beverage,4,Alipay,1,2023,36-50岁
+C746976,Female,38,Clothing,1,Alipay,1,2023,36-50岁
+C283750,Female,49,Cosmetics,1,Card,1,2023,36-50岁
+C561284,Male,19,Food & Beverage,5,Alipay,1,2023,18-25岁
+C290402,Female,26,Clothing,4,Card,1,2023,26-35岁
+C120245,Female,44,Clothing,1,Card,1,2023,36-50岁
+C501434,Male,53,Food & Beverage,1,Alipay,1,2023,50岁以上
+C863287,Male,69,Clothing,5,Alipay,1,2023,50岁以上
+C303542,Male,24,Cosmetics,3,Alipay,1,2023,18-25岁
+C309715,Male,54,Souvenir,1,Card,1,2023,50岁以上
+C205500,Female,68,Cosmetics,4,Card,1,2023,50岁以上
+C235725,Female,31,Clothing,4,Card,1,2023,26-35岁
+C510085,Male,64,Shoes,2,WeChat Pay,1,2023,50岁以上
+C796146,Male,25,Books,5,WeChat Pay,1,2023,18-25岁
+C106324,Female,65,Clothing,1,WeChat Pay,1,2023,50岁以上
+C141374,Male,46,Clothing,2,Card,1,2023,36-50岁
+C691530,Female,63,Technology,3,Card,1,2023,50岁以上
+C314951,Male,43,Toys,1,Card,1,2023,36-50岁
+C316264,Female,31,Souvenir,1,WeChat Pay,1,2023,26-35岁
+C289866,Female,64,Cosmetics,4,Alipay,1,2023,50岁以上
+C133351,Female,57,Shoes,2,Card,1,2023,50岁以上
+C611741,Male,61,Souvenir,2,Card,1,2023,50岁以上
+C126605,Male,51,Toys,3,Card,1,2023,50岁以上
+C221241,Female,35,Food & Beverage,4,Card,1,2023,26-35岁
+C617119,Female,37,Clothing,2,Card,1,2023,36-50岁
+C239577,Male,54,Toys,5,Card,1,2023,50岁以上
+C196269,Female,36,Food & Beverage,2,Card,1,2023,36-50岁
+C237263,Female,28,Toys,3,Card,1,2023,26-35岁
+C300621,Female,61,Clothing,5,Card,1,2023,50岁以上
+C327603,Male,32,Clothing,3,Card,1,2023,26-35岁
+C141246,Female,65,Books,1,Card,1,2023,50岁以上
+C440520,Female,45,Shoes,1,Card,1,2023,36-50岁
+C216960,Male,24,Toys,2,Alipay,1,2023,18-25岁
+C571937,Female,58,Technology,5,Card,1,2023,50岁以上
+C158982,Female,41,Clothing,1,WeChat Pay,1,2023,36-50岁
+C313847,Female,50,Food & Beverage,1,Alipay,1,2023,36-50岁
+C329829,Male,25,Shoes,3,Card,1,2023,18-25岁
+C235400,Male,27,Souvenir,5,Card,1,2023,26-35岁
+C249705,Male,34,Food & Beverage,4,Card,1,2023,26-35岁
+C214244,Female,40,Technology,2,Alipay,1,2023,36-50岁
+C242081,Female,19,Toys,5,Card,1,2023,18-25岁
+C280933,Male,33,Books,4,WeChat Pay,1,2023,26-35岁
+C206589,Male,22,Cosmetics,1,Card,1,2023,18-25岁
+C137094,Female,34,Books,5,WeChat Pay,1,2023,26-35岁
+C174958,Male,26,Clothing,5,Card,1,2023,26-35岁
+C199002,Female,51,Cosmetics,3,Alipay,1,2023,50岁以上
+C139576,Male,23,Clothing,5,Card,1,2023,18-25岁
+C635771,Female,31,Toys,3,WeChat Pay,1,2023,26-35岁
+C173553,Female,31,Clothing,1,Alipay,1,2023,26-35岁
+C182696,Female,69,Toys,3,Card,1,2023,50岁以上
+C616711,Female,59,Food & Beverage,4,Alipay,1,2023,50岁以上
+C233718,Female,36,Souvenir,5,Alipay,1,2023,36-50岁
+C149106,Female,69,Cosmetics,3,Card,1,2023,50岁以上
+C128175,Female,64,Food & Beverage,3,Card,1,2023,50岁以上
+C690805,Female,54,Clothing,1,Card,1,2023,50岁以上
+C267799,Male,47,Technology,4,Card,1,2023,36-50岁
+C179925,Male,24,Clothing,5,Alipay,1,2023,18-25岁
+C423549,Female,37,Toys,3,WeChat Pay,1,2023,36-50岁
+C119182,Male,20,Cosmetics,1,Card,1,2023,18-25岁
+C271884,Male,44,Clothing,1,Card,1,2023,36-50岁
+C329061,Female,42,Cosmetics,1,Alipay,1,2023,36-50岁
+C212657,Female,37,Clothing,1,Alipay,1,2023,36-50岁
+C299425,Male,69,Technology,1,Card,1,2023,50岁以上
+C615282,Female,46,Shoes,3,Alipay,1,2023,36-50岁
+C138978,Female,37,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C223097,Female,50,Shoes,5,Alipay,1,2023,36-50岁
+C187792,Female,57,Toys,2,Alipay,1,2023,50岁以上
+C308310,Female,41,Clothing,5,Alipay,1,2023,36-50岁
+C322533,Male,33,Clothing,2,WeChat Pay,1,2023,26-35岁
+C542206,Female,62,Clothing,2,Card,1,2023,50岁以上
+C331833,Male,54,Technology,2,Alipay,1,2023,50岁以上
+C276367,Male,47,Food & Beverage,3,Card,1,2023,36-50岁
+C435704,Female,59,Books,3,Card,1,2023,50岁以上
+C447217,Female,48,Technology,4,Alipay,1,2023,36-50岁
+C204955,Male,23,Clothing,2,Card,1,2023,18-25岁
+C204353,Male,66,Food & Beverage,1,Card,1,2023,50岁以上
+C912030,Male,20,Food & Beverage,2,Alipay,1,2023,18-25岁
+C334750,Male,64,Shoes,2,WeChat Pay,1,2023,50岁以上
+C104949,Male,44,Clothing,4,WeChat Pay,1,2023,36-50岁
+C336066,Male,64,Food & Beverage,5,Card,1,2023,50岁以上
+C784205,Female,32,Shoes,3,Card,1,2023,26-35岁
+C237478,Female,60,Technology,2,Card,1,2023,50岁以上
+C316863,Female,57,Souvenir,4,Card,1,2023,50岁以上
+C241077,Male,49,Food & Beverage,3,WeChat Pay,1,2023,36-50岁
+C775673,Male,23,Clothing,3,Alipay,1,2023,18-25岁
+C562697,Female,37,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C292340,Male,35,Souvenir,2,Alipay,1,2023,26-35岁
+C523413,Female,56,Shoes,4,Card,1,2023,50岁以上
+C210221,Female,46,Shoes,2,Alipay,1,2023,36-50岁
+C307862,Female,60,Clothing,3,Alipay,1,2023,50岁以上
+C886492,Female,19,Cosmetics,3,Card,1,2023,18-25岁
+C327875,Male,22,Clothing,2,Alipay,1,2023,18-25岁
+C523565,Female,32,Clothing,4,Card,1,2023,26-35岁
+C193332,Female,19,Technology,3,Alipay,1,2023,18-25岁
+C294007,Male,23,Clothing,2,Card,1,2023,18-25岁
+C158311,Male,50,Cosmetics,3,Card,1,2023,36-50岁
+C154434,Female,26,Souvenir,4,WeChat Pay,1,2023,26-35岁
+C332284,Male,25,Clothing,3,WeChat Pay,1,2023,18-25岁
+C983998,Male,69,Clothing,3,Alipay,1,2023,50岁以上
+C310183,Female,44,Shoes,3,Alipay,1,2023,36-50岁
+C114935,Female,22,Clothing,4,Card,1,2023,18-25岁
+C337395,Male,35,Books,2,WeChat Pay,1,2023,26-35岁
+C445850,Female,57,Cosmetics,5,Card,1,2023,50岁以上
+C219836,Female,29,Toys,3,Card,1,2023,26-35岁
+C298091,Female,43,Cosmetics,3,Alipay,1,2023,36-50岁
+C279496,Female,24,Souvenir,5,WeChat Pay,1,2023,18-25岁
+C217020,Female,27,Cosmetics,5,Alipay,1,2023,26-35岁
+C308877,Female,43,Shoes,2,Alipay,1,2023,36-50岁
+C248784,Male,54,Toys,2,Alipay,1,2023,50岁以上
+C288691,Female,67,Books,2,Card,1,2023,50岁以上
+C316066,Male,48,Clothing,5,Card,1,2023,36-50岁
+C249821,Female,68,Clothing,1,Card,1,2023,50岁以上
+C166335,Female,31,Cosmetics,2,Card,1,2023,26-35岁
+C127960,Male,29,Food & Beverage,3,Alipay,1,2023,26-35岁
+C277237,Female,33,Cosmetics,2,Alipay,1,2023,26-35岁
+C244963,Female,41,Cosmetics,4,Alipay,1,2023,36-50岁
+C326381,Female,63,Clothing,3,Alipay,1,2023,50岁以上
+C180027,Female,27,Clothing,3,Card,1,2023,26-35岁
+C297735,Female,62,Toys,4,Card,1,2023,50岁以上
+C103333,Male,21,Clothing,3,Card,1,2023,18-25岁
+C227932,Female,39,Clothing,4,Alipay,1,2023,36-50岁
+C250052,Female,66,Cosmetics,1,Alipay,1,2023,50岁以上
+C244784,Female,64,Clothing,5,Alipay,1,2023,50岁以上
+C685532,Female,62,Food & Beverage,1,Card,1,2023,50岁以上
+C185330,Female,29,Cosmetics,1,Alipay,1,2023,26-35岁
+C253724,Female,69,Clothing,1,Alipay,1,2023,50岁以上
+C315087,Female,67,Food & Beverage,4,Card,1,2023,50岁以上
+C932258,Female,59,Books,1,Alipay,1,2023,50岁以上
+C957355,Male,40,Clothing,2,Card,1,2023,36-50岁
+C212754,Female,20,Clothing,3,Card,1,2023,18-25岁
+C318424,Female,59,Toys,4,Card,1,2023,50岁以上
+C194339,Male,46,Books,4,Card,1,2023,36-50岁
+C387943,Female,22,Clothing,2,WeChat Pay,1,2023,18-25岁
+C943193,Female,56,Cosmetics,5,Alipay,1,2023,50岁以上
+C185533,Female,61,Food & Beverage,3,Card,1,2023,50岁以上
+C178830,Female,48,Food & Beverage,5,Card,1,2023,36-50岁
+C158008,Female,62,Clothing,2,Card,1,2023,50岁以上
+C227165,Male,21,Cosmetics,3,Alipay,1,2023,18-25岁
+C266643,Female,43,Cosmetics,1,Card,1,2023,36-50岁
+C240346,Male,35,Technology,4,WeChat Pay,1,2023,26-35岁
+C818812,Female,67,Toys,3,Card,1,2023,50岁以上
+C157473,Male,19,Food & Beverage,4,Alipay,1,2023,18-25岁
+C976970,Female,52,Food & Beverage,5,Alipay,1,2023,50岁以上
+C147220,Male,42,Cosmetics,5,Card,1,2023,36-50岁
+C177393,Male,22,Shoes,1,Card,1,2023,18-25岁
+C293904,Male,43,Clothing,5,WeChat Pay,1,2023,36-50岁
+C109116,Female,50,Shoes,2,Card,1,2023,36-50岁
+C314299,Male,24,Clothing,1,Card,1,2023,18-25岁
+C184445,Female,21,Food & Beverage,4,Card,1,2023,18-25岁
+C738120,Female,52,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C284492,Male,56,Clothing,1,WeChat Pay,1,2023,50岁以上
+C337045,Male,50,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C160554,Female,38,Clothing,4,Card,1,2023,36-50岁
+C201983,Male,29,Cosmetics,1,Card,1,2023,26-35岁
+C712296,Male,44,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C144520,Female,56,Food & Beverage,1,Card,1,2023,50岁以上
+C222236,Male,62,Clothing,1,WeChat Pay,1,2023,50岁以上
+C140120,Female,32,Shoes,3,Alipay,1,2023,26-35岁
+C158783,Female,51,Souvenir,2,Alipay,1,2023,50岁以上
+C331656,Female,18,Shoes,3,Alipay,1,2023,18-25岁
+C122797,Female,57,Clothing,3,Card,1,2023,50岁以上
+C679187,Male,29,Clothing,3,Card,1,2023,26-35岁
+C535512,Male,43,Books,2,Alipay,1,2023,36-50岁
+C941035,Female,28,Books,1,Alipay,1,2023,26-35岁
+C142478,Female,41,Clothing,2,Card,1,2023,36-50岁
+C296937,Male,48,Clothing,3,Card,1,2023,36-50岁
+C896619,Female,42,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C154721,Male,51,Toys,2,Card,1,2023,50岁以上
+C309690,Female,62,Souvenir,1,Alipay,1,2023,50岁以上
+C200146,Male,60,Clothing,4,WeChat Pay,1,2023,50岁以上
+C167376,Male,42,Clothing,3,Card,1,2023,36-50岁
+C277742,Female,38,Cosmetics,2,Card,1,2023,36-50岁
+C104725,Female,64,Cosmetics,2,Alipay,1,2023,50岁以上
+C749112,Female,20,Food & Beverage,5,Card,1,2023,18-25岁
+C546388,Female,19,Food & Beverage,4,Card,1,2023,18-25岁
+C235362,Female,26,Technology,5,Alipay,1,2023,26-35岁
+C530750,Male,51,Clothing,2,Alipay,1,2023,50岁以上
+C113695,Male,62,Food & Beverage,2,Card,1,2023,50岁以上
+C311877,Male,53,Clothing,1,Card,1,2023,50岁以上
+C291452,Male,30,Food & Beverage,1,Card,1,2023,26-35岁
+C255195,Male,56,Cosmetics,2,Card,1,2023,50岁以上
+C161331,Male,33,Food & Beverage,3,Alipay,1,2023,26-35岁
+C172215,Female,55,Clothing,2,Alipay,1,2023,50岁以上
+C331049,Female,46,Cosmetics,3,Alipay,1,2023,36-50岁
+C270208,Male,27,Food & Beverage,3,Alipay,1,2023,26-35岁
+C130395,Female,26,Clothing,3,WeChat Pay,1,2023,26-35岁
+C292405,Male,23,Clothing,2,WeChat Pay,1,2023,18-25岁
+C174534,Female,57,Food & Beverage,5,Card,1,2023,50岁以上
+C272476,Female,59,Food & Beverage,4,Alipay,1,2023,50岁以上
+C169132,Female,33,Clothing,1,Alipay,1,2023,26-35岁
+C100703,Male,47,Cosmetics,5,Alipay,1,2023,36-50岁
+C156183,Male,27,Food & Beverage,1,Alipay,1,2023,26-35岁
+C304006,Male,53,Shoes,3,Alipay,1,2023,50岁以上
+C343699,Female,25,Clothing,5,Alipay,1,2023,18-25岁
+C178681,Male,65,Technology,2,Alipay,1,2023,50岁以上
+C662977,Female,36,Clothing,1,Alipay,1,2023,36-50岁
+C329670,Female,44,Clothing,2,WeChat Pay,1,2023,36-50岁
+C235311,Female,58,Toys,1,Card,1,2023,50岁以上
+C121648,Female,54,Shoes,3,Alipay,1,2023,50岁以上
+C226267,Male,48,Toys,1,Card,1,2023,36-50岁
+C963868,Female,67,Clothing,3,Card,1,2023,50岁以上
+C465485,Male,30,Cosmetics,1,Card,1,2023,26-35岁
+C173763,Female,64,Food & Beverage,3,Alipay,1,2023,50岁以上
+C539656,Female,22,Clothing,4,Alipay,1,2023,18-25岁
+C365687,Female,18,Food & Beverage,3,Alipay,1,2023,18-25岁
+C326966,Female,31,Shoes,2,WeChat Pay,1,2023,26-35岁
+C419125,Female,44,Clothing,4,Card,1,2023,36-50岁
+C250251,Male,21,Shoes,4,Card,1,2023,18-25岁
+C236986,Female,60,Shoes,2,Card,1,2023,50岁以上
+C216833,Female,34,Books,5,Card,1,2023,26-35岁
+C101320,Female,27,Shoes,5,Card,1,2023,26-35岁
+C132553,Female,66,Clothing,1,Alipay,1,2023,50岁以上
+C171988,Male,36,Shoes,1,Alipay,1,2023,36-50岁
+C220599,Male,51,Books,5,Alipay,1,2023,50岁以上
+C690781,Female,66,Clothing,4,Card,1,2023,50岁以上
+C482209,Female,28,Souvenir,3,Card,1,2023,26-35岁
+C220585,Male,23,Clothing,5,Alipay,1,2023,18-25岁
+C386605,Male,22,Clothing,2,Alipay,1,2023,18-25岁
+C199953,Female,48,Clothing,2,Card,1,2023,36-50岁
+C808465,Male,67,Clothing,4,WeChat Pay,1,2023,50岁以上
+C154975,Female,37,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C506275,Female,57,Shoes,5,Alipay,1,2023,50岁以上
+C119524,Female,36,Clothing,3,Alipay,1,2023,36-50岁
+C967299,Female,69,Food & Beverage,3,Alipay,1,2023,50岁以上
+C336020,Female,20,Cosmetics,1,Card,1,2023,18-25岁
+C103328,Female,67,Shoes,5,Card,1,2023,50岁以上
+C119101,Male,29,Cosmetics,1,Alipay,1,2023,26-35岁
+C408025,Female,40,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C835084,Female,20,Shoes,1,Card,1,2023,18-25岁
+C310683,Male,48,Books,2,Card,1,2023,36-50岁
+C842173,Female,26,Cosmetics,1,Alipay,1,2023,26-35岁
+C274284,Male,59,Cosmetics,3,Card,1,2023,50岁以上
+C274486,Male,66,Clothing,4,Card,1,2023,50岁以上
+C247231,Female,43,Clothing,3,Card,1,2023,36-50岁
+C155019,Male,56,Clothing,3,Card,1,2023,50岁以上
+C622624,Male,24,Souvenir,2,Alipay,1,2023,18-25岁
+C633254,Male,24,Food & Beverage,5,Card,1,2023,18-25岁
+C275342,Male,18,Souvenir,5,WeChat Pay,1,2023,18-25岁
+C321360,Male,55,Clothing,5,WeChat Pay,1,2023,50岁以上
+C145813,Female,64,Toys,2,Alipay,1,2023,50岁以上
+C484660,Female,28,Souvenir,1,Alipay,1,2023,26-35岁
+C267761,Female,27,Clothing,2,Alipay,1,2023,26-35岁
+C339573,Female,40,Clothing,3,Alipay,1,2023,36-50岁
+C271017,Male,22,Cosmetics,4,WeChat Pay,1,2023,18-25岁
+C218180,Female,28,Books,5,Alipay,1,2023,26-35岁
+C137192,Female,56,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C105149,Female,18,Clothing,4,Alipay,1,2023,18-25岁
+C422684,Male,54,Cosmetics,4,Alipay,1,2023,50岁以上
+C940442,Male,66,Clothing,5,Alipay,1,2023,50岁以上
+C285882,Male,31,Clothing,2,Card,1,2023,26-35岁
+C935195,Male,24,Books,5,Alipay,1,2023,18-25岁
+C202440,Male,31,Books,5,Card,1,2023,26-35岁
+C142372,Female,51,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C215237,Male,49,Toys,2,Alipay,1,2023,36-50岁
+C108591,Female,28,Clothing,1,Alipay,1,2023,26-35岁
+C136720,Male,50,Clothing,3,Card,1,2023,36-50岁
+C307281,Male,43,Shoes,2,Card,1,2023,36-50岁
+C168452,Male,46,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C131652,Female,66,Clothing,3,Card,1,2023,50岁以上
+C208974,Female,45,Shoes,2,Alipay,1,2023,36-50岁
+C236913,Male,63,Toys,5,Alipay,1,2023,50岁以上
+C227426,Male,60,Cosmetics,1,Alipay,1,2023,50岁以上
+C337291,Male,31,Food & Beverage,2,Alipay,1,2023,26-35岁
+C131176,Female,58,Cosmetics,5,Alipay,1,2023,50岁以上
+C181625,Female,50,Food & Beverage,2,Card,1,2023,36-50岁
+C859040,Female,50,Food & Beverage,5,Card,1,2023,36-50岁
+C846775,Female,60,Clothing,5,Card,1,2023,50岁以上
+C331835,Female,37,Toys,2,Alipay,1,2023,36-50岁
+C226802,Female,19,Clothing,2,Alipay,1,2023,18-25岁
+C169900,Female,56,Cosmetics,3,Card,1,2023,50岁以上
+C283321,Female,45,Books,4,Card,1,2023,36-50岁
+C298166,Female,37,Clothing,2,Card,1,2023,36-50岁
+C117074,Female,42,Souvenir,4,Alipay,1,2023,36-50岁
+C941170,Female,53,Clothing,1,Card,1,2023,50岁以上
+C206693,Male,50,Toys,5,Alipay,1,2023,36-50岁
+C304717,Female,23,Cosmetics,2,Alipay,1,2023,18-25岁
+C313998,Female,28,Shoes,2,Card,1,2023,26-35岁
+C120936,Male,21,Cosmetics,4,Card,1,2023,18-25岁
+C270807,Female,52,Clothing,5,Alipay,1,2023,50岁以上
+C280726,Female,31,Food & Beverage,1,Card,1,2023,26-35岁
+C439437,Male,49,Technology,1,Card,1,2023,36-50岁
+C700310,Female,43,Toys,4,Alipay,1,2023,36-50岁
+C214554,Male,63,Shoes,1,Alipay,1,2023,50岁以上
+C321638,Female,27,Food & Beverage,4,Alipay,1,2023,26-35岁
+C221389,Male,68,Shoes,1,WeChat Pay,1,2023,50岁以上
+C169940,Female,52,Clothing,4,Alipay,1,2023,50岁以上
+C284008,Male,23,Shoes,1,Alipay,1,2023,18-25岁
+C332897,Male,50,Toys,4,Card,1,2023,36-50岁
+C215303,Female,53,Books,1,WeChat Pay,1,2023,50岁以上
+C272119,Female,60,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C196194,Female,68,Clothing,4,WeChat Pay,1,2023,50岁以上
+C160063,Female,48,Clothing,2,Alipay,1,2023,36-50岁
+C100843,Female,61,Toys,3,Alipay,1,2023,50岁以上
+C236880,Male,33,Clothing,5,Card,1,2023,26-35岁
+C221427,Male,68,Cosmetics,1,WeChat Pay,1,2023,50岁以上
+C268141,Male,41,Clothing,4,Card,1,2023,36-50岁
+C800856,Female,48,Cosmetics,3,Card,1,2023,36-50岁
+C263884,Female,40,Clothing,5,WeChat Pay,1,2023,36-50岁
+C167436,Female,55,Cosmetics,1,Alipay,1,2023,50岁以上
+C472485,Female,50,Shoes,4,Card,1,2023,36-50岁
+C181629,Female,49,Cosmetics,4,Alipay,1,2023,36-50岁
+C184715,Female,65,Food & Beverage,4,Card,1,2023,50岁以上
+C278126,Male,23,Cosmetics,2,WeChat Pay,1,2023,18-25岁
+C239484,Female,44,Books,3,Card,1,2023,36-50岁
+C156290,Female,48,Cosmetics,1,Card,1,2023,36-50岁
+C395735,Male,65,Shoes,3,Alipay,1,2023,50岁以上
+C298842,Male,26,Shoes,2,Card,1,2023,26-35岁
+C103014,Female,18,Clothing,4,WeChat Pay,1,2023,18-25岁
+C458261,Female,29,Toys,2,Card,1,2023,26-35岁
+C808060,Female,64,Cosmetics,2,Card,1,2023,50岁以上
+C123935,Male,19,Clothing,3,WeChat Pay,1,2023,18-25岁
+C138401,Female,50,Cosmetics,1,Card,1,2023,36-50岁
+C204211,Male,21,Shoes,3,WeChat Pay,1,2023,18-25岁
+C139313,Female,37,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C239777,Male,38,Toys,4,WeChat Pay,1,2023,36-50岁
+C181707,Female,20,Food & Beverage,5,WeChat Pay,1,2023,18-25岁
+C210341,Female,63,Cosmetics,4,Alipay,1,2023,50岁以上
+C544326,Male,40,Technology,2,WeChat Pay,1,2023,36-50岁
+C787839,Female,22,Clothing,2,WeChat Pay,1,2023,18-25岁
+C212134,Female,47,Clothing,2,Card,1,2023,36-50岁
+C236309,Male,48,Food & Beverage,3,WeChat Pay,1,2023,36-50岁
+C122311,Male,38,Clothing,2,Card,1,2023,36-50岁
+C302252,Male,37,Toys,1,Card,1,2023,36-50岁
+C120179,Female,57,Clothing,5,WeChat Pay,1,2023,50岁以上
+C171202,Male,37,Cosmetics,4,WeChat Pay,1,2023,36-50岁
+C150924,Female,20,Clothing,4,WeChat Pay,1,2023,18-25岁
+C258603,Female,60,Clothing,5,WeChat Pay,1,2023,50岁以上
+C102669,Male,57,Shoes,3,Alipay,1,2023,50岁以上
+C228584,Male,37,Technology,3,Alipay,1,2023,36-50岁
+C126972,Female,34,Technology,5,Card,1,2023,26-35岁
+C232096,Female,31,Clothing,2,WeChat Pay,1,2023,26-35岁
+C296717,Female,43,Food & Beverage,4,Card,1,2023,36-50岁
+C958404,Female,46,Clothing,1,Card,1,2023,36-50岁
+C320237,Male,40,Clothing,1,WeChat Pay,1,2023,36-50岁
+C101961,Female,37,Toys,3,Card,1,2023,36-50岁
+C101484,Male,42,Clothing,3,Card,1,2023,36-50岁
+C408348,Male,66,Shoes,2,Card,1,2023,50岁以上
+C284351,Female,41,Books,2,Card,1,2023,36-50岁
+C185136,Female,50,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C142229,Female,61,Cosmetics,4,Alipay,1,2023,50岁以上
+C190449,Female,39,Cosmetics,5,Card,1,2023,36-50岁
+C322885,Male,54,Food & Beverage,1,Card,1,2023,50岁以上
+C206528,Female,66,Cosmetics,1,Card,1,2023,50岁以上
+C211418,Male,59,Cosmetics,5,Alipay,1,2023,50岁以上
+C142143,Male,56,Clothing,2,Alipay,1,2023,50岁以上
+C893797,Female,28,Books,2,Card,1,2023,26-35岁
+C298378,Male,38,Shoes,3,Alipay,1,2023,36-50岁
+C315902,Female,66,Clothing,1,Card,1,2023,50岁以上
+C169555,Male,40,Books,1,Card,1,2023,36-50岁
+C274080,Male,33,Souvenir,3,Card,1,2023,26-35岁
+C225471,Female,49,Food & Beverage,3,Alipay,1,2023,36-50岁
+C316699,Female,34,Books,1,Alipay,1,2023,26-35岁
+C995533,Female,69,Food & Beverage,2,Card,1,2023,50岁以上
+C242964,Female,62,Technology,5,Card,1,2023,50岁以上
+C192746,Female,43,Food & Beverage,4,Card,1,2023,36-50岁
+C287571,Female,68,Clothing,1,Alipay,1,2023,50岁以上
+C170681,Female,27,Clothing,4,Card,1,2023,26-35岁
+C185919,Female,69,Cosmetics,2,Alipay,1,2023,50岁以上
+C223736,Female,69,Cosmetics,2,Card,1,2023,50岁以上
+C103725,Female,28,Food & Beverage,4,Card,1,2023,26-35岁
+C100561,Male,66,Shoes,4,Card,1,2023,50岁以上
+C190574,Female,22,Toys,2,Alipay,1,2023,18-25岁
+C126820,Female,60,Clothing,3,Alipay,1,2023,50岁以上
+C683011,Male,58,Clothing,5,WeChat Pay,1,2023,50岁以上
+C149645,Male,58,Clothing,2,Card,1,2023,50岁以上
+C203822,Male,33,Clothing,3,Card,1,2023,26-35岁
+C199561,Female,23,Cosmetics,1,Card,1,2023,18-25岁
+C327817,Female,20,Cosmetics,5,Card,1,2023,18-25岁
+C330232,Female,39,Clothing,2,Alipay,1,2023,36-50岁
+C240774,Male,24,Souvenir,5,WeChat Pay,1,2023,18-25岁
+C244219,Male,52,Clothing,1,Alipay,1,2023,50岁以上
+C990074,Female,44,Food & Beverage,2,Card,1,2023,36-50岁
+C156715,Female,66,Food & Beverage,1,Alipay,1,2023,50岁以上
+C399643,Male,57,Cosmetics,5,Alipay,1,2023,50岁以上
+C509456,Male,19,Clothing,2,Alipay,1,2023,18-25岁
+C380005,Female,53,Toys,2,Alipay,1,2023,50岁以上
+C297917,Female,30,Cosmetics,5,Alipay,1,2023,26-35岁
+C338574,Male,61,Clothing,3,Card,1,2023,50岁以上
+C120024,Male,59,Shoes,4,Alipay,1,2023,50岁以上
+C281159,Male,22,Clothing,1,Card,1,2023,18-25岁
+C101413,Male,40,Clothing,3,WeChat Pay,1,2023,36-50岁
+C319380,Female,18,Clothing,2,Alipay,1,2023,18-25岁
+C960702,Male,63,Shoes,1,Card,1,2023,50岁以上
+C211855,Female,50,Clothing,3,Card,1,2023,36-50岁
+C324567,Female,46,Cosmetics,2,Alipay,1,2023,36-50岁
+C349301,Male,59,Clothing,2,Card,1,2023,50岁以上
+C154269,Female,58,Food & Beverage,2,Alipay,1,2023,50岁以上
+C367955,Female,61,Clothing,5,WeChat Pay,1,2023,50岁以上
+C295968,Female,47,Souvenir,1,Card,1,2023,36-50岁
+C377142,Female,34,Cosmetics,3,Alipay,1,2023,26-35岁
+C249886,Female,58,Toys,4,Card,1,2023,50岁以上
+C285655,Female,18,Clothing,5,Card,1,2023,18-25岁
+C319889,Female,25,Food & Beverage,2,WeChat Pay,1,2023,18-25岁
+C110113,Female,36,Books,2,WeChat Pay,1,2023,36-50岁
+C112869,Male,66,Cosmetics,3,Alipay,1,2023,50岁以上
+C929445,Male,36,Clothing,1,WeChat Pay,1,2023,36-50岁
+C329985,Female,63,Clothing,4,Card,1,2023,50岁以上
+C904238,Female,49,Cosmetics,3,Card,1,2023,36-50岁
+C157733,Female,41,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C220321,Female,26,Food & Beverage,5,Card,1,2023,26-35岁
+C230662,Male,55,Clothing,3,WeChat Pay,1,2023,50岁以上
+C570947,Female,32,Toys,1,Alipay,1,2023,26-35岁
+C616358,Male,59,Toys,5,Alipay,1,2023,50岁以上
+C257868,Male,30,Food & Beverage,3,WeChat Pay,1,2023,26-35岁
+C967165,Male,23,Food & Beverage,4,WeChat Pay,1,2023,18-25岁
+C322155,Female,59,Toys,3,WeChat Pay,1,2023,50岁以上
+C104119,Female,40,Cosmetics,5,Card,1,2023,36-50岁
+C300094,Female,29,Shoes,5,Card,1,2023,26-35岁
+C106762,Male,21,Shoes,4,WeChat Pay,1,2023,18-25岁
+C243916,Male,48,Food & Beverage,2,Card,1,2023,36-50岁
+C908687,Female,46,Clothing,2,Alipay,1,2023,36-50岁
+C245271,Female,39,Clothing,1,Alipay,1,2023,36-50岁
+C349877,Male,64,Cosmetics,5,Card,1,2023,50岁以上
+C611870,Female,37,Food & Beverage,5,Alipay,1,2023,36-50岁
+C334603,Male,39,Clothing,4,Alipay,1,2023,36-50岁
+C129279,Female,23,Clothing,3,Card,1,2023,18-25岁
+C899952,Female,69,Clothing,2,Alipay,1,2023,50岁以上
+C368902,Male,56,Technology,3,Card,1,2023,50岁以上
+C658756,Male,37,Souvenir,3,Card,1,2023,36-50岁
+C283317,Male,34,Shoes,4,Card,1,2023,26-35岁
+C254002,Female,41,Clothing,5,Card,1,2023,36-50岁
+C113105,Male,28,Food & Beverage,4,WeChat Pay,1,2023,26-35岁
+C177744,Female,26,Clothing,4,WeChat Pay,1,2023,26-35岁
+C114819,Male,56,Clothing,1,Alipay,1,2023,50岁以上
+C600559,Female,55,Books,1,WeChat Pay,1,2023,50岁以上
+C417874,Female,40,Souvenir,1,WeChat Pay,1,2023,36-50岁
+C328538,Female,43,Food & Beverage,4,WeChat Pay,1,2023,36-50岁
+C253922,Female,41,Food & Beverage,4,Alipay,1,2023,36-50岁
+C267140,Female,58,Food & Beverage,4,Alipay,1,2023,50岁以上
+C278754,Female,47,Cosmetics,2,Card,1,2023,36-50岁
+C295762,Female,33,Toys,4,Card,1,2023,26-35岁
+C580485,Male,49,Toys,5,WeChat Pay,1,2023,36-50岁
+C512023,Male,46,Food & Beverage,1,Card,1,2023,36-50岁
+C910259,Female,23,Clothing,2,Alipay,1,2023,18-25岁
+C226575,Female,26,Toys,4,Card,1,2023,26-35岁
+C565751,Female,59,Shoes,1,Card,1,2023,50岁以上
+C227175,Male,58,Shoes,2,Card,1,2023,50岁以上
+C265249,Female,22,Clothing,4,Card,1,2023,18-25岁
+C324631,Male,25,Cosmetics,3,Card,1,2023,18-25岁
+C158019,Male,66,Toys,5,Alipay,1,2023,50岁以上
+C963351,Male,43,Clothing,2,Alipay,1,2023,36-50岁
+C212625,Female,57,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C319874,Female,30,Clothing,2,Card,1,2023,26-35岁
+C842564,Female,19,Clothing,2,Alipay,1,2023,18-25岁
+C113435,Male,63,Clothing,1,WeChat Pay,1,2023,50岁以上
+C961954,Female,51,Technology,3,Card,1,2023,50岁以上
+C608367,Male,38,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C258488,Male,37,Food & Beverage,3,Alipay,1,2023,36-50岁
+C256368,Female,18,Food & Beverage,1,Card,1,2023,18-25岁
+C170309,Female,24,Cosmetics,3,Alipay,1,2023,18-25岁
+C215200,Male,62,Toys,5,WeChat Pay,1,2023,50岁以上
+C753285,Female,53,Cosmetics,5,Card,1,2023,50岁以上
+C304703,Male,56,Clothing,1,Alipay,1,2023,50岁以上
+C188944,Female,44,Food & Beverage,3,Card,1,2023,36-50岁
+C480702,Male,41,Food & Beverage,3,Alipay,1,2023,36-50岁
+C333418,Female,22,Shoes,1,Card,1,2023,18-25岁
+C308484,Male,41,Clothing,3,WeChat Pay,1,2023,36-50岁
+C598751,Male,38,Clothing,5,WeChat Pay,1,2023,36-50岁
+C180835,Female,44,Technology,5,WeChat Pay,1,2023,36-50岁
+C852739,Male,53,Toys,4,Card,1,2023,50岁以上
+C148238,Male,22,Cosmetics,1,Alipay,1,2023,18-25岁
+C328731,Male,33,Shoes,1,WeChat Pay,1,2023,26-35岁
+C224306,Female,28,Souvenir,1,Alipay,1,2023,26-35岁
+C262981,Male,26,Cosmetics,4,Card,1,2023,26-35岁
+C113014,Female,44,Books,5,Card,1,2023,36-50岁
+C157754,Male,18,Shoes,4,WeChat Pay,1,2023,18-25岁
+C323493,Male,49,Clothing,1,Card,1,2023,36-50岁
+C182891,Male,42,Souvenir,1,Alipay,1,2023,36-50岁
+C163297,Female,54,Clothing,2,Card,1,2023,50岁以上
+C227917,Male,36,Food & Beverage,5,Alipay,1,2023,36-50岁
+C174931,Male,25,Clothing,4,Card,1,2023,18-25岁
+C237290,Male,30,Clothing,3,Alipay,1,2023,26-35岁
+C921867,Female,27,Food & Beverage,1,Card,1,2023,26-35岁
+C442153,Female,38,Clothing,2,Card,1,2023,36-50岁
+C253525,Female,55,Books,1,Alipay,1,2023,50岁以上
+C296528,Female,54,Books,1,Card,1,2023,50岁以上
+C263906,Male,43,Food & Beverage,3,Alipay,1,2023,36-50岁
+C833257,Male,31,Clothing,3,Alipay,1,2023,26-35岁
+C126464,Male,24,Cosmetics,1,WeChat Pay,1,2023,18-25岁
+C145748,Female,51,Toys,3,Alipay,1,2023,50岁以上
+C137975,Male,52,Cosmetics,3,WeChat Pay,1,2023,50岁以上
+C380669,Female,68,Clothing,5,Alipay,1,2023,50岁以上
+C195409,Male,19,Clothing,1,Alipay,1,2023,18-25岁
+C230279,Female,19,Clothing,2,Alipay,1,2023,18-25岁
+C216768,Male,66,Shoes,4,Alipay,1,2023,50岁以上
+C368583,Male,21,Food & Beverage,3,WeChat Pay,1,2023,18-25岁
+C203111,Female,22,Cosmetics,3,Card,1,2023,18-25岁
+C285034,Male,34,Shoes,3,Card,1,2023,26-35岁
+C130620,Female,63,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C239049,Female,50,Cosmetics,4,Card,1,2023,36-50岁
+C453556,Female,47,Shoes,5,Card,1,2023,36-50岁
+C334211,Female,39,Cosmetics,4,Card,1,2023,36-50岁
+C532161,Female,56,Clothing,5,Card,1,2023,50岁以上
+C291019,Female,58,Clothing,3,Card,1,2023,50岁以上
+C325610,Male,59,Cosmetics,1,Card,1,2023,50岁以上
+C602785,Male,68,Shoes,2,Alipay,1,2023,50岁以上
+C419822,Female,21,Technology,3,Card,1,2023,18-25岁
+C275426,Female,22,Cosmetics,5,Card,1,2023,18-25岁
+C246286,Male,32,Cosmetics,2,Alipay,1,2023,26-35岁
+C250744,Female,45,Clothing,4,Alipay,1,2023,36-50岁
+C752748,Female,29,Clothing,3,Card,1,2023,26-35岁
+C294571,Male,47,Clothing,3,Card,1,2023,36-50岁
+C550308,Male,65,Books,1,Alipay,1,2023,50岁以上
+C191662,Female,45,Toys,2,Alipay,1,2023,36-50岁
+C219403,Female,32,Cosmetics,1,Alipay,1,2023,26-35岁
+C268370,Male,52,Shoes,5,Card,1,2023,50岁以上
+C465830,Female,28,Clothing,2,Card,1,2023,26-35岁
+C139874,Female,51,Shoes,1,Card,1,2023,50岁以上
+C279512,Female,49,Clothing,4,Alipay,1,2023,36-50岁
+C694033,Female,32,Cosmetics,1,Card,1,2023,26-35岁
+C937852,Male,55,Food & Beverage,4,Alipay,1,2023,50岁以上
+C288865,Male,38,Clothing,1,Alipay,1,2023,36-50岁
+C693649,Male,40,Shoes,4,Card,1,2023,36-50岁
+C292572,Female,25,Clothing,5,WeChat Pay,1,2023,18-25岁
+C828233,Female,38,Shoes,1,Alipay,1,2023,36-50岁
+C455177,Male,65,Cosmetics,4,Card,1,2023,50岁以上
+C946749,Female,67,Books,3,Alipay,1,2023,50岁以上
+C524985,Female,25,Food & Beverage,3,Card,1,2023,18-25岁
+C276667,Female,68,Clothing,5,Card,1,2023,50岁以上
+C836912,Female,54,Clothing,5,WeChat Pay,1,2023,50岁以上
+C144853,Female,34,Souvenir,5,Alipay,1,2023,26-35岁
+C319546,Female,20,Clothing,1,Alipay,1,2023,18-25岁
+C251012,Male,18,Souvenir,4,Card,1,2023,18-25岁
+C266352,Female,20,Souvenir,2,Card,1,2023,18-25岁
+C251234,Female,58,Clothing,2,Alipay,1,2023,50岁以上
+C154407,Female,27,Food & Beverage,1,Card,1,2023,26-35岁
+C306586,Female,52,Books,3,Card,1,2023,50岁以上
+C188333,Female,40,Cosmetics,4,Card,1,2023,36-50岁
+C216970,Male,56,Clothing,3,WeChat Pay,1,2023,50岁以上
+C321060,Female,37,Shoes,4,Card,1,2023,36-50岁
+C329250,Male,37,Food & Beverage,1,Card,1,2023,36-50岁
+C281193,Male,51,Clothing,3,WeChat Pay,1,2023,50岁以上
+C274117,Female,26,Shoes,3,Card,1,2023,26-35岁
+C265344,Male,46,Clothing,4,Alipay,1,2023,36-50岁
+C184502,Male,28,Clothing,1,Alipay,1,2023,26-35岁
+C354303,Female,35,Clothing,4,Alipay,1,2023,26-35岁
+C310279,Male,24,Clothing,2,WeChat Pay,1,2023,18-25岁
+C232498,Female,47,Cosmetics,5,Alipay,1,2023,36-50岁
+C284190,Male,69,Toys,3,Alipay,1,2023,50岁以上
+C250970,Female,69,Technology,5,Card,1,2023,50岁以上
+C330280,Male,56,Clothing,4,Card,1,2023,50岁以上
+C243910,Male,39,Food & Beverage,1,Card,1,2023,36-50岁
+C128706,Male,56,Books,3,Card,1,2023,50岁以上
+C175806,Female,33,Toys,3,Card,1,2023,26-35岁
+C736192,Male,38,Cosmetics,5,Alipay,1,2023,36-50岁
+C142540,Female,18,Toys,3,Card,1,2023,18-25岁
+C200402,Male,29,Clothing,2,WeChat Pay,1,2023,26-35岁
+C211486,Male,63,Shoes,5,Alipay,1,2023,50岁以上
+C121567,Male,41,Toys,3,Alipay,1,2023,36-50岁
+C174691,Male,54,Shoes,1,Alipay,1,2023,50岁以上
+C146069,Female,21,Clothing,3,Alipay,1,2023,18-25岁
+C758416,Male,30,Food & Beverage,1,Alipay,1,2023,26-35岁
+C315353,Female,25,Shoes,1,Alipay,1,2023,18-25岁
+C184069,Female,49,Clothing,3,Alipay,1,2023,36-50岁
+C164071,Female,32,Shoes,3,Card,1,2023,26-35岁
+C172804,Male,49,Food & Beverage,4,Card,1,2023,36-50岁
+C245464,Male,38,Food & Beverage,3,Alipay,1,2023,36-50岁
+C234957,Female,52,Food & Beverage,1,Card,1,2023,50岁以上
+C185506,Male,66,Technology,5,Card,1,2023,50岁以上
+C238878,Female,50,Books,3,Card,1,2023,36-50岁
+C161413,Female,60,Cosmetics,3,Alipay,1,2023,50岁以上
+C686967,Male,59,Clothing,4,Card,1,2023,50岁以上
+C323162,Male,64,Shoes,2,Card,1,2023,50岁以上
+C288506,Male,39,Shoes,4,WeChat Pay,1,2023,36-50岁
+C290358,Male,61,Clothing,1,WeChat Pay,1,2023,50岁以上
+C299717,Male,47,Toys,2,Alipay,1,2023,36-50岁
+C246343,Male,56,Clothing,1,Card,1,2023,50岁以上
+C851036,Female,21,Books,4,WeChat Pay,1,2023,18-25岁
+C128485,Female,62,Clothing,2,Card,1,2023,50岁以上
+C943427,Female,25,Souvenir,2,WeChat Pay,1,2023,18-25岁
+C190565,Male,32,Cosmetics,1,Alipay,1,2023,26-35岁
+C257872,Male,23,Toys,1,Card,1,2023,18-25岁
+C301207,Female,58,Toys,3,Card,1,2023,50岁以上
+C239256,Female,59,Shoes,1,Card,1,2023,50岁以上
+C116756,Male,42,Clothing,2,Card,1,2023,36-50岁
+C277284,Female,62,Food & Beverage,1,Alipay,1,2023,50岁以上
+C235934,Female,46,Cosmetics,1,Alipay,1,2023,36-50岁
+C256590,Male,63,Cosmetics,4,Alipay,1,2023,50岁以上
+C339153,Female,64,Clothing,3,Card,1,2023,50岁以上
+C213912,Female,52,Shoes,2,Alipay,1,2023,50岁以上
+C155580,Female,30,Technology,2,Card,1,2023,26-35岁
+C443777,Female,48,Clothing,2,Alipay,1,2023,36-50岁
+C136841,Female,45,Technology,1,Alipay,1,2023,36-50岁
+C780748,Male,58,Shoes,2,Card,1,2023,50岁以上
+C291566,Male,50,Food & Beverage,3,Alipay,1,2023,36-50岁
+C214370,Male,48,Shoes,3,Alipay,1,2023,36-50岁
+C293195,Female,39,Technology,3,Card,1,2023,36-50岁
+C219187,Female,45,Toys,4,Card,1,2023,36-50岁
+C113088,Female,19,Cosmetics,4,Alipay,1,2023,18-25岁
+C558133,Female,51,Cosmetics,5,Alipay,1,2023,50岁以上
+C248626,Male,21,Food & Beverage,2,Alipay,1,2023,18-25岁
+C225614,Female,35,Food & Beverage,4,WeChat Pay,1,2023,26-35岁
+C704853,Male,53,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C301077,Male,65,Cosmetics,3,Alipay,1,2023,50岁以上
+C929704,Male,52,Clothing,5,Alipay,1,2023,50岁以上
+C168236,Female,38,Clothing,2,Alipay,1,2023,36-50岁
+C472002,Male,28,Clothing,3,Card,1,2023,26-35岁
+C211090,Female,65,Shoes,5,Card,1,2023,50岁以上
+C214674,Male,63,Clothing,2,Card,1,2023,50岁以上
+C366596,Male,60,Technology,4,Alipay,1,2023,50岁以上
+C295746,Female,58,Clothing,2,Card,1,2023,50岁以上
+C300289,Female,56,Toys,1,Card,1,2023,50岁以上
+C162627,Male,30,Food & Beverage,1,WeChat Pay,1,2023,26-35岁
+C172893,Male,55,Technology,5,WeChat Pay,1,2023,50岁以上
+C278884,Female,21,Cosmetics,5,Card,1,2023,18-25岁
+C758401,Female,40,Cosmetics,1,Card,1,2023,36-50岁
+C227941,Female,62,Toys,4,Alipay,1,2023,50岁以上
+C159098,Male,39,Clothing,2,Alipay,1,2023,36-50岁
+C218264,Male,35,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C226462,Female,29,Toys,5,Alipay,1,2023,26-35岁
+C226632,Female,50,Clothing,1,Card,1,2023,36-50岁
+C395818,Male,18,Clothing,5,Card,1,2023,18-25岁
+C259648,Female,21,Clothing,3,Card,1,2023,18-25岁
+C155279,Male,50,Clothing,1,WeChat Pay,1,2023,36-50岁
+C128180,Male,67,Clothing,3,Card,1,2023,50岁以上
+C718251,Female,36,Clothing,3,Alipay,1,2023,36-50岁
+C117313,Male,23,Food & Beverage,5,Card,1,2023,18-25岁
+C271986,Female,47,Clothing,3,Card,1,2023,36-50岁
+C427107,Female,35,Clothing,3,WeChat Pay,1,2023,26-35岁
+C713690,Male,20,Books,5,Alipay,1,2023,18-25岁
+C714110,Male,18,Clothing,2,Card,1,2023,18-25岁
+C136061,Female,66,Toys,1,Card,1,2023,50岁以上
+C577990,Male,38,Books,1,Alipay,1,2023,36-50岁
+C156146,Female,63,Food & Beverage,3,Card,1,2023,50岁以上
+C186138,Female,54,Books,2,Card,1,2023,50岁以上
+C208166,Male,33,Food & Beverage,2,Card,1,2023,26-35岁
+C316601,Female,51,Books,2,Card,1,2023,50岁以上
+C182980,Male,39,Cosmetics,4,Card,1,2023,36-50岁
+C229004,Female,47,Food & Beverage,5,Card,1,2023,36-50岁
+C184363,Female,42,Food & Beverage,1,Card,1,2023,36-50岁
+C449175,Female,39,Shoes,3,Alipay,1,2023,36-50岁
+C310555,Male,59,Cosmetics,1,Card,1,2023,50岁以上
+C699686,Female,40,Food & Beverage,1,Alipay,1,2023,36-50岁
+C181048,Female,53,Clothing,3,WeChat Pay,1,2023,50岁以上
+C126148,Female,67,Food & Beverage,1,Alipay,1,2023,50岁以上
+C182989,Female,24,Souvenir,4,WeChat Pay,1,2023,18-25岁
+C230286,Female,57,Food & Beverage,5,Alipay,1,2023,50岁以上
+C360950,Male,39,Books,2,Card,1,2023,36-50岁
+C142982,Female,66,Souvenir,3,Alipay,1,2023,50岁以上
+C590010,Female,23,Clothing,4,Card,1,2023,18-25岁
+C320776,Female,32,Toys,5,WeChat Pay,1,2023,26-35岁
+C745351,Female,62,Cosmetics,5,Card,1,2023,50岁以上
+C235293,Female,34,Books,2,Card,1,2023,26-35岁
+C639410,Female,34,Shoes,2,Card,1,2023,26-35岁
+C174508,Female,43,Cosmetics,5,Alipay,1,2023,36-50岁
+C329546,Female,43,Clothing,5,Alipay,1,2023,36-50岁
+C306997,Female,58,Clothing,4,Card,1,2023,50岁以上
+C166322,Female,44,Food & Beverage,4,Alipay,1,2023,36-50岁
+C288828,Male,67,Books,2,Alipay,1,2023,50岁以上
+C927816,Male,28,Clothing,4,Card,1,2023,26-35岁
+C499977,Male,47,Cosmetics,5,WeChat Pay,1,2023,36-50岁
+C297043,Male,64,Shoes,2,Alipay,1,2023,50岁以上
+C205204,Female,52,Cosmetics,1,Alipay,1,2023,50岁以上
+C104687,Male,34,Cosmetics,2,Alipay,1,2023,26-35岁
+C220404,Male,55,Clothing,2,Card,1,2023,50岁以上
+C833050,Male,25,Clothing,1,Alipay,1,2023,18-25岁
+C753412,Male,57,Toys,4,Card,1,2023,50岁以上
+C161187,Male,56,Clothing,2,Card,1,2023,50岁以上
+C580379,Female,55,Food & Beverage,2,Alipay,1,2023,50岁以上
+C260517,Female,19,Toys,1,WeChat Pay,1,2023,18-25岁
+C170466,Male,46,Food & Beverage,4,Alipay,1,2023,36-50岁
+C985676,Male,58,Cosmetics,3,Card,1,2023,50岁以上
+C277666,Male,66,Clothing,1,Card,1,2023,50岁以上
+C121395,Female,55,Clothing,4,Alipay,1,2023,50岁以上
+C879947,Female,57,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C119283,Male,18,Shoes,5,Alipay,1,2023,18-25岁
+C193020,Female,52,Clothing,4,Card,1,2023,50岁以上
+C134978,Male,56,Clothing,3,Alipay,1,2023,50岁以上
+C723463,Male,50,Clothing,3,Card,1,2023,36-50岁
+C235088,Female,39,Cosmetics,3,Alipay,1,2023,36-50岁
+C131608,Female,41,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C117661,Female,18,Clothing,4,Card,1,2023,18-25岁
+C259239,Male,20,Clothing,3,Alipay,1,2023,18-25岁
+C197173,Female,57,Toys,1,Card,1,2023,50岁以上
+C157760,Male,29,Toys,4,Alipay,1,2023,26-35岁
+C292394,Female,36,Souvenir,3,Alipay,1,2023,36-50岁
+C184821,Female,32,Food & Beverage,3,Alipay,1,2023,26-35岁
+C267372,Male,29,Shoes,2,Alipay,1,2023,26-35岁
+C174554,Male,64,Shoes,3,Card,1,2023,50岁以上
+C847417,Male,29,Food & Beverage,5,Card,1,2023,26-35岁
+C889586,Female,20,Food & Beverage,4,Alipay,1,2023,18-25岁
+C336515,Male,36,Shoes,4,Alipay,1,2023,36-50岁
+C134335,Female,33,Food & Beverage,3,Alipay,1,2023,26-35岁
+C342151,Female,58,Shoes,1,Alipay,1,2023,50岁以上
+C246123,Female,45,Technology,2,Alipay,1,2023,36-50岁
+C326179,Male,57,Toys,4,Alipay,1,2023,50岁以上
+C769460,Male,24,Clothing,1,Card,1,2023,18-25岁
+C136073,Male,36,Books,3,Alipay,1,2023,36-50岁
+C756217,Female,51,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C200990,Female,39,Clothing,5,Card,1,2023,36-50岁
+C203994,Female,23,Books,2,Card,1,2023,18-25岁
+C652345,Male,48,Cosmetics,3,Alipay,1,2023,36-50岁
+C154557,Female,18,Shoes,2,Alipay,1,2023,18-25岁
+C115960,Female,38,Cosmetics,4,Alipay,1,2023,36-50岁
+C460248,Female,67,Food & Beverage,5,Card,1,2023,50岁以上
+C269580,Male,51,Food & Beverage,3,WeChat Pay,1,2023,50岁以上
+C232052,Female,32,Clothing,4,WeChat Pay,1,2023,26-35岁
+C144426,Male,34,Clothing,5,Card,1,2023,26-35岁
+C232296,Female,42,Food & Beverage,3,Alipay,1,2023,36-50岁
+C292052,Female,22,Clothing,5,WeChat Pay,1,2023,18-25岁
+C140670,Female,21,Books,1,WeChat Pay,1,2023,18-25岁
+C147312,Female,39,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C207804,Male,64,Toys,1,Card,1,2023,50岁以上
+C550061,Female,67,Clothing,2,Card,1,2023,50岁以上
+C252414,Female,60,Clothing,3,Alipay,1,2023,50岁以上
+C314042,Female,27,Technology,5,Alipay,1,2023,26-35岁
+C221738,Female,62,Clothing,4,Card,1,2023,50岁以上
+C295841,Female,24,Clothing,3,WeChat Pay,1,2023,18-25岁
+C298965,Female,52,Technology,3,Alipay,1,2023,50岁以上
+C190388,Female,53,Shoes,3,Card,1,2023,50岁以上
+C103227,Male,53,Cosmetics,5,Alipay,1,2023,50岁以上
+C894022,Female,24,Cosmetics,1,Card,1,2023,18-25岁
+C398365,Female,62,Clothing,1,Alipay,1,2023,50岁以上
+C151203,Female,66,Food & Beverage,1,Card,1,2023,50岁以上
+C697719,Male,60,Technology,3,Card,1,2023,50岁以上
+C171763,Female,56,Food & Beverage,2,Alipay,1,2023,50岁以上
+C955788,Female,35,Clothing,3,Alipay,1,2023,26-35岁
+C402056,Female,48,Technology,4,Alipay,1,2023,36-50岁
+C945123,Female,48,Clothing,1,Alipay,1,2023,36-50岁
+C134492,Female,21,Food & Beverage,5,Card,1,2023,18-25岁
+C112298,Female,34,Clothing,5,WeChat Pay,1,2023,26-35岁
+C320476,Female,44,Clothing,1,Alipay,1,2023,36-50岁
+C183382,Male,62,Clothing,3,Card,1,2023,50岁以上
+C621921,Female,34,Toys,5,Card,1,2023,26-35岁
+C293304,Female,63,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C126964,Female,27,Clothing,1,Card,1,2023,26-35岁
+C464542,Female,52,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C112831,Female,56,Shoes,5,Alipay,1,2023,50岁以上
+C329313,Male,66,Cosmetics,4,Alipay,1,2023,50岁以上
+C141683,Female,19,Clothing,2,Alipay,1,2023,18-25岁
+C174960,Male,37,Food & Beverage,4,Card,1,2023,36-50岁
+C283976,Female,38,Clothing,4,Card,1,2023,36-50岁
+C223234,Female,51,Toys,3,Card,1,2023,50岁以上
+C109276,Male,31,Food & Beverage,4,Alipay,1,2023,26-35岁
+C293187,Male,26,Clothing,4,Card,1,2023,26-35岁
+C293939,Male,30,Toys,4,Alipay,1,2023,26-35岁
+C860907,Female,22,Food & Beverage,3,Alipay,1,2023,18-25岁
+C221277,Male,25,Toys,5,Card,1,2023,18-25岁
+C127246,Male,23,Clothing,5,Card,1,2023,18-25岁
+C726532,Female,63,Souvenir,1,WeChat Pay,1,2023,50岁以上
+C230797,Female,65,Toys,5,Alipay,1,2023,50岁以上
+C884447,Male,42,Clothing,3,Alipay,1,2023,36-50岁
+C577121,Female,40,Food & Beverage,2,Alipay,1,2023,36-50岁
+C386229,Female,30,Cosmetics,2,Alipay,1,2023,26-35岁
+C283970,Female,37,Technology,2,Card,1,2023,36-50岁
+C377503,Male,31,Clothing,5,Alipay,1,2023,26-35岁
+C108643,Male,69,Cosmetics,1,Card,1,2023,50岁以上
+C535846,Female,57,Food & Beverage,4,Card,1,2023,50岁以上
+C119042,Female,50,Shoes,3,Card,1,2023,36-50岁
+C776622,Male,34,Books,2,Card,1,2023,26-35岁
+C136780,Female,28,Clothing,4,Alipay,1,2023,26-35岁
+C856732,Female,25,Shoes,2,Card,1,2023,18-25岁
+C246741,Male,24,Books,3,Card,1,2023,18-25岁
+C216776,Female,59,Clothing,5,Alipay,1,2023,50岁以上
+C252139,Female,25,Food & Beverage,1,WeChat Pay,1,2023,18-25岁
+C640400,Female,19,Clothing,1,Card,1,2023,18-25岁
+C196445,Female,25,Cosmetics,2,WeChat Pay,1,2023,18-25岁
+C328633,Male,53,Cosmetics,1,Card,1,2023,50岁以上
+C999574,Female,43,Clothing,4,Card,1,2023,36-50岁
+C295272,Female,19,Shoes,3,Alipay,1,2023,18-25岁
+C275065,Female,43,Cosmetics,2,Alipay,1,2023,36-50岁
+C381654,Male,52,Clothing,4,Card,1,2023,50岁以上
+C172277,Female,44,Clothing,5,WeChat Pay,1,2023,36-50岁
+C165661,Male,37,Clothing,3,Card,1,2023,36-50岁
+C274646,Male,64,Cosmetics,5,Card,1,2023,50岁以上
+C180199,Female,60,Food & Beverage,3,Card,1,2023,50岁以上
+C179222,Female,59,Souvenir,4,Card,1,2023,50岁以上
+C118721,Male,44,Clothing,1,Card,1,2023,36-50岁
+C191558,Female,45,Food & Beverage,3,Alipay,1,2023,36-50岁
+C756859,Female,30,Clothing,2,Card,1,2023,26-35岁
+C607442,Male,18,Toys,5,Card,1,2023,18-25岁
+C869272,Male,58,Clothing,3,Card,1,2023,50岁以上
+C142545,Male,60,Food & Beverage,1,Card,1,2023,50岁以上
+C105300,Female,67,Cosmetics,4,Alipay,1,2023,50岁以上
+C454000,Male,67,Clothing,1,Alipay,1,2023,50岁以上
+C273821,Female,23,Cosmetics,1,WeChat Pay,1,2023,18-25岁
+C942313,Female,57,Cosmetics,1,Card,1,2023,50岁以上
+C185960,Male,23,Cosmetics,5,Alipay,1,2023,18-25岁
+C338290,Male,59,Toys,5,Alipay,1,2023,50岁以上
+C284069,Male,51,Shoes,3,WeChat Pay,1,2023,50岁以上
+C319705,Male,47,Cosmetics,2,Card,1,2023,36-50岁
+C101529,Male,49,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C313233,Female,18,Cosmetics,1,Card,1,2023,18-25岁
+C312757,Male,21,Clothing,5,Card,1,2023,18-25岁
+C319567,Male,18,Cosmetics,5,WeChat Pay,1,2023,18-25岁
+C326569,Female,27,Food & Beverage,1,Alipay,1,2023,26-35岁
+C176920,Male,28,Food & Beverage,2,Card,1,2023,26-35岁
+C307737,Male,69,Clothing,4,Card,1,2023,50岁以上
+C101584,Female,36,Clothing,4,Card,1,2023,36-50岁
+C947207,Male,20,Clothing,4,Alipay,1,2023,18-25岁
+C662613,Female,50,Clothing,1,Card,1,2023,36-50岁
+C100189,Female,33,Toys,3,Card,1,2023,26-35岁
+C160600,Male,44,Food & Beverage,5,Alipay,1,2023,36-50岁
+C997472,Male,62,Clothing,5,WeChat Pay,1,2023,50岁以上
+C334262,Female,63,Shoes,4,WeChat Pay,1,2023,50岁以上
+C258421,Male,68,Cosmetics,3,Alipay,1,2023,50岁以上
+C920016,Female,21,Technology,5,WeChat Pay,1,2023,18-25岁
+C264035,Male,26,Cosmetics,4,Card,1,2023,26-35岁
+C325976,Female,28,Cosmetics,1,WeChat Pay,1,2023,26-35岁
+C337446,Male,45,Technology,3,Card,1,2023,36-50岁
+C224638,Female,25,Toys,2,Card,1,2023,18-25岁
+C477260,Female,48,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C790224,Female,35,Cosmetics,5,Alipay,1,2023,26-35岁
+C925355,Female,41,Cosmetics,2,Card,1,2023,36-50岁
+C209239,Female,29,Toys,5,Card,1,2023,26-35岁
+C478783,Male,61,Clothing,3,Alipay,1,2023,50岁以上
+C180459,Female,26,Cosmetics,3,Card,1,2023,26-35岁
+C224147,Female,54,Cosmetics,4,Card,1,2023,50岁以上
+C194569,Female,31,Toys,5,Card,1,2023,26-35岁
+C299002,Female,51,Clothing,3,Alipay,1,2023,50岁以上
+C161312,Female,26,Cosmetics,1,Alipay,1,2023,26-35岁
+C527662,Male,69,Clothing,2,Alipay,1,2023,50岁以上
+C112229,Female,48,Shoes,2,Alipay,1,2023,36-50岁
+C115704,Female,55,Clothing,4,Alipay,1,2023,50岁以上
+C727649,Female,56,Toys,3,Card,1,2023,50岁以上
+C124209,Male,34,Cosmetics,1,Alipay,1,2023,26-35岁
+C204362,Female,51,Food & Beverage,2,WeChat Pay,1,2023,50岁以上
+C443379,Male,19,Cosmetics,3,Card,1,2023,18-25岁
+C932409,Male,44,Shoes,1,Card,1,2023,36-50岁
+C306944,Female,23,Toys,3,Alipay,1,2023,18-25岁
+C158072,Female,34,Food & Beverage,5,Alipay,1,2023,26-35岁
+C338398,Male,29,Clothing,4,Alipay,1,2023,26-35岁
+C167423,Female,61,Clothing,1,WeChat Pay,1,2023,50岁以上
+C324305,Female,52,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C334050,Male,62,Cosmetics,3,Card,1,2023,50岁以上
+C886459,Male,21,Toys,2,WeChat Pay,1,2023,18-25岁
+C271409,Female,20,Food & Beverage,5,Card,1,2023,18-25岁
+C119455,Male,37,Clothing,3,Alipay,1,2023,36-50岁
+C203841,Female,19,Cosmetics,2,Card,1,2023,18-25岁
+C222427,Female,61,Clothing,2,Alipay,1,2023,50岁以上
+C280900,Female,47,Cosmetics,5,Card,1,2023,36-50岁
+C336122,Female,33,Clothing,4,Card,1,2023,26-35岁
+C313854,Male,38,Souvenir,4,Card,1,2023,36-50岁
+C179815,Female,64,Souvenir,3,WeChat Pay,1,2023,50岁以上
+C239006,Male,50,Clothing,2,Alipay,1,2023,36-50岁
+C245652,Female,51,Clothing,3,Card,1,2023,50岁以上
+C391421,Female,50,Cosmetics,1,Alipay,1,2023,36-50岁
+C338026,Female,53,Clothing,5,Card,1,2023,50岁以上
+C167068,Female,31,Clothing,1,Alipay,1,2023,26-35岁
+C918798,Female,44,Clothing,1,Alipay,1,2023,36-50岁
+C124031,Female,22,Food & Beverage,3,Card,1,2023,18-25岁
+C285068,Male,40,Clothing,3,WeChat Pay,1,2023,36-50岁
+C156379,Female,26,Technology,4,Card,1,2023,26-35岁
+C276370,Male,39,Clothing,1,WeChat Pay,1,2023,36-50岁
+C304900,Male,37,Souvenir,2,Card,1,2023,36-50岁
+C612298,Male,28,Clothing,1,Alipay,1,2023,26-35岁
+C223777,Female,69,Food & Beverage,2,Card,1,2023,50岁以上
+C319319,Male,45,Souvenir,2,Card,1,2023,36-50岁
+C190371,Female,21,Clothing,4,Alipay,1,2023,18-25岁
+C311810,Female,37,Cosmetics,1,Card,1,2023,36-50岁
+C991418,Female,56,Clothing,2,Card,1,2023,50岁以上
+C608614,Female,47,Toys,2,Card,1,2023,36-50岁
+C908335,Female,37,Souvenir,5,Alipay,1,2023,36-50岁
+C137863,Female,47,Shoes,1,Card,1,2023,36-50岁
+C215211,Female,50,Toys,5,Card,1,2023,36-50岁
+C173801,Male,57,Cosmetics,3,Card,1,2023,50岁以上
+C266321,Female,53,Clothing,3,Card,1,2023,50岁以上
+C253321,Female,69,Cosmetics,4,Alipay,1,2023,50岁以上
+C124313,Female,44,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C261310,Male,60,Books,5,Card,1,2023,50岁以上
+C193101,Female,36,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C911381,Female,52,Books,1,Card,1,2023,50岁以上
+C334622,Female,68,Cosmetics,3,Alipay,1,2023,50岁以上
+C203413,Female,63,Clothing,4,Alipay,1,2023,50岁以上
+C309437,Female,45,Cosmetics,3,Alipay,1,2023,36-50岁
+C212349,Female,26,Clothing,4,WeChat Pay,1,2023,26-35岁
+C238123,Male,62,Food & Beverage,5,Alipay,1,2023,50岁以上
+C167481,Female,45,Clothing,3,Alipay,1,2023,36-50岁
+C589579,Male,35,Technology,3,Card,1,2023,26-35岁
+C143391,Female,30,Clothing,2,Card,1,2023,26-35岁
+C316284,Female,63,Shoes,2,Alipay,1,2023,50岁以上
+C406112,Female,63,Clothing,5,Alipay,1,2023,50岁以上
+C229551,Female,27,Cosmetics,4,WeChat Pay,1,2023,26-35岁
+C259089,Female,24,Technology,2,Card,1,2023,18-25岁
+C159818,Female,19,Food & Beverage,1,WeChat Pay,1,2023,18-25岁
+C135697,Female,32,Cosmetics,1,Card,1,2023,26-35岁
+C506875,Female,26,Toys,4,Alipay,1,2023,26-35岁
+C229435,Female,25,Cosmetics,2,Alipay,1,2023,18-25岁
+C210030,Female,19,Clothing,2,Card,1,2023,18-25岁
+C314061,Female,67,Clothing,4,Card,1,2023,50岁以上
+C204687,Female,23,Cosmetics,4,Alipay,1,2023,18-25岁
+C137393,Female,40,Books,5,WeChat Pay,1,2023,36-50岁
+C114587,Female,23,Food & Beverage,3,Card,1,2023,18-25岁
+C170491,Female,37,Clothing,4,Card,1,2023,36-50岁
+C101318,Male,36,Toys,5,Alipay,1,2023,36-50岁
+C191374,Female,68,Cosmetics,5,Alipay,1,2023,50岁以上
+C570371,Male,43,Clothing,4,Card,1,2023,36-50岁
+C144631,Male,68,Toys,2,Card,1,2023,50岁以上
+C290404,Female,33,Cosmetics,3,Card,1,2023,26-35岁
+C781606,Female,58,Toys,1,Alipay,1,2023,50岁以上
+C117066,Male,55,Clothing,1,Alipay,1,2023,50岁以上
+C504296,Female,69,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C146327,Male,25,Clothing,3,Card,1,2023,18-25岁
+C107718,Male,67,Technology,2,Card,1,2023,50岁以上
+C262551,Female,49,Clothing,4,Card,1,2023,36-50岁
+C172428,Male,24,Food & Beverage,5,Alipay,1,2023,18-25岁
+C214787,Female,41,Clothing,5,Alipay,1,2023,36-50岁
+C119626,Female,40,Clothing,1,WeChat Pay,1,2023,36-50岁
+C131388,Male,59,Books,4,Card,1,2023,50岁以上
+C162014,Male,20,Shoes,2,Card,1,2023,18-25岁
+C808785,Female,20,Clothing,4,Card,1,2023,18-25岁
+C164941,Male,60,Clothing,5,WeChat Pay,1,2023,50岁以上
+C293395,Male,57,Clothing,4,Alipay,1,2023,50岁以上
+C230815,Male,43,Shoes,5,WeChat Pay,1,2023,36-50岁
+C634593,Male,30,Food & Beverage,2,Alipay,1,2023,26-35岁
+C185566,Female,65,Food & Beverage,4,Card,1,2023,50岁以上
+C679357,Female,46,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C769962,Male,20,Clothing,2,Card,1,2023,18-25岁
+C286313,Male,22,Shoes,4,Alipay,1,2023,18-25岁
+C293917,Female,25,Clothing,1,Card,1,2023,18-25岁
+C271561,Male,63,Cosmetics,1,Card,1,2023,50岁以上
+C561313,Female,36,Shoes,3,Card,1,2023,36-50岁
+C239013,Male,44,Food & Beverage,3,Card,1,2023,36-50岁
+C227720,Female,64,Clothing,2,Alipay,1,2023,50岁以上
+C236101,Female,44,Food & Beverage,1,Alipay,1,2023,36-50岁
+C200966,Female,40,Cosmetics,5,Card,1,2023,36-50岁
+C187772,Male,22,Shoes,2,Card,1,2023,18-25岁
+C908619,Male,41,Cosmetics,5,Card,1,2023,36-50岁
+C198549,Female,28,Food & Beverage,5,Alipay,1,2023,26-35岁
+C331912,Male,64,Food & Beverage,1,Card,1,2023,50岁以上
+C998781,Female,58,Technology,5,Alipay,1,2023,50岁以上
+C920810,Female,57,Cosmetics,5,WeChat Pay,1,2023,50岁以上
+C156604,Female,30,Cosmetics,5,Card,1,2023,26-35岁
+C328283,Female,31,Clothing,4,Card,1,2023,26-35岁
+C154528,Female,27,Clothing,5,WeChat Pay,1,2023,26-35岁
+C142885,Female,18,Souvenir,5,Alipay,1,2023,18-25岁
+C235142,Male,39,Toys,3,Card,1,2023,36-50岁
+C980201,Male,51,Clothing,4,Card,1,2023,50岁以上
+C111113,Female,54,Technology,4,WeChat Pay,1,2023,50岁以上
+C137331,Female,39,Clothing,1,Card,1,2023,36-50岁
+C123758,Female,22,Clothing,3,Card,1,2023,18-25岁
+C240076,Female,56,Clothing,2,Card,1,2023,50岁以上
+C243336,Female,62,Cosmetics,2,WeChat Pay,1,2023,50岁以上
+C578801,Male,27,Technology,2,Card,1,2023,26-35岁
+C285182,Male,53,Souvenir,5,Card,1,2023,50岁以上
+C171445,Female,26,Souvenir,3,Alipay,1,2023,26-35岁
+C272410,Female,64,Clothing,5,Alipay,1,2023,50岁以上
+C622077,Male,32,Souvenir,2,Alipay,1,2023,26-35岁
+C263823,Male,62,Food & Beverage,4,Alipay,1,2023,50岁以上
+C583741,Female,48,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C166243,Female,21,Shoes,5,WeChat Pay,1,2023,18-25岁
+C866617,Female,67,Shoes,5,Card,1,2023,50岁以上
+C202260,Female,33,Toys,3,Card,1,2023,26-35岁
+C261765,Male,64,Books,1,Alipay,1,2023,50岁以上
+C238533,Female,18,Books,5,WeChat Pay,1,2023,18-25岁
+C165751,Female,38,Clothing,3,Card,1,2023,36-50岁
+C736901,Female,58,Clothing,4,WeChat Pay,1,2023,50岁以上
+C301337,Male,37,Clothing,3,Alipay,1,2023,36-50岁
+C304999,Female,67,Clothing,2,Alipay,1,2023,50岁以上
+C285937,Male,69,Clothing,5,WeChat Pay,1,2023,50岁以上
+C257160,Male,52,Food & Beverage,5,WeChat Pay,1,2023,50岁以上
+C256373,Male,54,Toys,3,Alipay,1,2023,50岁以上
+C228188,Male,34,Toys,3,WeChat Pay,1,2023,26-35岁
+C191120,Female,69,Clothing,3,Card,1,2023,50岁以上
+C288205,Male,65,Technology,3,Card,1,2023,50岁以上
+C128039,Female,33,Food & Beverage,5,Card,1,2023,26-35岁
+C118779,Female,60,Shoes,2,WeChat Pay,1,2023,50岁以上
+C130741,Female,62,Food & Beverage,5,Alipay,1,2023,50岁以上
+C289550,Female,29,Souvenir,3,WeChat Pay,1,2023,26-35岁
+C709869,Male,22,Technology,2,Card,1,2023,18-25岁
+C183474,Male,69,Souvenir,3,Card,1,2023,50岁以上
+C148166,Female,55,Clothing,4,Card,1,2023,50岁以上
+C287467,Female,40,Shoes,5,Alipay,1,2023,36-50岁
+C250501,Male,53,Food & Beverage,3,Alipay,1,2023,50岁以上
+C306425,Male,53,Food & Beverage,3,Alipay,1,2023,50岁以上
+C211209,Male,27,Clothing,2,Alipay,1,2023,26-35岁
+C329588,Female,30,Cosmetics,2,Card,1,2023,26-35岁
+C191473,Female,50,Clothing,2,Card,1,2023,36-50岁
+C133276,Female,54,Clothing,5,Card,1,2023,50岁以上
+C356763,Female,52,Clothing,4,WeChat Pay,1,2023,50岁以上
+C460493,Female,53,Clothing,2,Card,1,2023,50岁以上
+C288579,Male,41,Food & Beverage,2,Card,1,2023,36-50岁
+C173275,Male,65,Cosmetics,5,Alipay,1,2023,50岁以上
+C255628,Male,51,Clothing,5,Alipay,1,2023,50岁以上
+C266065,Male,43,Shoes,5,Card,1,2023,36-50岁
+C637750,Female,60,Clothing,5,Alipay,1,2023,50岁以上
+C167573,Female,52,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C324872,Female,39,Food & Beverage,4,Alipay,1,2023,36-50岁
+C264600,Female,68,Clothing,5,Card,1,2023,50岁以上
+C253802,Male,24,Clothing,3,Card,1,2023,18-25岁
+C209268,Male,20,Clothing,1,Alipay,1,2023,18-25岁
+C537527,Female,51,Food & Beverage,2,WeChat Pay,1,2023,50岁以上
+C279393,Female,28,Clothing,5,Alipay,1,2023,26-35岁
+C254429,Male,30,Clothing,2,Card,1,2023,26-35岁
+C300858,Male,63,Clothing,2,Card,1,2023,50岁以上
+C432254,Male,47,Food & Beverage,2,Alipay,1,2023,36-50岁
+C241067,Female,46,Toys,3,WeChat Pay,1,2023,36-50岁
+C863977,Female,31,Clothing,3,Card,1,2023,26-35岁
+C105101,Female,43,Clothing,5,Alipay,1,2023,36-50岁
+C170560,Male,29,Cosmetics,5,Alipay,1,2023,26-35岁
+C241532,Male,35,Cosmetics,2,Alipay,1,2023,26-35岁
+C129937,Female,55,Shoes,1,Alipay,1,2023,50岁以上
+C919338,Female,28,Food & Beverage,2,Alipay,1,2023,26-35岁
+C181654,Female,44,Clothing,3,WeChat Pay,1,2023,36-50岁
+C176513,Female,22,Clothing,3,Alipay,1,2023,18-25岁
+C853812,Female,51,Clothing,4,WeChat Pay,1,2023,50岁以上
+C179668,Male,60,Clothing,2,Card,1,2023,50岁以上
+C126160,Male,54,Shoes,3,Card,1,2023,50岁以上
+C162084,Female,49,Toys,3,Card,1,2023,36-50岁
+C243832,Female,23,Cosmetics,1,Alipay,1,2023,18-25岁
+C366078,Female,32,Souvenir,5,Card,1,2023,26-35岁
+C805407,Male,34,Food & Beverage,2,Card,1,2023,26-35岁
+C120225,Female,47,Toys,4,WeChat Pay,1,2023,36-50岁
+C548893,Female,41,Clothing,4,Card,1,2023,36-50岁
+C143957,Female,49,Books,5,WeChat Pay,1,2023,36-50岁
+C201393,Male,59,Cosmetics,5,Card,1,2023,50岁以上
+C273680,Female,34,Shoes,5,Card,1,2023,26-35岁
+C243347,Male,48,Souvenir,2,Alipay,1,2023,36-50岁
+C750614,Female,32,Cosmetics,2,Card,1,2023,26-35岁
+C758541,Male,66,Souvenir,2,Card,1,2023,50岁以上
+C961631,Female,45,Clothing,2,WeChat Pay,1,2023,36-50岁
+C254811,Female,20,Cosmetics,2,Card,1,2023,18-25岁
+C163476,Male,47,Food & Beverage,3,Alipay,1,2023,36-50岁
+C199488,Female,28,Shoes,1,Card,1,2023,26-35岁
+C868802,Male,47,Clothing,1,Card,1,2023,36-50岁
+C168779,Male,27,Clothing,1,Alipay,1,2023,26-35岁
+C584490,Male,25,Clothing,2,Alipay,1,2023,18-25岁
+C148706,Female,37,Clothing,4,Alipay,1,2023,36-50岁
+C196633,Female,28,Food & Beverage,2,Card,1,2023,26-35岁
+C315587,Male,57,Cosmetics,3,Card,1,2023,50岁以上
+C110867,Male,66,Clothing,4,Alipay,1,2023,50岁以上
+C129577,Female,19,Food & Beverage,2,Card,1,2023,18-25岁
+C132833,Male,37,Toys,2,Card,1,2023,36-50岁
+C211964,Male,41,Clothing,5,Card,1,2023,36-50岁
+C186827,Male,40,Food & Beverage,1,WeChat Pay,1,2023,36-50岁
+C321413,Female,19,Clothing,2,Card,1,2023,18-25岁
+C206416,Female,51,Technology,2,Card,1,2023,50岁以上
+C261935,Female,45,Souvenir,2,Card,1,2023,36-50岁
+C201056,Female,24,Cosmetics,3,Alipay,1,2023,18-25岁
+C272264,Male,49,Clothing,5,WeChat Pay,1,2023,36-50岁
+C578175,Female,53,Shoes,3,Card,1,2023,50岁以上
+C563348,Male,34,Clothing,4,Card,1,2023,26-35岁
+C883945,Female,64,Clothing,5,Alipay,1,2023,50岁以上
+C340264,Male,22,Clothing,2,Card,1,2023,18-25岁
+C270293,Male,66,Food & Beverage,4,Alipay,1,2023,50岁以上
+C237606,Female,27,Clothing,2,Card,1,2023,26-35岁
+C118167,Female,50,Cosmetics,2,Alipay,1,2023,36-50岁
+C203973,Female,46,Souvenir,5,WeChat Pay,1,2023,36-50岁
+C132298,Male,62,Food & Beverage,1,Card,1,2023,50岁以上
+C308067,Male,23,Toys,3,Card,1,2023,18-25岁
+C241577,Female,24,Shoes,1,Alipay,1,2023,18-25岁
+C281868,Male,58,Clothing,1,Card,1,2023,50岁以上
+C149155,Male,29,Clothing,4,Card,1,2023,26-35岁
+C176132,Female,29,Cosmetics,1,WeChat Pay,1,2023,26-35岁
+C111586,Female,34,Cosmetics,3,Card,1,2023,26-35岁
+C165196,Female,55,Toys,4,Card,1,2023,50岁以上
+C181704,Female,54,Food & Beverage,5,Card,1,2023,50岁以上
+C158602,Male,27,Clothing,5,Alipay,1,2023,26-35岁
+C442385,Female,65,Shoes,4,Alipay,1,2023,50岁以上
+C158282,Female,31,Clothing,1,Card,1,2023,26-35岁
+C192825,Female,62,Food & Beverage,2,Alipay,1,2023,50岁以上
+C452919,Female,23,Technology,4,Alipay,1,2023,18-25岁
+C231895,Female,35,Cosmetics,3,Alipay,1,2023,26-35岁
+C264013,Female,57,Cosmetics,2,Alipay,1,2023,50岁以上
+C319962,Male,52,Shoes,5,Card,1,2023,50岁以上
+C294351,Female,32,Books,2,Alipay,1,2023,26-35岁
+C799964,Female,47,Clothing,2,Card,1,2023,36-50岁
+C245637,Male,40,Clothing,3,Card,1,2023,36-50岁
+C336584,Male,29,Shoes,5,Alipay,1,2023,26-35岁
+C525058,Male,40,Clothing,5,Alipay,1,2023,36-50岁
+C185719,Female,20,Cosmetics,5,Alipay,1,2023,18-25岁
+C553587,Male,67,Toys,3,Card,1,2023,50岁以上
+C923742,Female,22,Souvenir,2,Alipay,1,2023,18-25岁
+C247110,Male,34,Food & Beverage,4,Card,1,2023,26-35岁
+C339038,Female,51,Clothing,2,WeChat Pay,1,2023,50岁以上
+C261520,Female,43,Books,3,Card,1,2023,36-50岁
+C169393,Female,34,Souvenir,2,Alipay,1,2023,26-35岁
+C284830,Female,61,Clothing,1,Alipay,1,2023,50岁以上
+C299650,Female,42,Clothing,1,Card,1,2023,36-50岁
+C216781,Male,54,Toys,4,Card,1,2023,50岁以上
+C679251,Female,47,Clothing,4,Alipay,1,2023,36-50岁
+C247752,Female,42,Cosmetics,2,WeChat Pay,1,2023,36-50岁
+C197094,Male,48,Cosmetics,5,WeChat Pay,1,2023,36-50岁
+C229548,Male,23,Clothing,4,Card,1,2023,18-25岁
+C179955,Male,59,Cosmetics,4,WeChat Pay,1,2023,50岁以上
+C275478,Female,61,Clothing,1,Card,1,2023,50岁以上
+C200321,Female,34,Cosmetics,4,WeChat Pay,1,2023,26-35岁
+C208156,Female,39,Toys,1,Card,1,2023,36-50岁
+C339245,Female,50,Clothing,2,Card,1,2023,36-50岁
+C245537,Male,29,Souvenir,3,Card,1,2023,26-35岁
+C287226,Female,27,Souvenir,2,WeChat Pay,1,2023,26-35岁
+C264889,Female,27,Clothing,3,Card,1,2023,26-35岁
+C837603,Female,59,Clothing,1,Card,1,2023,50岁以上
+C564425,Male,39,Cosmetics,3,Alipay,1,2023,36-50岁
+C355056,Male,18,Food & Beverage,1,Alipay,1,2023,18-25岁
+C113204,Male,45,Clothing,4,Alipay,1,2023,36-50岁
+C279691,Female,67,Toys,3,Card,1,2023,50岁以上
+C150004,Male,66,Shoes,1,Card,1,2023,50岁以上
+C317102,Female,57,Clothing,2,Alipay,1,2023,50岁以上
+C233682,Female,26,Cosmetics,4,Card,1,2023,26-35岁
+C206637,Male,35,Technology,5,Alipay,1,2023,26-35岁
+C302085,Female,30,Books,2,WeChat Pay,1,2023,26-35岁
+C137223,Male,41,Clothing,4,Alipay,1,2023,36-50岁
+C675789,Male,19,Clothing,5,Alipay,1,2023,18-25岁
+C149999,Male,69,Clothing,4,Card,1,2023,50岁以上
+C127399,Male,57,Cosmetics,5,Card,1,2023,50岁以上
+C570558,Male,36,Cosmetics,4,Card,1,2023,36-50岁
+C943767,Female,59,Souvenir,5,Card,1,2023,50岁以上
+C494720,Female,67,Clothing,4,Card,1,2023,50岁以上
+C199005,Female,43,Clothing,3,WeChat Pay,1,2023,36-50岁
+C209569,Male,47,Toys,2,Alipay,1,2023,36-50岁
+C270938,Female,24,Cosmetics,1,Card,1,2023,18-25岁
+C241536,Male,36,Technology,3,Card,1,2023,36-50岁
+C196009,Female,33,Toys,3,Card,1,2023,26-35岁
+C172328,Female,29,Clothing,4,Card,1,2023,26-35岁
+C792205,Male,22,Shoes,3,Card,1,2023,18-25岁
+C130555,Female,38,Cosmetics,1,Card,1,2023,36-50岁
+C182035,Male,50,Cosmetics,4,Card,1,2023,36-50岁
+C630561,Male,56,Technology,5,Card,1,2023,50岁以上
+C169359,Female,44,Clothing,1,Card,1,2023,36-50岁
+C110082,Male,18,Cosmetics,2,Card,1,2023,18-25岁
+C892520,Male,50,Cosmetics,2,Card,1,2023,36-50岁
+C765790,Male,61,Cosmetics,2,Card,1,2023,50岁以上
+C746970,Female,62,Books,2,Card,1,2023,50岁以上
+C883783,Female,23,Food & Beverage,1,Card,1,2023,18-25岁
+C161589,Female,49,Clothing,1,Card,1,2023,36-50岁
+C184038,Female,56,Cosmetics,5,Card,1,2023,50岁以上
+C141149,Female,66,Cosmetics,4,Card,1,2023,50岁以上
+C205754,Female,20,Shoes,4,WeChat Pay,1,2023,18-25岁
+C661001,Male,46,Souvenir,5,Alipay,1,2023,36-50岁
+C234222,Female,40,Toys,3,Card,1,2023,36-50岁
+C685377,Male,68,Technology,5,Alipay,1,2023,50岁以上
+C267577,Male,39,Books,2,Card,1,2023,36-50岁
+C674144,Female,48,Cosmetics,3,Alipay,1,2023,36-50岁
+C151343,Female,63,Clothing,4,Alipay,1,2023,50岁以上
+C223011,Female,26,Shoes,5,WeChat Pay,1,2023,26-35岁
+C121747,Male,35,Food & Beverage,4,Alipay,1,2023,26-35岁
+C131352,Male,66,Books,2,Card,1,2023,50岁以上
+C268937,Male,64,Cosmetics,5,Card,1,2023,50岁以上
+C152796,Female,40,Clothing,5,Card,1,2023,36-50岁
+C142731,Female,40,Cosmetics,3,WeChat Pay,1,2023,36-50岁
+C209942,Female,19,Technology,4,Alipay,1,2023,18-25岁
+C101489,Male,60,Clothing,1,Alipay,1,2023,50岁以上
+C230290,Female,69,Cosmetics,4,Card,1,2023,50岁以上
+C334260,Male,32,Technology,4,Alipay,1,2023,26-35岁
+C211885,Male,28,Toys,4,Card,1,2023,26-35岁
+C965779,Female,28,Shoes,1,WeChat Pay,1,2023,26-35岁
+C810189,Female,44,Clothing,2,WeChat Pay,1,2023,36-50岁
+C245544,Female,60,Cosmetics,3,Card,1,2023,50岁以上
+C727775,Female,43,Clothing,2,Alipay,1,2023,36-50岁
+C207811,Male,33,Clothing,3,Alipay,1,2023,26-35岁
+C539158,Female,30,Clothing,5,Alipay,1,2023,26-35岁
+C244411,Female,67,Books,3,Alipay,1,2023,50岁以上
+C138062,Female,50,Clothing,5,Card,1,2023,36-50岁
+C225611,Female,59,Souvenir,1,Alipay,1,2023,50岁以上
+C991357,Male,37,Cosmetics,5,Alipay,1,2023,36-50岁
+C351029,Male,34,Shoes,1,Alipay,1,2023,26-35岁
+C109331,Female,27,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C117319,Male,38,Toys,3,Card,1,2023,36-50岁
+C458789,Female,52,Books,2,Alipay,1,2023,50岁以上
+C181412,Female,20,Cosmetics,1,Alipay,1,2023,18-25岁
+C893408,Female,45,Clothing,2,Alipay,1,2023,36-50岁
+C830453,Female,62,Clothing,1,WeChat Pay,1,2023,50岁以上
+C327757,Male,62,Cosmetics,5,Alipay,1,2023,50岁以上
+C682469,Male,43,Clothing,5,WeChat Pay,1,2023,36-50岁
+C286527,Male,32,Clothing,3,Card,1,2023,26-35岁
+C241003,Male,62,Clothing,2,Alipay,1,2023,50岁以上
+C420960,Female,40,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C202179,Male,44,Clothing,5,Alipay,1,2023,36-50岁
+C569156,Female,19,Cosmetics,5,Alipay,1,2023,18-25岁
+C264237,Male,56,Books,4,Card,1,2023,50岁以上
+C544106,Female,49,Cosmetics,2,Alipay,1,2023,36-50岁
+C137636,Female,37,Clothing,1,Card,1,2023,36-50岁
+C365473,Female,26,Clothing,5,Card,1,2023,26-35岁
+C220057,Female,62,Clothing,2,Card,1,2023,50岁以上
+C322250,Female,27,Clothing,2,Alipay,1,2023,26-35岁
+C137730,Female,22,Clothing,4,Alipay,1,2023,18-25岁
+C155047,Female,28,Clothing,3,Alipay,1,2023,26-35岁
+C593836,Female,62,Clothing,5,Card,1,2023,50岁以上
+C164315,Female,55,Cosmetics,3,Alipay,1,2023,50岁以上
+C259157,Male,27,Clothing,3,Alipay,1,2023,26-35岁
+C323551,Male,69,Clothing,3,WeChat Pay,1,2023,50岁以上
+C750153,Female,65,Shoes,3,Alipay,1,2023,50岁以上
+C766760,Female,48,Clothing,4,Card,1,2023,36-50岁
+C578817,Female,52,Books,3,Card,1,2023,50岁以上
+C240368,Female,35,Cosmetics,4,Card,1,2023,26-35岁
+C646733,Male,26,Cosmetics,3,Card,1,2023,26-35岁
+C110465,Female,63,Cosmetics,5,Alipay,1,2023,50岁以上
+C242800,Female,60,Cosmetics,3,Card,1,2023,50岁以上
+C535699,Male,27,Cosmetics,4,Card,1,2023,26-35岁
+C305376,Female,62,Clothing,2,Card,1,2023,50岁以上
+C231909,Female,55,Technology,1,Alipay,1,2023,50岁以上
+C738980,Male,64,Souvenir,4,Card,1,2023,50岁以上
+C264667,Female,65,Toys,4,Card,1,2023,50岁以上
+C969501,Female,34,Clothing,3,Card,1,2023,26-35岁
+C253589,Female,35,Cosmetics,1,Card,1,2023,26-35岁
+C156202,Female,64,Toys,5,Card,1,2023,50岁以上
+C101278,Female,59,Clothing,3,Card,1,2023,50岁以上
+C130168,Male,24,Shoes,4,Alipay,1,2023,18-25岁
+C151303,Male,49,Clothing,2,Card,1,2023,36-50岁
+C895059,Male,31,Clothing,1,Card,1,2023,26-35岁
+C145952,Male,47,Toys,4,Card,1,2023,36-50岁
+C242683,Male,39,Cosmetics,4,Card,1,2023,36-50岁
+C101154,Female,39,Souvenir,4,WeChat Pay,1,2023,36-50岁
+C568469,Male,46,Clothing,4,Card,1,2023,36-50岁
+C192338,Female,25,Clothing,1,Alipay,1,2023,18-25岁
+C208638,Female,48,Cosmetics,5,Card,1,2023,36-50岁
+C259679,Female,22,Cosmetics,5,Card,1,2023,18-25岁
+C282636,Male,24,Cosmetics,3,WeChat Pay,1,2023,18-25岁
+C130148,Female,41,Food & Beverage,5,WeChat Pay,1,2023,36-50岁
+C204031,Female,48,Cosmetics,2,Card,1,2023,36-50岁
+C266070,Male,25,Books,4,WeChat Pay,1,2023,18-25岁
+C871015,Male,64,Food & Beverage,2,Card,1,2023,50岁以上
+C209615,Female,42,Shoes,4,Alipay,1,2023,36-50岁
+C452276,Male,45,Souvenir,3,WeChat Pay,1,2023,36-50岁
+C263395,Female,68,Clothing,1,Alipay,1,2023,50岁以上
+C139421,Female,32,Cosmetics,4,WeChat Pay,1,2023,26-35岁
+C134061,Female,22,Clothing,3,Card,1,2023,18-25岁
+C163548,Female,27,Souvenir,1,Card,1,2023,26-35岁
+C258799,Female,64,Souvenir,1,Card,1,2023,50岁以上
+C247039,Male,44,Food & Beverage,4,Card,1,2023,36-50岁
+C175430,Female,26,Shoes,5,Card,1,2023,26-35岁
+C257398,Female,45,Food & Beverage,2,WeChat Pay,1,2023,36-50岁
+C329030,Female,35,Food & Beverage,4,Card,1,2023,26-35岁
+C125636,Male,41,Clothing,3,Card,1,2023,36-50岁
+C210786,Male,19,Clothing,5,Card,1,2023,18-25岁
+C313355,Female,57,Technology,4,Alipay,1,2023,50岁以上
+C223817,Male,67,Cosmetics,5,Card,1,2023,50岁以上
+C774456,Male,50,Shoes,2,Card,1,2023,36-50岁
+C295423,Male,59,Toys,2,Card,1,2023,50岁以上
+C135076,Female,49,Cosmetics,5,Alipay,1,2023,36-50岁
+C122415,Female,60,Clothing,1,WeChat Pay,1,2023,50岁以上
+C201972,Female,47,Clothing,3,Alipay,1,2023,36-50岁
+C274041,Female,62,Shoes,1,Alipay,1,2023,50岁以上
+C156666,Male,35,Clothing,1,Alipay,1,2023,26-35岁
+C230221,Male,68,Technology,1,WeChat Pay,1,2023,50岁以上
+C280590,Male,45,Toys,1,Card,1,2023,36-50岁
+C494112,Female,34,Clothing,3,Alipay,1,2023,26-35岁
+C136438,Male,36,Food & Beverage,5,Card,1,2023,36-50岁
+C549780,Female,67,Shoes,3,Card,1,2023,50岁以上
+C290614,Male,60,Clothing,2,WeChat Pay,1,2023,50岁以上
+C272335,Female,30,Clothing,5,WeChat Pay,1,2023,26-35岁
+C263946,Female,57,Food & Beverage,2,Alipay,1,2023,50岁以上
+C632860,Female,22,Clothing,1,Card,1,2023,18-25岁
+C142226,Female,44,Food & Beverage,4,WeChat Pay,1,2023,36-50岁
+C252782,Male,40,Cosmetics,1,Alipay,1,2023,36-50岁
+C668914,Male,66,Clothing,1,WeChat Pay,1,2023,50岁以上
+C648077,Female,52,Shoes,3,Card,1,2023,50岁以上
+C258704,Female,23,Clothing,2,WeChat Pay,1,2023,18-25岁
+C204163,Male,29,Shoes,1,Card,1,2023,26-35岁
+C118877,Female,68,Toys,4,Card,1,2023,50岁以上
+C800874,Male,56,Toys,4,Card,1,2023,50岁以上
+C964694,Female,55,Toys,1,Alipay,1,2023,50岁以上
+C333553,Male,46,Books,1,Alipay,1,2023,36-50岁
+C396595,Male,40,Food & Beverage,5,Card,1,2023,36-50岁
+C148398,Female,63,Clothing,1,Alipay,1,2023,50岁以上
+C874165,Male,57,Shoes,1,Card,1,2023,50岁以上
+C328865,Male,32,Clothing,4,Card,1,2023,26-35岁
+C160494,Male,26,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C129252,Female,24,Clothing,2,Alipay,1,2023,18-25岁
+C208272,Female,62,Clothing,3,Alipay,1,2023,50岁以上
+C178388,Female,58,Toys,5,Alipay,1,2023,50岁以上
+C215267,Female,43,Cosmetics,2,Alipay,1,2023,36-50岁
+C185135,Male,64,Clothing,1,Alipay,1,2023,50岁以上
+C304969,Female,65,Shoes,4,Alipay,1,2023,50岁以上
+C196547,Female,48,Toys,2,Card,1,2023,36-50岁
+C147416,Female,49,Clothing,2,Alipay,1,2023,36-50岁
+C553955,Male,50,Clothing,1,Card,1,2023,36-50岁
+C287303,Female,49,Toys,3,Alipay,1,2023,36-50岁
+C295481,Male,47,Clothing,4,Card,1,2023,36-50岁
+C973184,Male,33,Clothing,3,Card,1,2023,26-35岁
+C403180,Female,48,Clothing,2,Card,1,2023,36-50岁
+C266471,Female,44,Shoes,1,WeChat Pay,1,2023,36-50岁
+C658284,Male,37,Clothing,5,Card,1,2023,36-50岁
+C887486,Male,23,Clothing,5,WeChat Pay,1,2023,18-25岁
+C109370,Female,59,Food & Beverage,5,Alipay,1,2023,50岁以上
+C769571,Female,22,Food & Beverage,2,Alipay,1,2023,18-25岁
+C732938,Male,64,Clothing,2,Card,1,2023,50岁以上
+C188506,Female,32,Toys,1,Alipay,1,2023,26-35岁
+C116457,Female,46,Clothing,5,WeChat Pay,1,2023,36-50岁
+C935049,Female,68,Cosmetics,3,Card,1,2023,50岁以上
+C435665,Female,56,Clothing,3,Alipay,1,2023,50岁以上
+C203676,Male,30,Shoes,1,Alipay,1,2023,26-35岁
+C309983,Male,69,Clothing,1,Alipay,1,2023,50岁以上
+C745669,Male,59,Clothing,4,Card,1,2023,50岁以上
+C862510,Male,68,Toys,4,Card,1,2023,50岁以上
+C283907,Female,56,Clothing,3,WeChat Pay,1,2023,50岁以上
+C125555,Male,47,Food & Beverage,3,WeChat Pay,1,2023,36-50岁
+C711404,Female,19,Clothing,1,Alipay,1,2023,18-25岁
+C160167,Female,41,Souvenir,2,Card,1,2023,36-50岁
+C284493,Male,37,Clothing,1,Card,1,2023,36-50岁
+C851827,Male,62,Food & Beverage,3,Card,1,2023,50岁以上
+C465328,Male,47,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C227838,Male,24,Toys,3,Card,1,2023,18-25岁
+C181435,Female,20,Clothing,2,WeChat Pay,1,2023,18-25岁
+C103207,Male,24,Clothing,1,Alipay,1,2023,18-25岁
+C524328,Male,31,Clothing,3,WeChat Pay,1,2023,26-35岁
+C483384,Male,43,Cosmetics,1,WeChat Pay,1,2023,36-50岁
+C436908,Female,29,Cosmetics,2,WeChat Pay,1,2023,26-35岁
+C894009,Female,46,Technology,5,Card,1,2023,36-50岁
+C310743,Male,48,Cosmetics,4,Card,1,2023,36-50岁
+C193677,Male,66,Clothing,3,Card,1,2023,50岁以上
+C183883,Female,49,Clothing,1,WeChat Pay,1,2023,36-50岁
+C522391,Male,31,Clothing,5,Alipay,1,2023,26-35岁
+C996085,Female,29,Books,4,Alipay,1,2023,26-35岁
+C574873,Female,28,Shoes,2,Card,1,2023,26-35岁
+C129386,Male,29,Food & Beverage,4,Card,1,2023,26-35岁
+C150125,Female,54,Toys,5,Alipay,1,2023,50岁以上
+C198058,Male,68,Clothing,5,Card,1,2023,50岁以上
+C962080,Female,45,Technology,4,WeChat Pay,1,2023,36-50岁
+C154320,Male,56,Shoes,4,Card,1,2023,50岁以上
+C330239,Female,37,Clothing,1,Alipay,1,2023,36-50岁
+C185607,Female,27,Shoes,1,Alipay,1,2023,26-35岁
+C142048,Female,25,Food & Beverage,2,WeChat Pay,1,2023,18-25岁
+C187387,Male,68,Toys,3,Card,1,2023,50岁以上
+C236114,Female,42,Technology,4,Card,1,2023,36-50岁
+C147495,Female,63,Shoes,5,Alipay,1,2023,50岁以上
+C111857,Female,28,Souvenir,3,Card,1,2023,26-35岁
+C124157,Female,23,Clothing,5,WeChat Pay,1,2023,18-25岁
+C332687,Male,31,Cosmetics,5,Card,1,2023,26-35岁
+C828490,Female,58,Toys,2,Alipay,1,2023,50岁以上
+C330295,Female,25,Toys,4,Alipay,1,2023,18-25岁
+C280958,Female,43,Shoes,1,Alipay,1,2023,36-50岁
+C227973,Male,22,Toys,2,Alipay,1,2023,18-25岁
+C728462,Female,27,Clothing,1,Alipay,1,2023,26-35岁
+C272576,Female,56,Food & Beverage,4,WeChat Pay,1,2023,50岁以上
+C149476,Female,55,Shoes,1,WeChat Pay,1,2023,50岁以上
+C322841,Female,36,Cosmetics,3,Alipay,1,2023,36-50岁
+C953724,Male,65,Clothing,1,Card,1,2023,50岁以上
